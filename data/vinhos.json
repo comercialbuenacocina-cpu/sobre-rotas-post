@@ -1,0 +1,2141 @@
+{
+"_leia": "Garrafas dos catálogos. A associação garrafa→ficha foi feita automaticamente e pode errar (ex.: deslocada uma posição). Antes de usar uma garrafa num post, recorte-a (render/cutout.py) e confira na imagem que o rótulo bate com a ficha. Catálogos completos (fichas, notas de degustação, harmonização) em assets/catalogos/sp.pdf e assets/catalogos/hannover.pdf.",
+"vinhos": [
+{
+"id": "sp-300093",
+"catalogo": "sp",
+"pagina": 8,
+"bbox": [
+306.4,
+115.6,
+371.6,
+335.2
+],
+"ficha": "PORTA 6 . Branco CÓD 300093 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Fernão Pires 40%, Arinto 30%, Sauvignon Blanc 30%"
+},
+{
+"id": "sp-3000172",
+"catalogo": "sp",
+"pagina": 8,
+"bbox": [
+387.2,
+143.1,
+444.9,
+334.3
+],
+"ficha": "PORTA 6 . Branco CÓD 3000172 Teor alcóolico: 12,5% | Volume: 12 x 375ml Castas Uvas: Fernão Pires 40%, Arinto 30%, Sauvignon Blanc 30%"
+},
+{
+"id": "sp-3000170",
+"catalogo": "sp",
+"pagina": 8,
+"bbox": [
+526.4,
+120.6,
+595.4,
+335.7
+],
+"ficha": "PORTA 6 . Reserva . Tinto CÓD 3000170 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Syrah 40%, Alicante Bouschet 20%, Cabernet 20%, Touriga Nacional 20%"
+},
+{
+"id": "sp-3000130",
+"catalogo": "sp",
+"pagina": 9,
+"bbox": [
+286.0,
+109.3,
+357.2,
+335.7
+],
+"ficha": "PORTA 6 . Espumante Brut . Branco CÓD 3000130 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Arinto 70%, Fernão Pires 25%, Chardonnay 5%"
+},
+{
+"id": "sp-3000160",
+"catalogo": "sp",
+"pagina": 9,
+"bbox": [
+118.6,
+115.6,
+173.4,
+334.5
+],
+"ficha": "PORTA 6 . Verde DOC . Branco CÓD 3000160 Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: Loureiro 50%, Trajadura 40%, Arinto 10%"
+},
+{
+"id": "sp-3000250",
+"catalogo": "sp",
+"pagina": 9,
+"bbox": [
+385.6,
+69.6,
+468.9,
+334.3
+],
+"ficha": "PORTA 6 . Double Magnum . Tinto CÓD 3000250 Teor alcóolico: 13,5% | Volume: 2 x 3000ml Castas Uvas: Aragonez 50%, Castelão 40%, Touriga Nacional 10%"
+},
+{
+"id": "sp-333",
+"catalogo": "sp",
+"pagina": 11,
+"bbox": [
+474.4,
+113.4,
+545.7,
+341.3
+],
+"ficha": "BOA NOITE LISBOA . Tinto CÓD 333 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Syrah 70%, Touriga Nacional 30%"
+},
+{
+"id": "sp-344",
+"catalogo": "sp",
+"pagina": 11,
+"bbox": [
+285.6,
+115.4,
+352.3,
+337.3
+],
+"ficha": "BOA NOITE LISBOA . Rosé CÓD 344 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Castelão 80%, Syrah 20%"
+},
+{
+"id": "sp-334",
+"catalogo": "sp",
+"pagina": 11,
+"bbox": [
+94.0,
+115.1,
+160.8,
+339.2
+],
+"ficha": "BOA NOITE LISBOA . Branco CÓD 334 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Arinto 60%, Chardonnay 40%"
+},
+{
+"id": "sp-300094",
+"catalogo": "sp",
+"pagina": 12,
+"bbox": [
+481.7,
+120.4,
+538.0,
+334.8
+],
+"ficha": "DOM DINIS . Tinto  CÓD 300094  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Castelão 60%, Aragonez 40%"
+},
+{
+"id": "sp-96",
+"catalogo": "sp",
+"pagina": 13,
+"bbox": [
+533.2,
+116.6,
+597.7,
+332.6
+],
+"ficha": "3 AUTORES . Douro DOC . Tinto CÓD 96 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Touriga França 50%, Tinta Roriz 30%, Touriga Nacional 20%"
+},
+{
+"id": "sp-39",
+"catalogo": "sp",
+"pagina": 14,
+"bbox": [
+121.3,
+113.3,
+192.5,
+335.2
+],
+"ficha": "RESERVA DOS AMIGOS . Tinto CÓD 39 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Aragonez 70%, Castelão 20%, Tinta Miúda 10%"
+},
+{
+"id": "sp-162",
+"catalogo": "sp",
+"pagina": 14,
+"bbox": [
+216.3,
+113.3,
+278.5,
+335.2
+],
+"ficha": "RESERVA DOS AMIGOS . Tinto Seleção Especial CÓD 162 Teor alcóolico: 14,5% | Volume: 6 x 750ml Castas Uvas: Teuriga 40%, Syrah 40%, Cabernet 20%"
+},
+{
+"id": "sp-3000115",
+"catalogo": "sp",
+"pagina": 15,
+"bbox": [
+523.3,
+116.0,
+600.5,
+336.4
+],
+"ficha": "CORAGEM . Chardonnay . Branco  CÓD 3000115 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Chardonnay 100%"
+},
+{
+"id": "sp-180",
+"catalogo": "sp",
+"pagina": 15,
+"bbox": [
+333.5,
+115.3,
+397.3,
+335.7
+],
+"ficha": "CORAGEM . Regional . Tinto CÓD 180 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Aragonez 70%, Syrah 20%, Cabernet Sauvignon 10%"
+},
+{
+"id": "sp-111",
+"catalogo": "sp",
+"pagina": 16,
+"bbox": [
+461.1,
+116.3,
+521.8,
+335.2
+],
+"ficha": "NBNC - NO BRANDING, NO CRY Tinto CÓD 111 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Aragonez 70%, Castelão 20%, Tinta Miúda 10%"
+},
+{
+"id": "sp-159",
+"catalogo": "sp",
+"pagina": 16,
+"bbox": [
+299.4,
+115.3,
+359.4,
+335.7
+],
+"ficha": "VIDIGAL CHAPÉU DE PRAIA . Rosé CÓD 159 Teor alcóolico: 11,5% | Volume: 6 x 750ml Castas Uvas: Aragonez 60%, Castelão 40%"
+},
+{
+"id": "sp-43",
+"catalogo": "sp",
+"pagina": 16,
+"bbox": [
+535.6,
+113.1,
+602.4,
+335.0
+],
+"ficha": "VIDIGAL . Reserva . Single Grape Collection . Tinto CÓD 43 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional 100%"
+},
+{
+"id": "sp-3000297",
+"catalogo": "sp",
+"pagina": 17,
+"bbox": [
+534.2,
+116.5,
+595.0,
+334.6
+],
+"ficha": "BRUTALIS . Tinto  CÓD 3000297 » Safra 2020  Teor alcóolico: 15% | Volume: 1 x 750ml Castas Uvas: Alicante Bouschet 80%, Cabernet Sauvignon 20%"
+},
+{
+"id": "sp-300046",
+"catalogo": "sp",
+"pagina": 17,
+"bbox": [
+444.1,
+116.4,
+507.1,
+334.6
+],
+"ficha": "BRUTALIS . Tinto CÓD 300046 » Safra 2020 Teor alcóolico: 15% | Volume: 4 x 750ml Castas Uvas: Alicante Bouschet 80%, Cabernet Sauvignon 20%"
+},
+{
+"id": "sp-3000181",
+"catalogo": "sp",
+"pagina": 18,
+"bbox": [
+246.9,
+115.3,
+303.9,
+334.2
+],
+"ficha": "JULIA FLORISTA . Branco CÓD 3000181 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Fernão Pires 90%, Moscatel 10%"
+},
+{
+"id": "sp-3000346",
+"catalogo": "sp",
+"pagina": 18,
+"bbox": [
+345.5,
+115.3,
+407.0,
+335.7
+],
+"ficha": "JULIA FLORISTA . Rosé CÓD 3000346 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Castelão 60%, Tinta Roriz 20%, Syra 20%"
+},
+{
+"id": "sp-3000345",
+"catalogo": "sp",
+"pagina": 18,
+"bbox": [
+529.2,
+115.3,
+601.9,
+337.2
+],
+"ficha": "JULIA FLORISTA . Reserva . Tinto CÓD 3000345 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Aragonez 70%, Castelão 20%, Tinta Miúda 10%"
+},
+{
+"id": "sp-3000347",
+"catalogo": "sp",
+"pagina": 19,
+"bbox": [
+466.9,
+160.3,
+553.1,
+336.4
+],
+"ficha": "JULIA FLORISTA . Bitube . Tinto CÓD 3000347 Teor alcóolico: 13% | Volume: 4 x 3000ml Castas Uvas: Castelão 60%, Aragonez 40%"
+},
+{
+"id": "sp-3000233",
+"catalogo": "sp",
+"pagina": 20,
+"bbox": [
+532.3,
+116.9,
+595.2,
+336.5
+],
+"ficha": "ARTOLAS . Rosé  CÓD 3000233  Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Castelão 60%, Tinta Roriz 40%"
+},
+{
+"id": "sp-3000158",
+"catalogo": "sp",
+"pagina": 20,
+"bbox": [
+260.5,
+116.9,
+320.4,
+335.0
+],
+"ficha": "ARTOLAS . Branco  CÓD 3000158  Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Fernão Pires 40%, Arinto 30%, Sauvignon Blanc 30%"
+},
+{
+"id": "sp-3000242",
+"catalogo": "sp",
+"pagina": 23,
+"bbox": [
+244.4,
+114.7,
+303.6,
+336.6
+],
+"ficha": "DA PIPA . Tinto  CÓD 3000242  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional 40%, Baga 40%, Aragonez 20%"
+},
+{
+"id": "sp-3000241",
+"catalogo": "sp",
+"pagina": 23,
+"bbox": [
+143.3,
+114.7,
+204.0,
+335.8
+],
+"ficha": "DA PIPA . Branco  CÓD 3000241  Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Maria Gomes 80%, Bical 20%"
+},
+{
+"id": "sp-298",
+"catalogo": "sp",
+"pagina": 23,
+"bbox": [
+446.4,
+147.8,
+503.3,
+332.2
+],
+"ficha": "DA PIPA . Rosé CÓD 298 Teor alcóolico: 11,5% | Volume: 12 x 375ml Castas Uvas: Baga 100%"
+},
+{
+"id": "sp-3000266",
+"catalogo": "sp",
+"pagina": 24,
+"bbox": [
+235.4,
+113.7,
+300.6,
+334.9
+],
+"ficha": "DA PIPA . Reserva . Branco  CÓD 3000266  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Bical 40%, Maria Gomes 40%, Arinto 20%"
+},
+{
+"id": "sp-3000270",
+"catalogo": "sp",
+"pagina": 24,
+"bbox": [
+434.7,
+113.6,
+499.2,
+334.8
+],
+"ficha": "DA PIPA . Signature . Branco  CÓD 3000270  Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Arinto 100%"
+},
+{
+"id": "sp-3000264",
+"catalogo": "sp",
+"pagina": 24,
+"bbox": [
+42.8,
+113.6,
+104.3,
+335.5
+],
+"ficha": "DA PIPA . Colheita Selecionada . Branco CÓD 3000264  Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Maria Gomes 60%, Bical 30%, Arinto 10%"
+},
+{
+"id": "sp-3000356",
+"catalogo": "sp",
+"pagina": 25,
+"bbox": [
+480.3,
+103.2,
+554.5,
+335.6
+],
+"ficha": "DA PIPA . Espumante . Brut . Branco “Blanc de Blancs” . Método Tradicional CÓD 3000356  Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Bical e Arinto"
+},
+{
+"id": "sp-3000277",
+"catalogo": "sp",
+"pagina": 26,
+"bbox": [
+477.7,
+116.5,
+542.1,
+333.9
+],
+"ficha": "FLOR DE LISBOA . Tinto  CÓD 3000277  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional, Castelão, Tinta Miúda, Alicante Bouschet"
+},
+{
+"id": "sp-3000349",
+"catalogo": "sp",
+"pagina": 26,
+"bbox": [
+288.6,
+115.3,
+348.6,
+334.9
+],
+"ficha": "FLOR DE LISBOA . Rosé  CÓD 3000349  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Aragonez"
+},
+{
+"id": "sp-3000332",
+"catalogo": "sp",
+"pagina": 26,
+"bbox": [
+94.1,
+115.3,
+160.8,
+334.3
+],
+"ficha": "FLOR DE LISBOA . Branco  CÓD 3000332  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Arinto 45%, Fernão Pires 45%, Vital 10%"
+},
+{
+"id": "sp-3000310",
+"catalogo": "sp",
+"pagina": 27,
+"bbox": [
+513.7,
+115.1,
+595.4,
+334.1
+],
+"ficha": "INTIMISTA . Rosé CÓD 3000310 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Castelão, Aragonez e Syrah"
+},
+{
+"id": "sp-3000343",
+"catalogo": "sp",
+"pagina": 27,
+"bbox": [
+279.3,
+115.3,
+354.3,
+334.2
+],
+"ficha": "INTIMISTA . Branco CÓD 3000343 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Roupeiro, Manteudo, Antão Vaz e Arinto"
+},
+{
+"id": "sp-3000317",
+"catalogo": "sp",
+"pagina": 28,
+"bbox": [
+395.1,
+115.4,
+464.1,
+331.3
+],
+"ficha": "FONTE DA PERDIZ . Douro DOC . Tinto CÓD 3000317 Teor alcóolico: 13% | Volume: 6 x 750ml  Castas Uvas: Touriga Nacional, Touriga Franca, Tinta Barroca e Tinta Roriz"
+},
+{
+"id": "sp-3000315",
+"catalogo": "sp",
+"pagina": 28,
+"bbox": [
+56.6,
+117.5,
+125.6,
+333.4
+],
+"ficha": "FONTE DA PERDIZ . Douro DOC Branco CÓD 3000315  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Rabigato, Viosinho e Moscatel Galego Branco"
+},
+{
+"id": "sp-3000316",
+"catalogo": "sp",
+"pagina": 28,
+"bbox": [
+173.9,
+117.7,
+242.9,
+333.7
+],
+"ficha": "FONTE DA PERDIZ . Douro DOC . Rosé CÓD 3000316 Teor alcóolico: 13,5% | Volume: 6 x 750ml  Castas Uvas: Touriga Nacional e Touriga Franca"
+},
+{
+"id": "sp-3000427",
+"catalogo": "sp",
+"pagina": 28,
+"bbox": [
+502.0,
+119.9,
+591.2,
+333.5
+],
+"ficha": "FONTE DA PERDIZ . Douro DOC . Tinto CÓD 3000427 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional, T. Franca, T. Roriz e Sousão"
+},
+{
+"id": "sp-3000341",
+"catalogo": "sp",
+"pagina": 29,
+"bbox": [
+97.9,
+116.6,
+157.1,
+336.2
+],
+"ficha": "AMO.TE . Verde . Branco CÓD 3000341  Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: Loureiro 50%, Arinto 30%, Trajadura 20%"
+},
+{
+"id": "sp-3000279",
+"catalogo": "sp",
+"pagina": 29,
+"bbox": [
+472.2,
+114.5,
+547.9,
+335.6
+],
+"ficha": "AMO.TE . Douro DOC . Tinto CÓD 3000279 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional, Tinta Roriz, Touriga Franca e Tinta Barroca"
+},
+{
+"id": "sp-3000342",
+"catalogo": "sp",
+"pagina": 29,
+"bbox": [
+289.6,
+115.4,
+348.8,
+336.6
+],
+"ficha": "AMO.TE . Verde . Rosé  CÓD 3000342  Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: Loureiro 50%, Arinto 30%, Trajadura 20%"
+},
+{
+"id": "sp-3000426",
+"catalogo": "sp",
+"pagina": 30,
+"bbox": [
+28.9,
+138.4,
+109.9,
+338.6
+],
+"ficha": "MARTHA’S . Aguardente Vínica Velha CÓD 3000426 Teor alcóolico: 40% | Volume: 6 x 700ml"
+},
+{
+"id": "sp-3000350",
+"catalogo": "sp",
+"pagina": 31,
+"bbox": [
+170.6,
+122.2,
+237.3,
+338.1
+],
+"ficha": "MARTHA’S . Porto Ruby . Tinto  CÓD 3000350  Teor alcóolico: 19% | Volume: 6 x 750ml  Castas Uvas: Touriga Nacional, Touriga Franca, Tinta Barroca, Tinto Cão, Tinta Amarela, Tinta Roriz"
+},
+{
+"id": "sp-3000352",
+"catalogo": "sp",
+"pagina": 31,
+"bbox": [
+47.7,
+123.2,
+114.5,
+335.4
+],
+"ficha": "MARTHA’S . Porto White . Branco  CÓD 3000352  Teor alcóolico: 19,5% | Volume: 6 x 750ml  Castas Uvas: Malvasia Fina, Viosinho, Donzelinho, Gouveio, Moscatel, Rabigato"
+},
+{
+"id": "sp-3000492",
+"catalogo": "sp",
+"pagina": 32,
+"bbox": [
+443.7,
+82.6,
+550.9,
+300.8
+],
+"ficha": "MARTHA’S . Porto Tawny 30 anos . Tinto CÓD 3000492 Teor alcóolico: 20% | Volume: 6 x 750ml  Castas Uvas: Touriga Nacional, Touriga  Franca, Tinta Barroca, Tinto Cão, Tinta Amarela, Tinta Roriz"
+},
+{
+"id": "sp-320",
+"catalogo": "sp",
+"pagina": 34,
+"bbox": [
+288.7,
+116.5,
+348.7,
+332.4
+],
+"ficha": "ABELHARUCO CS . Branco CÓD 320 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Antão Vaz, Arinto e Verdelho"
+},
+{
+"id": "sp-319",
+"catalogo": "sp",
+"pagina": 34,
+"bbox": [
+480.5,
+117.9,
+539.7,
+334.5
+],
+"ficha": "ABELHARUCO CS . Tinto CÓD 319 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Alicante Bouschet, Trincadeira, Aragonez e Syrah"
+},
+{
+"id": "sp-3000311",
+"catalogo": "sp",
+"pagina": 35,
+"bbox": [
+531.8,
+113.8,
+612.7,
+338.7
+],
+"ficha": "HERDADE DO GAMITO . Especial Branco CÓD 3000311  Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Verdelho Arinto e Alvarinho"
+},
+{
+"id": "sp-3000313",
+"catalogo": "sp",
+"pagina": 35,
+"bbox": [
+249.1,
+110.8,
+318.8,
+329.0
+],
+"ficha": "HERDADE DO GAMITO . Rose CÓD 3000313 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Aragonez e Syrah"
+},
+{
+"id": "sp-309",
+"catalogo": "sp",
+"pagina": 36,
+"bbox": [
+67.8,
+115.8,
+142.0,
+334.7
+],
+"ficha": "HERDADE DO GAMITO . Verdelho Branco CÓD 309 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Verdelho"
+},
+{
+"id": "sp-3000308",
+"catalogo": "sp",
+"pagina": 36,
+"bbox": [
+207.8,
+113.8,
+288.0,
+337.2
+],
+"ficha": "HERDADE DO GAMITO . Syrah . Tinto CÓD 3000308  Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Syrah"
+},
+{
+"id": "sp-3000307",
+"catalogo": "sp",
+"pagina": 36,
+"bbox": [
+493.6,
+112.8,
+571.6,
+338.4
+],
+"ficha": "HERDADE DO GAMITO . Cabernet Sauvignon . Tinto  CÓD 3000307 Teor alcóolico: 14,5% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon"
+},
+{
+"id": "sp-3000299",
+"catalogo": "sp",
+"pagina": 37,
+"bbox": [
+87.8,
+119.4,
+147.1,
+334.6
+],
+"ficha": "ERUPTIO . Blend . Branco CÓD 3000299 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Uvas típicas dos Açores"
+},
+{
+"id": "sp-3000300",
+"catalogo": "sp",
+"pagina": 37,
+"bbox": [
+218.9,
+115.8,
+282.6,
+336.2
+],
+"ficha": "ERUPTIO . Arinto dos Açores . Branco CÓD 3000300 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Arinto"
+},
+{
+"id": "sp-3000301",
+"catalogo": "sp",
+"pagina": 37,
+"bbox": [
+487.8,
+115.8,
+553.0,
+336.2
+],
+"ficha": "ERUPTIO . Verdelho . Branco CÓD 3000301 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Verdelho"
+},
+{
+"id": "sp-3000337",
+"catalogo": "sp",
+"pagina": 38,
+"bbox": [
+89.8,
+114.5,
+164.8,
+334.2
+],
+"ficha": "FLOR D’ PENALVA . Branco CÓD 3000337 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Malvasia-Fina; Borrado das Moscas; Cerceal-Branco"
+},
+{
+"id": "sp-3000338",
+"catalogo": "sp",
+"pagina": 38,
+"bbox": [
+473.2,
+116.8,
+546.7,
+335.7
+],
+"ficha": "FLOR D’ PENALVA . Reserva . Tinto CÓD 3000338 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Tinta Roriz, Alfrocheiro e Jaen"
+},
+{
+"id": "sp-3000336",
+"catalogo": "sp",
+"pagina": 38,
+"bbox": [
+280.9,
+116.8,
+356.7,
+337.2
+],
+"ficha": "FLOR D’ PENALVA . Tinto CÓD 3000336 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Tinta Roriz, Alfrocheiro e Jaen"
+},
+{
+"id": "sp-3000444",
+"catalogo": "sp",
+"pagina": 39,
+"bbox": [
+84.1,
+111.6,
+149.3,
+338.8
+],
+"ficha": "PESCADA . VINHO VERDE . Original Branco CÓD 3000444 Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: 25% Castas Azal, 25% Trajadura, 25% Loureiro e 25% Arinto"
+},
+{
+"id": "sp-3000467",
+"catalogo": "sp",
+"pagina": 39,
+"bbox": [
+221.8,
+112.6,
+288.5,
+339.1
+],
+"ficha": "PESCADA . VINHO Beira Interior. Rosé CÓD 3000467  Teor alcóolico: 11,5% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional 40%, Tinta Roriz 40% e Rufete 20%"
+},
+{
+"id": "sp-3000386",
+"catalogo": "sp",
+"pagina": 40,
+"bbox": [
+67.3,
+116.0,
+126.5,
+335.7
+],
+"ficha": "GIGANTONES . Verde . Branco  CÓD 3000386  Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: Loureiro 85%, Alvarinho 5%, Trajadura 5%, Arinto 5%"
+},
+{
+"id": "sp-424",
+"catalogo": "sp",
+"pagina": 40,
+"bbox": [
+285.2,
+116.7,
+345.2,
+334.9
+],
+"ficha": "GIGANTONES . Verde . Branco . Lata CÓD 424 Teor alcóolico: 9,5% | Volume: 24 x 250ml Castas Uvas: Loureiro 60%, Arinto 20%, Trajadura 20%"
+},
+{
+"id": "sp-425",
+"catalogo": "sp",
+"pagina": 40,
+"bbox": [
+521.6,
+116.5,
+589.1,
+334.6
+],
+"ficha": "GIGANTONES . Verde . Rosé . Lata CÓD 425 Teor alcóolico: 9,5% | Volume: 24 x 250ml Castas Uvas: Vinhão 30%, Borraçal 50%, Espadeiro 20%"
+},
+{
+"id": "sp-3000435",
+"catalogo": "sp",
+"pagina": 42,
+"bbox": [
+156.8,
+113.3,
+213.7,
+336.7
+],
+"ficha": "C. DE CABRIZ . Verde . Branco CÓD 3000435 Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: Loureiro 30%, Arinto 30%, Trajadura 20%, Azal 20%"
+},
+{
+"id": "sp-3000433",
+"catalogo": "sp",
+"pagina": 42,
+"bbox": [
+68.8,
+116.8,
+121.3,
+334.9
+],
+"ficha": "C. DE CABRIZ . Branco CÓD 3000433 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Síria 60%, Malvasia Fina 20% e Bical 20%"
+},
+{
+"id": "sp-3000448",
+"catalogo": "sp",
+"pagina": 42,
+"bbox": [
+531.4,
+118.1,
+595.2,
+332.5
+],
+"ficha": "CABRIZ DOC DÃO . Touriga Nacional Ti n to CÓD 3000448 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional 100%"
+},
+{
+"id": "sp-3000454",
+"catalogo": "sp",
+"pagina": 42,
+"bbox": [
+434.8,
+116.8,
+501.6,
+335.7
+],
+"ficha": "CABRIZ DOC DÃO . Touriga Nacional Branco CÓD 3000454 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional 100%"
+},
+{
+"id": "sp-3000438",
+"catalogo": "sp",
+"pagina": 43,
+"bbox": [
+56.9,
+115.3,
+125.9,
+334.2
+],
+"ficha": "CABRIZ . Dão . Colheita Selecionada Branco CÓD 3000438 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Encruzado, Bical, Malvasia Fina e Cerceal Branco"
+},
+{
+"id": "sp-3000439",
+"catalogo": "sp",
+"pagina": 43,
+"bbox": [
+152.4,
+117.0,
+219.8,
+331.4
+],
+"ficha": "CABRIZ . Dão . Colheita Selecionada . Rosé CÓD 3000439 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Touriga Nacional e Alfrocheiro"
+},
+{
+"id": "sp-3000453",
+"catalogo": "sp",
+"pagina": 43,
+"bbox": [
+515.6,
+108.4,
+583.0,
+334.8
+],
+"ficha": "CABRIZ . Dão . Colheita Selecionada Tinto CÓD 3000453 Teor alcóolico: 12,5% | Volume: 12 x 375ml Castas Uvas: Alfrocheiro, Aragonez e Touriga Nacional"
+},
+{
+"id": "sp-3000440",
+"catalogo": "sp",
+"pagina": 44,
+"bbox": [
+253.0,
+108.8,
+328.7,
+336.7
+],
+"ficha": "CABRIZ RESERVA . DOC . Dão . Tinto CÓD 3000440 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Alfrocheiro, Aragonez e Touriga Nacional"
+},
+{
+"id": "sp-3000429",
+"catalogo": "sp",
+"pagina": 44,
+"bbox": [
+50.1,
+114.2,
+122.8,
+335.3
+],
+"ficha": "CABRIZ RESERVA . Encruzado . Dão Branco CÓD 3000429  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Encruzado"
+},
+{
+"id": "sp-449",
+"catalogo": "sp",
+"pagina": 44,
+"bbox": [
+354.4,
+114.9,
+428.6,
+334.6
+],
+"ficha": "CABRIZ . Sauvignon Blanc . Dão . Branco CÓD 449 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Sauvignon Blanc"
+},
+{
+"id": "sp-3000455",
+"catalogo": "sp",
+"pagina": 45,
+"bbox": [
+391.7,
+99.6,
+472.7,
+332.8
+],
+"ficha": "CÓD 3000455 Teor alcóolico: 20% | Volume: 6 x 1500ml  Castas Uvas: Touriga Nacional, Tinta  Roriz, Alfrocheiro e Jaen"
+},
+{
+"id": "sp-3000457",
+"catalogo": "sp",
+"pagina": 45,
+"bbox": [
+56.7,
+116.6,
+124.2,
+335.5
+],
+"ficha": "CABRIZ ESPUMANTE . Meio Seco . Dão Branco CÓD 3000457 Teor alcóolico: 9,5% | Volume: 6 x 750ml Castas Uvas: Encruzado, Bical e Malvasia Fina"
+},
+{
+"id": "sp-3000450",
+"catalogo": "sp",
+"pagina": 45,
+"bbox": [
+271.5,
+96.3,
+347.3,
+332.5
+],
+"ficha": "CABRIZ ESPUMANTE . Brut . Dão Branco CÓD 3000450  Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Encruzado, Bical e Malvasia Fina"
+},
+{
+"id": "sp-3000481",
+"catalogo": "sp",
+"pagina": 46,
+"bbox": [
+369.5,
+96.9,
+435.5,
+338.3
+],
+"ficha": "MONTE DA SERRA. BRANCO. DOC TEJO CÓD 3000481 Teor alcóolico: 12,5% | Volume: 6 x 750ml  Castas Uvas: Loureiro 85%, Alvarinho 15%"
+},
+{
+"id": "sp-3000477",
+"catalogo": "sp",
+"pagina": 47,
+"bbox": [
+505.7,
+83.3,
+578.5,
+345.0
+],
+"ficha": "QUINTA DE SÃO JOSÉ. TINTO. RESERVA.  DOC DOURO CÓD 3000477 Teor alcóolico: 14,5% | Volume: 6 x 750ml  Castas Uvas: 40% Touriga Nacional,   30% Touriga Franca, 30% vinhas velhas"
+},
+{
+"id": "sp-3000220",
+"catalogo": "sp",
+"pagina": 52,
+"bbox": [
+199.7,
+116.6,
+268.0,
+334.1
+],
+"ficha": "CHARMING RABBIT . Branco  CÓD 3000220  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Charnonnay 100%"
+},
+{
+"id": "sp-3000272",
+"catalogo": "sp",
+"pagina": 52,
+"bbox": [
+42.5,
+117.3,
+104.0,
+333.2
+],
+"ficha": "SPRING RABBIT . Branco                CÓD 3000272  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Sauvignon Blanc 100%"
+},
+{
+"id": "sp-3000245",
+"catalogo": "sp",
+"pagina": 52,
+"bbox": [
+529.4,
+113.5,
+600.6,
+335.4
+],
+"ficha": "PINk RABBIT . Rosé CÓD 3000245  Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Grenache 70%, Syrah 30%"
+},
+{
+"id": "sp-3000224",
+"catalogo": "sp",
+"pagina": 53,
+"bbox": [
+189.3,
+115.5,
+255.2,
+336.7
+],
+"ficha": "MASTER RABBIT . Tinto  CÓD 3000224  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Syrah 100%"
+},
+{
+"id": "sp-3000223",
+"catalogo": "sp",
+"pagina": 53,
+"bbox": [
+39.2,
+115.7,
+105.2,
+335.3
+],
+"ficha": "MR. RABBIT . Tinto  CÓD 3000223  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon 100%"
+},
+{
+"id": "sp-3000225",
+"catalogo": "sp",
+"pagina": 53,
+"bbox": [
+508.7,
+115.3,
+575.4,
+334.2
+],
+"ficha": "CHATELAIN VALMONT CÔTES DU RHÔNE . Tinto  CÓD 3000225  Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Grenache 80%, Syrah 20%"
+},
+{
+"id": "sp-3000251",
+"catalogo": "sp",
+"pagina": 55,
+"bbox": [
+395.5,
+116.3,
+460.7,
+337.5
+],
+"ficha": "LA VACHE ESPAGNOLE . Tinto CÓD 3000251 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Tempranillo 90%, Monastrell 10%"
+},
+{
+"id": "sp-3000192",
+"catalogo": "sp",
+"pagina": 55,
+"bbox": [
+464.0,
+116.3,
+536.0,
+338.2
+],
+"ficha": "CAVA BONAVAL . Brut . Branco  CÓD 3000192  Teor alcóolico: 11,5% | Volume: 6 x 750ml Castas Uvas: Macabeo 100%"
+},
+{
+"id": "sp-3000269",
+"catalogo": "sp",
+"pagina": 55,
+"bbox": [
+243.6,
+121.3,
+305.8,
+337.2
+],
+"ficha": "LA VACHE ESPAGNOLE . Branco CÓD 3000269  Teor alcóolico: 12% | Volume: 6 x 750ml  Castas Uvas: Macabeo 100%"
+},
+{
+"id": "sp-3000491",
+"catalogo": "sp",
+"pagina": 56,
+"bbox": [
+180.1,
+78.7,
+237.1,
+313.4
+],
+"ficha": "Prado Molar . tinto  CÓD 3000491 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Tempranillo"
+},
+{
+"id": "sp-3000488",
+"catalogo": "sp",
+"pagina": 56,
+"bbox": [
+442.5,
+75.9,
+501.8,
+312.8
+],
+"ficha": "Marqués de Vitoria. Branco. DOC RIOJA CÓD 3000488 Teor alcóolico: 12.5% | Volume: 6 x 750ml Castas Uvas: Viura"
+},
+{
+"id": "sp-3000208",
+"catalogo": "sp",
+"pagina": 59,
+"bbox": [
+356.7,
+115.1,
+419.6,
+334.0
+],
+"ficha": "PINOT NERO CÁ MONTEBELLO Tinto CÓD 3000208 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Pinot Nero 100%"
+},
+{
+"id": "sp-3000209",
+"catalogo": "sp",
+"pagina": 59,
+"bbox": [
+215.4,
+115.4,
+270.9,
+334.4
+],
+"ficha": "PINOT GRIGIO CÁ MONTEBELLO Branco CÓD 3000209 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Pinot Grigio 100%"
+},
+{
+"id": "sp-3000284",
+"catalogo": "sp",
+"pagina": 59,
+"bbox": [
+74.9,
+114.5,
+131.1,
+336.4
+],
+"ficha": "PINOT NERO BIANCO CÁ MONTEBELLO . Branco CÓD 3000284 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Pinot Nero Bianco 100%"
+},
+{
+"id": "sp-3000211",
+"catalogo": "sp",
+"pagina": 60,
+"bbox": [
+44.6,
+116.4,
+100.0,
+335.3
+],
+"ficha": "GAGGIARONE VITGNI GIOVANI Tinto CÓD 3000211 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Croatina 100%"
+},
+{
+"id": "sp-3000290",
+"catalogo": "sp",
+"pagina": 60,
+"bbox": [
+448.5,
+112.9,
+516.7,
+335.6
+],
+"ficha": "NEROPERSO APPASSIMENTO ROSSO VENETO . Tinto CÓD 3000290 Teor alcóolico: 15% | Volume: 6 x 750ml Castas Uvas: uvas tintas típicas do Veneto"
+},
+{
+"id": "sp-3000355",
+"catalogo": "sp",
+"pagina": 60,
+"bbox": [
+532.8,
+114.0,
+597.2,
+336.7
+],
+"ficha": "LA FOGLIATA . Tinto CÓD 3000355 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Primitivo Puglia"
+},
+{
+"id": "sp-3000291",
+"catalogo": "sp",
+"pagina": 61,
+"bbox": [
+502.6,
+74.5,
+568.6,
+306.1
+],
+"ficha": "LIBURNA NERO D’AVOLA . Tinto  CÓD 3000291  Teor alcóolico: 13% | Volume: 6 x 750ml  Castas Uvas: Nero d’Avola 100%"
+},
+{
+"id": "sp-3000515",
+"catalogo": "sp",
+"pagina": 61,
+"bbox": [
+238.6,
+70.3,
+317.3,
+306.4
+],
+"ficha": "LIBURNA NERELLO MASCALESE . Rose  CÓD 3000515  Teor alcóolico: 12% | Volume: 6 x 750ml  Castas Uvas:  100% Nerello Mascales"
+},
+{
+"id": "sp-3000412",
+"catalogo": "sp",
+"pagina": 62,
+"bbox": [
+424.2,
+113.5,
+499.2,
+337.7
+],
+"ficha": "CARPINO DOC RICCHI . Tinto CÓD 3000412 Teor alcóolico: 15,5% | Volume: 6 x 750ml Castas Uvas: Merlot"
+},
+{
+"id": "sp-3000215",
+"catalogo": "sp",
+"pagina": 62,
+"bbox": [
+139.8,
+114.7,
+214.0,
+337.4
+],
+"ficha": "MANDORLO RICCHI . Branco CÓD 3000215 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Tocai Friulano"
+},
+{
+"id": "sp-3000414",
+"catalogo": "sp",
+"pagina": 62,
+"bbox": [
+329.8,
+114.7,
+404.8,
+338.1
+],
+"ficha": "LUGANA DOC RICCHI . Branco CÓD 3000414 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Turbiana"
+},
+{
+"id": "sp-3000407",
+"catalogo": "sp",
+"pagina": 63,
+"bbox": [
+54.5,
+115.5,
+128.7,
+341.1
+],
+"ficha": "ICIOTTOLI DOC RICCHI . Tinto CÓD 3000407 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Cabernet Franc e Cabernet Sauvignon"
+},
+{
+"id": "sp-3000408",
+"catalogo": "sp",
+"pagina": 63,
+"bbox": [
+325.3,
+114.5,
+399.5,
+337.2
+],
+"ficha": "CORNALINO RICCHI . Tinto CÓD 3000408 Teor alcóolico: 14% | Volume: 6 x 750ml Castas Uvas: Merlot e Cabernet"
+},
+{
+"id": "sp-3000410",
+"catalogo": "sp",
+"pagina": 63,
+"bbox": [
+419.4,
+115.5,
+493.7,
+338.1
+],
+"ficha": "LA CASINA BIANCO DOC RICCHI Branco CÓD 3000410 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Garganega, Trebbiano Toscano e Chardonnay"
+},
+{
+"id": "sp-3000388",
+"catalogo": "sp",
+"pagina": 64,
+"bbox": [
+259.5,
+114.2,
+319.4,
+334.6
+],
+"ficha": "TORRE ROMANICA ROSSO . Tinto CÓD 3000388 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Blend Montepulciano, Syrah e Cabernet"
+},
+{
+"id": "sp-3000405",
+"catalogo": "sp",
+"pagina": 64,
+"bbox": [
+495.4,
+107.0,
+572.6,
+339.4
+],
+"ficha": "TORRE ROMANICA . BIANCO . Branco CÓD 3000405 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Trebbiano e Chardonnay"
+},
+{
+"id": "sp-3000406",
+"catalogo": "sp",
+"pagina": 65,
+"bbox": [
+217.0,
+114.2,
+279.3,
+334.6
+],
+"ficha": "TORRE ROMANICA Sangiovese . Tinto CÓD 3000406 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Sangiovese 100%"
+},
+{
+"id": "sp-3000389",
+"catalogo": "sp",
+"pagina": 65,
+"bbox": [
+510.0,
+114.2,
+577.5,
+333.8
+],
+"ficha": "TORRE ROMANICA . Primitivo . Tinto CÓD 3000389 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Primitivo 100%"
+},
+{
+"id": "sp-3000428",
+"catalogo": "sp",
+"pagina": 65,
+"bbox": [
+79.8,
+116.3,
+144.3,
+337.5
+],
+"ficha": "TORRE ROMANICA . Pinot Grigio Branco CÓD 3000428 Teor alcóolico: 12% | Volume: 6 x 750ML Castas Uvas: Pinot Grigio 100%"
+},
+{
+"id": "sp-3000263",
+"catalogo": "sp",
+"pagina": 67,
+"bbox": [
+517.1,
+116.1,
+574.1,
+333.6
+],
+"ficha": "NEW ROADS . Tinto CÓD 3000263 Teor alcóolico: 13,2% | Volume: 6 x 750ml Castas Uvas: Malbec 20%, Tempranillo 40%, Bonarda 20%, Bonamico 20%"
+},
+{
+"id": "sp-3000271",
+"catalogo": "sp",
+"pagina": 67,
+"bbox": [
+308.2,
+118.0,
+363.7,
+334.6
+],
+"ficha": "NEW ROADS . Branco CÓD 3000271 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Ugniblanc 40%, Chenin 30%, Pedro Gimenez 30%"
+},
+{
+"id": "sp-3000382",
+"catalogo": "sp",
+"pagina": 68,
+"bbox": [
+512.9,
+115.4,
+587.9,
+334.3
+],
+"ficha": "VIÑAS DEL TANGO . Varietal . Rosé CÓD 3000382 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Malbec 100%"
+},
+{
+"id": "sp-3000404",
+"catalogo": "sp",
+"pagina": 68,
+"bbox": [
+209.4,
+114.2,
+267.1,
+335.4
+],
+"ficha": "VIÑAS DEL TANGO . Varietal Torrontés . Branco CÓD 3000404 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Torronté 100%"
+},
+{
+"id": "sp-3000381",
+"catalogo": "sp",
+"pagina": 68,
+"bbox": [
+57.1,
+115.4,
+108.8,
+335.8
+],
+"ficha": "VIÑAS DEL TANGO . Varietal Chardonnay . Branco CÓD 3000381 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Chardonnay 100%"
+},
+{
+"id": "sp-3000402",
+"catalogo": "sp",
+"pagina": 69,
+"bbox": [
+58.1,
+111.4,
+130.1,
+337.1
+],
+"ficha": "VIÑAS DEL TANGO . Varietal Cabernet Franc . Tinto CÓD 3000402 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Cabernet Franc 100%"
+},
+{
+"id": "sp-3000403",
+"catalogo": "sp",
+"pagina": 69,
+"bbox": [
+277.5,
+106.4,
+351.7,
+336.6
+],
+"ficha": "VIÑAS DEL TANGO . Varietal Cabernet Sauvignon . Tinto CÓD 3000403 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon 100%"
+},
+{
+"id": "sp-3000387",
+"catalogo": "sp",
+"pagina": 69,
+"bbox": [
+502.4,
+114.2,
+572.9,
+336.9
+],
+"ficha": "VIÑAS DEL TANGO . Selection Cabernet Sauvignon Tinto CÓD 3000387 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon 100%"
+},
+{
+"id": "sp-3000360",
+"catalogo": "sp",
+"pagina": 71,
+"bbox": [
+360.9,
+118.4,
+417.1,
+332.8
+],
+"ficha": "ISLA NEGRA . Reserva . Cabernet Sauvignon . Tinto CÓD 3000360 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon 100%"
+},
+{
+"id": "sp-3000362",
+"catalogo": "sp",
+"pagina": 71,
+"bbox": [
+525.3,
+113.4,
+595.1,
+336.8
+],
+"ficha": "ISLA NEGRA . Reserva . Merlot . Tinto CÓD 3000362 Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Merlot 100%"
+},
+{
+"id": "sp-3000363",
+"catalogo": "sp",
+"pagina": 71,
+"bbox": [
+268.4,
+115.4,
+339.7,
+336.6
+],
+"ficha": "ISLA NEGRA . Reserva . Sauvignon Blanc . Branco CÓD 3000363 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Sauvignon Blanc 100%"
+},
+{
+"id": "sp-3000373",
+"catalogo": "sp",
+"pagina": 72,
+"bbox": [
+286.0,
+116.6,
+356.5,
+334.0
+],
+"ficha": "PASO DE LOS ANDES . Varietal . Syrah Tinto CÓD 3000373 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Syrah 100%"
+},
+{
+"id": "sp-376",
+"catalogo": "sp",
+"pagina": 72,
+"bbox": [
+373.0,
+115.1,
+436.7,
+337.8
+],
+"ficha": "PASO DE LOS ANDES . Reserva Carmenere . Tinto CÓD 376 Teor alcóolico: 13,5% | Volume: 6 x 750ml Castas Uvas: Carmenere 100%"
+},
+{
+"id": "sp-374",
+"catalogo": "sp",
+"pagina": 73,
+"bbox": [
+139.0,
+113.6,
+203.5,
+333.3
+],
+"ficha": "PASO DE LOS ANDES . Moskato Blanco Branco Suave  CÓD 374  Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Sauvignon Blanc, Semelion e Moscatel"
+},
+{
+"id": "sp-1000372",
+"catalogo": "sp",
+"pagina": 73,
+"bbox": [
+336.5,
+113.6,
+403.3,
+335.5
+],
+"ficha": "PASO DE LOS ANDES . Varietal . Rosé CÓD 1000372 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon 100%"
+},
+{
+"id": "sp-3000369",
+"catalogo": "sp",
+"pagina": 73,
+"bbox": [
+407.9,
+95.2,
+522.6,
+335.1
+],
+"ficha": "Cabernet Sauvignon . Tinto CÓD 3000369  Teor alcóolico: 13% | Volume: 6 x 750ml  Castas Uvas: Cabernet Sauvignon 100%"
+},
+{
+"id": "sp-3000370",
+"catalogo": "sp",
+"pagina": 73,
+"bbox": [
+503.6,
+97.6,
+616.1,
+333.0
+],
+"ficha": "PASO DE LOS ANDES . Varietal Carmenere . Tinto  CÓD 3000370  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Carmenere 100%"
+},
+{
+"id": "sp-3000511",
+"catalogo": "sp",
+"pagina": 74,
+"bbox": [
+470.7,
+101.3,
+535.9,
+321.7
+],
+"ficha": "Relatos de Valpa . Branco  CÓD 3000511 Teor alcóolico: 8% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon e Carmenere"
+},
+{
+"id": "sp-3000506",
+"catalogo": "sp",
+"pagina": 75,
+"bbox": [
+136.0,
+117.4,
+209.4,
+334.1
+],
+"ficha": "Relatos de VALPA . Branco  CÓD 3000506 Teor alcóolico: 12% | Volume: 24 x 187ml Castas Uvas: 100% Chardonnay"
+},
+{
+"id": "sp-3000507",
+"catalogo": "sp",
+"pagina": 75,
+"bbox": [
+200.5,
+120.5,
+274.0,
+337.9
+],
+"ficha": "Relatos de VALPA. Tinto. Cab. Sauvignon CÓD 3000507 Teor alcóolico: 12,5% | Volume: 24 x 187ml Castas Uvas: 100% Cabernet Sauvignon"
+},
+{
+"id": "sp-3000512",
+"catalogo": "sp",
+"pagina": 76,
+"bbox": [
+472.7,
+142.5,
+520.7,
+315.7
+],
+"ficha": "Relatos de VALPA. Tinto.  CÓD 3000512 Teor alcóolico: 12,5% | Volume: 4 x 3000ml Castas Uvas: 100% Cabernet Sauvignon e Carmenere"
+},
+{
+"id": "sp-3000470",
+"catalogo": "sp",
+"pagina": 78,
+"bbox": [
+510.1,
+112.4,
+582.1,
+338.0
+],
+"ficha": "STORMHOEK . Pinot Grigio . Branco CÓD 3000470  Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: Pinot Grigio 100%"
+},
+{
+"id": "sp-3000469",
+"catalogo": "sp",
+"pagina": 78,
+"bbox": [
+288.0,
+116.4,
+348.0,
+334.6
+],
+"ficha": "STORMHOEK . Chardonnay |Viognier Branco  CÓD 3000469  Teor alcóolico: 12,5% | Volume: 6 x 750ml Castas Uvas: Viognier 100%"
+},
+{
+"id": "sp-3000472",
+"catalogo": "sp",
+"pagina": 79,
+"bbox": [
+287.5,
+118.4,
+348.3,
+334.3
+],
+"ficha": "STORMHOEK  . Pinotage . Tinto  CÓD 3000472  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: 100% Pinotage"
+},
+{
+"id": "sp-3000475",
+"catalogo": "sp",
+"pagina": 79,
+"bbox": [
+401.9,
+118.8,
+460.4,
+334.0
+],
+"ficha": "STORMHOEK . Cabernet Sauvignon Merlot . Tinto  CÓD 3000475  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Cabernet Sauvignon e Merlot"
+},
+{
+"id": "sp-3000471",
+"catalogo": "sp",
+"pagina": 79,
+"bbox": [
+60.5,
+117.8,
+121.2,
+333.7
+],
+"ficha": "STORMHOEK . Pinotage|Malbec . Tinto CÓD 3000471  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Pinotage e Malbec"
+},
+{
+"id": "sp-3000474",
+"catalogo": "sp",
+"pagina": 79,
+"bbox": [
+505.9,
+95.9,
+580.8,
+346.3
+],
+"ficha": "STORMHOEK  . Syrah . Tinto  CÓD 3000474  Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Syrah 100%"
+},
+{
+"id": "sp-3000476",
+"catalogo": "sp",
+"pagina": 80,
+"bbox": [
+136.2,
+59.5,
+215.6,
+342.1
+],
+"ficha": "STORMHOEK . Pure Syrah . Tinto  CÓD 3000476  Teor alcóolico: 0,5% | Volume: 6 x 750ml Castas Uvas: Syrah 100%"
+},
+{
+"id": "sp-3000934",
+"catalogo": "sp",
+"pagina": 80,
+"bbox": [
+203.4,
+59.5,
+282.9,
+342.1
+],
+"ficha": "STORMHOEK  . Premium. Chenin Blanc. Branco  CÓD 3000934 Teor alcóolico: 12% | Volume: 6 x 750ml Castas Uvas: 100% Chenin Blanc"
+},
+{
+"id": "sp-3000937",
+"catalogo": "sp",
+"pagina": 80,
+"bbox": [
+486.6,
+83.0,
+550.3,
+343.2
+],
+"ficha": "STORMHOEK  . Premium. Pinotage. Tinto  CÓD 3000937 Teor alcóolico: 13% | Volume: 6 x 750ml Castas Uvas: Pinotage 100%"
+},
+{
+"id": "han-p4-293-54",
+"catalogo": "hannover",
+"pagina": 4,
+"bbox": [
+293.0,
+54.7,
+362.8,
+278.3
+],
+"ficha": "Charlotte BRUT BRANCO tradicional"
+},
+{
+"id": "han-p4-22-307",
+"catalogo": "hannover",
+"pagina": 4,
+"bbox": [
+22.8,
+307.5,
+89.6,
+525.1
+],
+"ficha": "Charlotte brut rosé tradicional"
+},
+{
+"id": "han-p5-9-38",
+"catalogo": "hannover",
+"pagina": 5,
+"bbox": [
+9.2,
+38.9,
+103.0,
+294.7
+],
+"ficha": "el supremo blend tinto el supremo blend tinto"
+},
+{
+"id": "han-p5-280-35",
+"catalogo": "hannover",
+"pagina": 5,
+"bbox": [
+280.9,
+35.0,
+376.9,
+294.6
+],
+"ficha": "el supremo blend branco el supremo blend branco"
+},
+{
+"id": "han-p6-20-45",
+"catalogo": "hannover",
+"pagina": 6,
+"bbox": [
+20.4,
+45.2,
+93.9,
+286.1
+],
+"ficha": "serrera clásico malbec"
+},
+{
+"id": "han-p6-292-45",
+"catalogo": "hannover",
+"pagina": 6,
+"bbox": [
+292.6,
+45.2,
+366.1,
+285.3
+],
+"ficha": "serrera clásico CABERNET SAUVIGNON"
+},
+{
+"id": "han-p6-19-293",
+"catalogo": "hannover",
+"pagina": 6,
+"bbox": [
+19.6,
+293.4,
+93.8,
+536.5
+],
+"ficha": "serrera clásico chardonnay"
+},
+{
+"id": "han-p6-283-302",
+"catalogo": "hannover",
+"pagina": 6,
+"bbox": [
+283.3,
+302.5,
+371.8,
+532.1
+],
+"ficha": "SERRERA MALBEC RESERVA"
+},
+{
+"id": "han-p6-15-546",
+"catalogo": "hannover",
+"pagina": 6,
+"bbox": [
+15.1,
+546.8,
+93.1,
+779.4
+],
+"ficha": "SERRERA MALBEC GRAN GUARDA"
+},
+{
+"id": "han-p8-16-48",
+"catalogo": "hannover",
+"pagina": 8,
+"bbox": [
+16.7,
+48.3,
+96.3,
+287.7
+],
+"ficha": "VIEJO FEO CABERNET SAUVIGNON RESERVA"
+},
+{
+"id": "han-p8-289-47",
+"catalogo": "hannover",
+"pagina": 8,
+"bbox": [
+289.0,
+47.9,
+369.2,
+288.8
+],
+"ficha": "VIEJO FEO CARMÉNÈRE RESERVA"
+},
+{
+"id": "han-p8-10-289",
+"catalogo": "hannover",
+"pagina": 8,
+"bbox": [
+10.2,
+289.9,
+99.4,
+533.8
+],
+"ficha": "VIEJO FEO PINOT NOIR RESERVA"
+},
+{
+"id": "han-p8-286-301",
+"catalogo": "hannover",
+"pagina": 8,
+"bbox": [
+286.4,
+301.0,
+368.9,
+541.1
+],
+"ficha": "VIEJO FEO PINOT NOIR ROSÉ"
+},
+{
+"id": "han-p8-17-542",
+"catalogo": "hannover",
+"pagina": 8,
+"bbox": [
+17.1,
+542.0,
+92.9,
+780.6
+],
+"ficha": "VIEJO FEO CHARDONNAY VIEJO FEO CHARDONNAY"
+},
+{
+"id": "han-p8-276-530",
+"catalogo": "hannover",
+"pagina": 8,
+"bbox": [
+276.8,
+530.0,
+378.1,
+800.1
+],
+"ficha": "VIEJO FEO SAUVIGNON BLANC VIEJO FEO SAUVIGNON BLANC"
+},
+{
+"id": "han-p9-20-55",
+"catalogo": "hannover",
+"pagina": 9,
+"bbox": [
+20.5,
+55.1,
+91.8,
+279.5
+],
+"ficha": "MERLOT GRAN RESERVA"
+},
+{
+"id": "han-p9-20-303",
+"catalogo": "hannover",
+"pagina": 9,
+"bbox": [
+20.2,
+303.0,
+92.2,
+529.5
+],
+"ficha": "MERLOT GRAN RESERVA"
+},
+{
+"id": "han-p9-277-44",
+"catalogo": "hannover",
+"pagina": 9,
+"bbox": [
+277.8,
+44.2,
+379.1,
+301.5
+],
+"ficha": "CARMÉNÈRE GRAN RESERVA"
+},
+{
+"id": "han-p9-21-547",
+"catalogo": "hannover",
+"pagina": 9,
+"bbox": [
+21.4,
+547.6,
+93.5,
+775.7
+],
+"ficha": "VIEJO FEO CABERNET SAUVIGNON GRAN RESERVA"
+},
+{
+"id": "han-p10-23-49",
+"catalogo": "hannover",
+"pagina": 10,
+"bbox": [
+23.1,
+49.9,
+92.1,
+283.2
+],
+"ficha": "EL ROSAL SAUVIGNON BLANC EL ROSAL SAUVIGNON BLANC"
+},
+{
+"id": "han-p10-295-48",
+"catalogo": "hannover",
+"pagina": 10,
+"bbox": [
+295.1,
+48.2,
+364.9,
+283.0
+],
+"ficha": "EL ROSAL RESERVA CARMÉNÈRE"
+},
+{
+"id": "han-p10-18-299",
+"catalogo": "hannover",
+"pagina": 10,
+"bbox": [
+18.6,
+299.2,
+96.6,
+538.5
+],
+"ficha": "EL ROSAL RESERVA PINOT NOIR"
+},
+{
+"id": "han-p11-277-41",
+"catalogo": "hannover",
+"pagina": 11,
+"bbox": [
+277.8,
+41.1,
+383.6,
+309.7
+],
+"ficha": "EL ROSAL WINEMARKER'S COLLECTION CHARDONNAY"
+},
+{
+"id": "han-p11-22-51",
+"catalogo": "hannover",
+"pagina": 11,
+"bbox": [
+22.5,
+51.4,
+95.2,
+283.2
+],
+"ficha": "EL ROSAL WINEMARKER'S COLLECTION CABERNET SAUVIGNON"
+},
+{
+"id": "han-p11-18-295",
+"catalogo": "hannover",
+"pagina": 11,
+"bbox": [
+18.5,
+295.9,
+98.1,
+539.8
+],
+"ficha": "EL ROSAL FAMILY SIGNATURE BLEND"
+},
+{
+"id": "han-p11-284-305",
+"catalogo": "hannover",
+"pagina": 11,
+"bbox": [
+284.4,
+305.3,
+375.9,
+537.1
+],
+"ficha": "EL ROSAL FAMILY SIGNATURE RHB"
+},
+{
+"id": "han-p12-274-307",
+"catalogo": "hannover",
+"pagina": 12,
+"bbox": [
+274.2,
+307.9,
+378.5,
+549.5
+],
+"ficha": "100 AÑOS TANNAT OAK AGED"
+},
+{
+"id": "han-p12-12-50",
+"catalogo": "hannover",
+"pagina": 12,
+"bbox": [
+12.0,
+50.5,
+99.1,
+293.5
+],
+"ficha": "100 AÑOS CLÁSICO TANNAT"
+},
+{
+"id": "han-p12-283-50",
+"catalogo": "hannover",
+"pagina": 12,
+"bbox": [
+283.0,
+50.5,
+370.0,
+292.8
+],
+"ficha": "100 AÑOS CLÁSICO CHARDONNAY"
+},
+{
+"id": "han-p13-19-295",
+"catalogo": "hannover",
+"pagina": 13,
+"bbox": [
+19.0,
+295.6,
+94.1,
+540.2
+],
+"ficha": "IJALBA CRIANZA IJALBA CRIANZA"
+},
+{
+"id": "han-p13-290-295",
+"catalogo": "hannover",
+"pagina": 13,
+"bbox": [
+290.3,
+295.6,
+365.3,
+540.2
+],
+"ficha": "IJALBA CUVÉE IJALBA CUVÉE"
+},
+{
+"id": "han-p13-18-51",
+"catalogo": "hannover",
+"pagina": 13,
+"bbox": [
+18.3,
+51.9,
+91.8,
+283.0
+],
+"ficha": "IJALBA TEMPRANILLO IJALBA TEMPRANILLO"
+},
+{
+"id": "han-p13-292-51",
+"catalogo": "hannover",
+"pagina": 13,
+"bbox": [
+292.1,
+51.9,
+365.6,
+283.0
+],
+"ficha": "IJALBA VIURA IJALBA VIURA"
+},
+{
+"id": "han-p14-12-50",
+"catalogo": "hannover",
+"pagina": 14,
+"bbox": [
+12.8,
+50.5,
+97.5,
+299.6
+],
+"ficha": "LES JASSES TINTO SYRAH-GRENACHE"
+},
+{
+"id": "han-p14-287-49",
+"catalogo": "hannover",
+"pagina": 14,
+"bbox": [
+287.0,
+49.9,
+371.8,
+299.7
+],
+"ficha": "LES JASSES ROSÉ CINSAULT-GRENACHE"
+},
+{
+"id": "han-p14-10-295",
+"catalogo": "hannover",
+"pagina": 14,
+"bbox": [
+10.3,
+295.1,
+99.6,
+557.0
+],
+"ficha": "LES JASSES BRANCO VERMENTINO-ROUSSANNE"
+}
+]
+}
