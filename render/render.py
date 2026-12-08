@@ -135,7 +135,9 @@ def wine(k, n, t, s):
         cut(os.path.join(ROOT, "assets", "catalogos", s["catalogo"] + ".pdf"), int(s["pagina"]), s["bbox"], path)
     src = "file://" + path
     return top(k, n, t) + (f'<div style="display:flex;gap:56px;align-items:center">'
-        f'<img src="{src}" style="height:860px;max-width:330px;object-fit:contain;flex:none;filter:drop-shadow(0 24px 30px rgba(0,0,0,0.35))">'
+        f'<div style="flex:none;width:340px;height:900px;border-radius:28px;display:flex;align-items:center;justify-content:center;'
+        f'background:radial-gradient(ellipse at 50% 38%,#FFFDF8 0%,#F3EBDC 58%,#E2D4BC 100%);box-shadow:0 30px 60px rgba(0,0,0,0.35),inset 0 0 0 1px rgba(255,255,255,0.6)">'
+        f'<img src="{src}" style="height:800px;max-width:280px;object-fit:contain;filter:drop-shadow(0 18px 16px rgba(60,40,20,0.35))"></div>'
         f'<div style="display:flex;flex-direction:column;gap:26px;min-width:0">'
         f'<div style="font-size:24px;letter-spacing:0.18em;font-weight:600;color:{GOLD}">{e(s.get("label"))}</div>'
         f'<h2 style="{H1};font-size:62px;line-height:1.08">{e(s["name"])}</h2>'
