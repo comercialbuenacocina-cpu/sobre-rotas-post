@@ -50,7 +50,8 @@ def foot(small=False):
             f'<div style="display:flex;justify-content:space-between;align-items:center;font-size:24px;color:{MUTED}">'
             f'<span style="display:flex;align-items:center;gap:20px">{lg}'
             f'<span style="font-weight:600;color:{CREAM}">{HANDLE}</span></span>'
-            f"<span>Matheus D'Agostini · Sommelier</span></div></div>")
+            f'<span style="display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;white-space:nowrap">'
+            f'<span style="font-weight:600;color:{CREAM}">Matheus D\'Agostini</span><span>Somm e Rep. Comercial</span></span></div></div>')
 
 
 THEMES = {
