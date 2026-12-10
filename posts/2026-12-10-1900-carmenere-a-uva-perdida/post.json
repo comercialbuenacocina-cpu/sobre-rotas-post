@@ -1,0 +1,16 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-10-1900",
+ "is_ai_generated": false,
+ "kicker": "A UVA PERDIDA",
+ "caption": "Essa uva passou mais de um século escondida com o nome errado. 🍷🇨🇱\n\nA Carménère nasceu em Bordeaux, quase sumiu da França depois da filoxera e sobreviveu no Chile, onde foi plantada como se fosse Merlot. Só em 1994 alguém percebeu o engano. Hoje ela é a assinatura do vinho chileno.\n\nNa abertura, o Viejo Feo Carménère, do Vale do Maule: violeta profundo, amora, chocolate e café.\n\n💬 Você já conhecia essa história? Conta aqui 👇\n📲 Manda pra quem só bebe Cabernet\n💾 Salva pra próxima compra\n\nQuer escolher vinho sem medo, no mercado ou no restaurante? O guia completo está no link da bio.\n\n#carmenere #vinhochileno #historiadovinho #dicasdevinho #vinhosemmedo #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "han-p8-289-47", "catalogo": "hannover", "pagina": 8, "bbox": [289.0, 47.9, 369.2, 288.8], "label": "CARMÉNÈRE · MAULE, CHILE", "name": "Viejo Feo Carménère", "title": "A uva que o mundo achou que tinha perdido.", "body": "Violeta profundo, com amora, chocolate e café. Corpo médio e fruta macia. Arraste para a história →", "facts": "100% Carménère · 6 meses em carvalho · 13,5%"},
+  {"type": "item", "label": "01", "title": "Ela nasceu em Bordeaux", "body": "Por muito tempo, a Carménère fez parte dos vinhos de Bordeaux, na França, ao lado de Cabernet Sauvignon e Merlot."},
+  {"type": "item", "label": "02", "title": "Uma praga quase a apagou", "body": "No século XIX, a filoxera devastou os vinhedos da Europa. Na hora de replantar, a Carménère quase desapareceu da França."},
+  {"type": "item", "label": "03", "title": "Escondida no Chile como Merlot", "body": "Mudas tinham chegado ao Chile antes da praga. Por mais de cem anos, ela foi plantada e vendida como se fosse Merlot."},
+  {"type": "item", "label": "04", "title": "Reencontrada em 1994", "body": "Um especialista francês em uvas identificou a Carménère nos vinhedos chilenos. Desde então, ela virou a assinatura do Chile."},
+  {"type": "item", "label": "05", "title": "Como aproveitar a sua", "body": "Sirva entre 16 e 18 °C. Fica ótima com massas e carnes, ou sozinha, numa noite sem pressa. Se achar intensa, deixe respirar na taça."},
+  {"type": "cta", "title": "Você já conhecia essa história?", "body": "Conta nos comentários e manda pra quem só bebe Cabernet. Pra escolher vinho sem medo, o guia completo está no link da bio.", "btn": "LINK NA BIO", "save": "Salve para a próxima compra"}
+ ]
+}

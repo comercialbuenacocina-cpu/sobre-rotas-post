@@ -1,0 +1,16 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-10-1200",
+ "is_ai_generated": false,
+ "kicker": "ESPUMANTE SEM ERRO",
+ "caption": "Charmat ou Tradicional? Essa palavrinha no rótulo muda tudo no seu espumante de fim de ano. 🥂\n\nOs dois métodos fazem a bolha nascer numa segunda fermentação. A diferença é onde ela acontece: no tanque (Charmat), com mais fruta e frescor, ou na própria garrafa (Tradicional), com bolha mais fina e notas de pão. E os dois exemplos do carrossel são aqui da Serra Gaúcha.\n\n💬 Qual vai na sua ceia? Comenta CHARMAT ou TRADICIONAL 👇\n💾 Salva pra hora da compra\n📲 Manda pra quem vai levar o espumante da festa\n\nPra nunca mais errar no vinho, no mercado ou no restaurante, o guia completo está no link da bio.\n\n#espumante #espumantebrasileiro #serragaucha #dicasdevinho #vinhosemmedo #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "cover", "title": "Charmat ou Tradicional? Escolha sem erro", "sub": "O que o rótulo do espumante está te contando →"},
+  {"type": "item", "label": "01", "title": "Charmat: a bolha nasce no tanque", "body": "A segunda fermentação, que cria o gás, acontece em tanques de inox. Resultado: frescor e aroma de fruta e flor. Ótimo pra brindar."},
+  {"type": "wine", "id": "han-p4-22-54", "catalogo": "hannover", "pagina": 4, "bbox": [22, 54, 92, 280], "label": "CHARMAT · SERRA GAÚCHA", "name": "Charlotte Prosecco", "title": "Leve, fresco e de bolha alegre.", "body": "Da Vinícola Aurora. Vai bem com saladas, peixes, frutos do mar e queijos leves.", "facts": "100% Prosecco · 11,7% de álcool"},
+  {"type": "item", "label": "02", "title": "Tradicional: a bolha nasce na garrafa", "body": "Fermenta na própria garrafa e descansa com as leveduras. Ganha bolha mais fina e notas de pão e brioche. É o método de Champagne."},
+  {"type": "wine", "id": "han-p4-293-54", "catalogo": "hannover", "pagina": 4, "bbox": [293.0, 54.7, 362.8, 278.3], "label": "TRADICIONAL · SERRA GAÚCHA", "name": "Charlotte Brut", "title": "Bolha fina e textura cremosa.", "body": "Da Vinícola Pizzato. Flores brancas, cítricos e pão fresco. Ótimo com entradas, peixes e carnes brancas.", "facts": "95% Chardonnay, 5% Pinot Noir · 12%"},
+  {"type": "item", "label": "03", "title": "Como achar isso no rótulo", "body": "Procure “Método Charmat” ou “Método Tradicional”. E veja o açúcar: Nature e Extra Brut são os mais secos, Brut é seco, Demi-Sec é adocicado."},
+  {"type": "cta", "title": "Qual vai na sua ceia?", "body": "Comenta CHARMAT ou TRADICIONAL. E pra nunca mais errar no mercado ou no restaurante, o guia completo está no link da bio.", "btn": "LINK NA BIO", "save": "Salve para as compras de fim de ano"}
+ ]
+}
