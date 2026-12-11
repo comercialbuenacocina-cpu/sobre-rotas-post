@@ -1,0 +1,16 @@
+{
+  "theme": "vinho",
+  "publish_at": "2026-12-11-0900",
+  "is_ai_generated": false,
+  "kicker": "AMIGO SECRETO",
+  "caption": "Tirou o amigo secreto e não faz ideia do que dar? Vinho resolve, se você escolher direito. 🎁🍷\n\nQuatro atalhos pra acertar o presente sem gastar a mais: pensar em quem vai receber, apostar no espumante, deixar o rótulo bonito trabalhar a seu favor e mandar um bilhetinho com a dica de harmonização.\n\nNo carrossel, dois exemplos: o Julia Florista Reserva, um tinto de Lisboa com um rótulo que é uma homenagem a uma fadista, e o Cava Bonaval Brut, espumante espanhol feito pelo método tradicional.\n\n💾 Salva pra hora de comprar o presente\n📲 Manda pro grupo da firma que tá com amigo secreto marcado\n💬 Você prefere dar tinto ou espumante? Comenta aqui 👇\n\nPra nunca mais errar na escolha do vinho, no mercado ou no restaurante, o guia completo está no link da bio.\n\n#amigosecreto #presentedenatal #vinho #espumante #dicasdevinho #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000345", "catalogo": "sp", "pagina": 18, "bbox": [529.2, 115.3, 601.9, 337.2], "label": "TINTO · LISBOA · PORTUGAL", "name": "Julia Florista Reserva", "title": "O presente que já chega contando uma história", "body": "O rótulo homenageia Júlia Florista, fadista que cantava pelas ruas e tascas da velha Lisboa. É garrafa que puxa conversa na troca.", "facts": "Aragonez, Castelão e Tinta Miúda · 13%"},
+    {"type": "item", "label": "01", "title": "Presente é pra quem recebe", "body": "Não leve o vinho que você ama. Pense no outro: gosta de doce? Vai um espumante. Curte churrasco? Um tinto. Não faz ideia? Siga para a dica 02."},
+    {"type": "item", "label": "02", "title": "Na dúvida, espumante", "body": "É o coringa de dezembro: combina com a ceia, com o brinde da virada e com quase todo mundo. Dificilmente alguém torce o nariz."},
+    {"type": "wine", "id": "sp-3000192", "catalogo": "sp", "pagina": 55, "bbox": [464.0, 116.3, 536.0, 338.2], "label": "CAVA · ESPANHA", "name": "Cava Bonaval Brut", "title": "Bolha fina pra brindar o ano novo", "body": "Cava é o espumante espanhol feito pelo método tradicional, com a segunda fermentação na própria garrafa. Este é 100% Macabeo.", "facts": "Macabeo · 11,5% · Brut"},
+    {"type": "item", "label": "03", "title": "Rótulo bonito conta, sim", "body": "Presente entra pelos olhos. Um rótulo com arte e história vira assunto na hora da troca. Só confira também o país e a uva no rótulo."},
+    {"type": "item", "label": "04", "title": "Mande um bilhete junto", "body": "Escreva em duas linhas com o que servir: \"gelado, com a sobremesa\" ou \"com o churrasco de domingo\". Vale mais que embrulho caro."},
+    {"type": "cta", "title": "Nunca mais erre no vinho", "body": "Do presente ao restaurante, o passo a passo pra escolher sem medo está no guia do link da bio.", "btn": "LINK NA BIO", "save": "Salve pra hora da compra"}
+  ]
+}
