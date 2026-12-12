@@ -8,6 +8,7 @@ post.json:
   "slides": [
     {"type": "wine", "id": "sp-3000444", "catalogo": "sp", "pagina": 39, "bbox": [84,112,149,339], "label": "VINHO VERDE · PORTUGAL", "name": "...", "title": "frase do Afonso", "body": "...", "facts": "uvas · álcool"},
     {"type": "quote", "name": "Afonso", "title": "frase", "body": "...", "photo": "persona.jpg"},
+    {"type": "foto", "img": "fotos/afonso-tinto-varanda.jpg" (ou "url": "https://... foto pública"), "title": "frase curta (opcional)", "body": "linha curta (opcional)", "pos": "center"},
     {"type": "cover", "title": "...", "sub": "..."},
     {"type": "item", "label": "01", "title": "...", "body": "..."},
     {"type": "cta", "title": "...", "body": "...", "btn": "LINK NA BIO", "save": "..."},
@@ -147,7 +148,32 @@ def wine(k, n, t, s):
         f'<p style="margin:0;font-size:24px;line-height:1.4;color:{GOLD}">{e(s.get("facts"))}</p></div></div>') + foot(True)
 
 
-KINDS = {"wine": wine, "quote": quote, "cover": cover, "item": item, "single": single, "cta": cta, "reels": reels}
+def foto(k, n, t, s):
+    # foto em tela cheia (ex.: o Afonso bebendo um vinho); img = caminho dentro de assets/ (ex.: fotos/afonso-tinto-varanda.jpg)
+    if s.get("url"):  # foto pública na internet: o Actions baixa na hora de gerar
+        import tempfile, urllib.request
+        tmp = os.path.join(tempfile.gettempdir(), "foto_" + os.path.basename(s["url"].split("?")[0] or "x.jpg"))
+        urllib.request.urlretrieve(s["url"], tmp)
+        src = "file://" + tmp
+    else:
+        src = "file://" + os.path.join(ROOT, "assets", s["img"])
+    pos = s.get("pos", "center")
+    txt = ""
+    if s.get("title"):
+        txt += (f'<p style="margin:0;font-family:\'Playfair Display\',serif;font-style:italic;font-size:60px;line-height:1.2;'
+                f'color:#FFFFFF;text-shadow:0 2px 18px rgba(0,0,0,0.45)">“{e(s["title"])}”</p>')
+    if s.get("body"):
+        txt += f'<p style="margin:0;font-size:32px;line-height:1.4;color:#F3EBDD;text-shadow:0 2px 12px rgba(0,0,0,0.5)">{e(s["body"])}</p>'
+    return (f'<img src="{src}" style="position:fixed;inset:0;width:100%;height:100%;object-fit:cover;object-position:{pos}">'
+            f'<div style="position:fixed;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.38) 0%,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 48%,rgba(0,0,0,0.72) 100%)"></div>'
+            f'<div style="position:fixed;inset:36px;border:1.5px solid rgba(255,255,255,0.55)"></div>'
+            f'<div style="position:relative">{top(k, n, t)}</div>'
+            f'<div style="position:relative;display:flex;flex-direction:column;gap:28px">{txt}'
+            f'<div style="display:flex;align-items:center;gap:18px">{logo(84)}'
+            f'<span style="font-size:24px;font-weight:600;color:#FFFFFF">{HANDLE}</span></div></div>')
+
+
+KINDS = {"foto": foto, "wine": wine, "quote": quote, "cover": cover, "item": item, "single": single, "cta": cta, "reels": reels}
 
 
 def page(inner, w, h):
