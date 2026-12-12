@@ -1,0 +1,15 @@
+{
+ "theme": "oceano",
+ "publish_at": "2026-12-12-1700",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "caption": "O Afonso surfa há 65 anos e tem quatro regras para o vinho de verão. 🌊🍷\n\nLeve, fresco e com bolha; bolsa térmica em vez de congelador; tampa de rosca sem preconceito; e um copo de água para cada taça.\n\n💾 Salva pras férias\n📲 Manda pra quem vai descer pra praia\n💬 Qual vinho vai na sua bolsa térmica? Conta aqui 👇\n\nQuer escolher vinho sem medo, no mercado ou no restaurante? O guia completo está no link da bio.\n\n#vinhodeverao #espumante #vinhorose #dicasdevinho #vinhosemmedo #sommelier\n\nAfonso é um personagem criado com IA. Beba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "quote", "name": "Afonso", "role": "80 anos, surfista e professor de literatura", "title": "No verão, o vinho também quer ir à praia.", "body": "Mas, como o mar, tem as suas regras. Quatro que aprendi em 65 anos de surf →"},
+  {"type": "item", "label": "01", "title": "Leve, fresco e com bolha", "body": "Brancos, rosés e espumantes gostam do calor lá fora e do frio cá dentro. Tinto encorpado ao sol é surfar de roupa de borracha em janeiro."},
+  {"type": "item", "label": "02", "title": "Bolsa térmica, não congelador", "body": "Gele antes de sair e leve numa bolsa térmica com gelo. No congelador, o vinho é esquecido e a garrafa pode até rachar."},
+  {"type": "item", "label": "03", "title": "Tampa de rosca é amiga", "body": "Na areia ninguém lembra do saca-rolhas. Tampa de rosca não é sinal de vinho ruim, pá: é praticidade e frescor guardado."},
+  {"type": "item", "label": "04", "title": "Um copo de água por taça", "body": "O sol desidrata, e o vinho também. Intercale com água e beba devagar. A boa onda espera por quem tem paciência."},
+  {"type": "cta", "title": "Verão sem medo de errar", "body": "Do mercado ao restaurante: o guia do link da bio ensina a escolher o vinho certo para cada momento.", "btn": "LINK NA BIO", "save": "Salva pras férias"}
+ ]
+}

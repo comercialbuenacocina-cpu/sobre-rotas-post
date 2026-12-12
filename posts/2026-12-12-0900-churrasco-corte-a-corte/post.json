@@ -1,0 +1,16 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-12-0900",
+ "is_ai_generated": false,
+ "kicker": "CHURRASCO SEM ERRO",
+ "caption": "Churrasco de sábado e você não sabe qual vinho levar? A carne escolhe por você. 🔥🍷\n\nGordura pede tanino, corte leve pede tinto jovem, molho ácido pede vinho fresco, e a ordem é sempre do mais leve ao mais encorpado.\n\nNo carrossel, dois tintos que nasceram pra brasa: o Serrera Malbec Reserva, de Mendoza, e o 100 Años Tannat Oak Aged, de Canelones, no Uruguai, a terra do Tannat.\n\n💾 Salva pro próximo churrasco\n📲 Manda pro assador da família\n💬 Malbec ou Tannat na sua grelha? Comenta aqui 👇\n\nPra nunca mais errar na escolha do vinho, no mercado ou no restaurante, o guia completo está no link da bio.\n\n#churrasco #vinhotinto #malbec #tannat #dicasdevinho #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "han-p6-283-302", "catalogo": "hannover", "pagina": 6, "bbox": [283.3, 302.5, 371.8, 532.1], "label": "MALBEC · MENDOZA · ARGENTINA", "name": "Serrera Malbec Reserva", "title": "Churrasco de sábado pede um tinto assim", "body": "Redondo, de taninos suaves e boa acidez. Feito para carnes vermelhas: a abertura certa do seu churrasco →", "facts": "100% Malbec · 14,5% · 8 meses em carvalho"},
+  {"type": "item", "label": "01", "title": "Gordura pede tanino", "body": "Picanha, costela e cupim têm gordura. Tintos de tanino firme, como Tannat, Malbec e Cabernet, limpam a boca a cada garfada."},
+  {"type": "item", "label": "02", "title": "Linguiça e frango? Vá de leve", "body": "Cortes mais leves e bem temperados pedem tinto jovem e frutado, ou um rosé bem gelado. Vinho pesado demais engole o sabor."},
+  {"type": "item", "label": "03", "title": "Molho ácido pede vinho fresco", "body": "Vinagrete e chimichurri deixam o vinho mais apagado. Prefira tintos de boa acidez e sirva um pouco mais frescos."},
+  {"type": "item", "label": "04", "title": "Do leve ao encorpado", "body": "Siga a ordem da grelha: tinto leve com a linguiça, o mais encorpado guardado pra picanha. Assim um vinho não apaga o outro."},
+  {"type": "wine", "id": "han-p12-274-307", "catalogo": "hannover", "pagina": 12, "bbox": [290, 308, 362, 545], "label": "TANNAT · CANELONES · URUGUAI", "name": "100 Años Tannat Oak Aged", "title": "A picanha merece fechar com este", "body": "Bordô quase preto, figo maduro, ameixa, chocolate amargo e baunilha. Feito para picanha e cortes gordos.", "facts": "100% Tannat · 14,5% · 15 meses em carvalho"},
+  {"type": "cta", "title": "Malbec ou Tannat na sua grelha?", "body": "Comenta aqui. E pra escolher vinho sem medo, no mercado ou no restaurante, o guia completo está no link da bio.", "btn": "LINK NA BIO", "save": "Salva pro próximo churrasco"}
+ ]
+}
