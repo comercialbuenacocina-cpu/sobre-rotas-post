@@ -85,7 +85,7 @@ def quote(k, n, t, s):
     return top(k, n, t) + (f'<div style="display:flex;flex-direction:column;gap:40px">'
         f'<div style="display:flex;align-items:center;gap:32px">{photo(s.get("photo", "persona.jpg"), 220)}'
         f'<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:\'Playfair Display\',serif;font-size:48px;font-weight:700;color:{CREAM}">{e(s.get("name", "Afonso"))}</span>'
-        f'<span style="font-size:28px;color:{GOLD}">{e(s.get("role", "surfista, leitor e bebedor de bons vinhos"))}</span></div></div>'
+        + (f'<span style="font-size:28px;color:{GOLD}">{e(s["role"])}</span>' if s.get("role") else '') + '</div></div>'
         f'<p style="margin:0;font-family:\'Playfair Display\',serif;font-style:italic;font-size:64px;line-height:1.25;color:{CREAM}">“{e(s["title"])}”</p>'
         f'<p style="margin:0;font-size:36px;line-height:1.45;color:{MUTED}">{e(s.get("body"))}</p></div>') + foot(True)
 

@@ -7,6 +7,7 @@ Personagem fictício (criado com IA) que apresenta parte dos posts do @sobre_rot
 - **Voz:** frases curtas e bonitas; trata o leitor por "você"; paciência com quem está começando. Usa metáforas de mar e surf ("vinho é como onda: não se força, espera-se a certa") e, quando cabe, uma referência de livro, música ou história. Pitadas leves de português de Portugal ("pá", "miúdos", "uma bica"), sem atrapalhar o leitor brasileiro.
 - **Nunca:** arrogante, técnico demais, fala mal de vinho barato ou de quem gosta de vinho suave.
 - **Visual:** retrato em assets/persona.jpg. Rosto de 80 anos, bem marcado pelo sol e pelo mar, barba branca, braço todo tatuado, sempre de boina, mas vestido como alguém de 36: roupas modernas e despojadas. Prancha, varanda sobre o mar ao pôr do sol.
+- **Não apresentar o Afonso (pedido do Matheus):** ele é o personagem da página e o público já o conhece. Nos posts (slides e legenda) NUNCA escreva idade, "surfista", "professor de literatura", "surfa há X anos", de onde ele é etc. No slide quote, só o nome "Afonso", sem o campo role. A legenda não começa com "O Afonso..."; fale direto do tema (pode dizer "Diz o Afonso:" ou citar a frase dele). A biografia acima é só para orientar a voz e o visual.
 - **Transparência:** posts com a imagem dele vão com o selo de IA do Instagram (is_ai_generated = true).
 
 ## Mistura de conteúdo (para o feed não ficar igual)
