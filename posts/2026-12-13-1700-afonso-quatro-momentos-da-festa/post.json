@@ -1,0 +1,15 @@
+{
+ "theme": "oceano",
+ "publish_at": "2026-12-13-1700",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "caption": "Numa festa, o vinho muda com a hora, como a maré. 🌊🍷\n\nDiz o Afonso: quem chega quer bolha, a entrada pede frescor, o calor pede rosé e o prato principal pede um tinto com história. Quatro garrafas, quatro momentos.\n\nNa porta, o Cabriz Espumante Brut, do Dão, com Encruzado, a uva branca que é orgulho da região. Na entrada, o Les Jasses Branco, do Languedoc: flores no nariz, fruta cristalizada na boca e um final de limão que pede peixe. Na mesa de verão, o Flor de Lisboa Rosé, de Aragonez. E no pernil ou na carne grelhada, o Ijalba Crianza, de Rioja.\n\nRepara num detalhe: Aragonez e Tempranillo são a mesma uva. Em Lisboa vira rosé de verão; em Rioja, passa 12 meses no carvalho e volta com cereja e baunilha. Mesma uva, outro sotaque.\n\n💬 Qual desses momentos é o seu na festa? Conta aqui\n\nQuer saber escolher o vinho certo pra cada hora, no mercado ou no restaurante? O guia está no link da bio.\n\n#vinho #espumante #vinhorose #tempranillo #festadefimdeano #sommelier\n\nAfonso é um personagem criado com IA. Beba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "quote", "name": "Afonso", "title": "Numa festa, o vinho muda com a hora, como a maré.", "body": "Quatro garrafas, quatro momentos. Da porta ao prato principal →"},
+  {"type": "wine", "id": "sp-3000450", "catalogo": "sp", "pagina": 45, "bbox": [271.5, 96.3, 347.3, 332.5], "label": "A CHEGADA · DÃO, PORTUGAL", "name": "Cabriz Espumante Brut", "title": "Bolha seca abre a porta e a conversa.", "body": "Leva Encruzado, a uva branca que é orgulho do Dão, com Bical e Malvasia Fina. Gelado, é o primeiro brinde.", "facts": "Encruzado, Bical e Malvasia Fina · 12,5%"},
+  {"type": "wine", "id": "han-p14-10-295", "catalogo": "hannover", "pagina": 14, "bbox": [10.3, 295.1, 99.6, 557.0], "label": "A ENTRADA · LANGUEDOC", "name": "Les Jasses Branco", "title": "Flores primeiro, limão no fim.", "body": "Encorpado, com frutas cristalizadas e um final fresco e cítrico. Pede peixe, salmão defumado ou aspargos.", "facts": "Vermentino e Roussanne · 13%"},
+  {"type": "wine", "id": "sp-3000349", "catalogo": "sp", "pagina": 26, "bbox": [288.6, 115.3, 348.6, 334.9], "label": "A MESA DE VERÃO · LISBOA", "name": "Flor de Lisboa Rosé", "title": "Aragonez de roupa clara.", "body": "Aragonez é como Portugal chama a Tempranillo em Lisboa e no Alentejo. Em rosé, bem gelado, vai com saladas e petiscos.", "facts": "Aragonez · 13%"},
+  {"type": "wine", "id": "han-p13-19-295", "catalogo": "hannover", "pagina": 13, "bbox": [19.0, 295.6, 94.1, 540.2], "label": "O PRATO PRINCIPAL · RIOJA", "name": "Ijalba Crianza", "title": "A mesma uva, com outro sotaque.", "body": "Tempranillo com um toque de Graciano e 12 meses de carvalho. Cereja, frutas vermelhas e baunilha. Vai com pernil.", "facts": "Tempranillo e Graciano · 14%"},
+  {"type": "cta", "title": "Cada hora pede o seu vinho", "body": "Aprenda a escolher sem medo, no mercado e no restaurante, com o guia do link da bio.", "btn": "LINK NA BIO", "save": "Salva pra festa"}
+ ]
+}

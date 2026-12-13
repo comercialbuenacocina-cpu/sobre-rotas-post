@@ -1,0 +1,16 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-13-0900",
+ "is_ai_generated": false,
+ "kicker": "FESTA SEM ERRO",
+ "caption": "Quantas garrafas comprar pra festa? A conta cabe num guardanapo. 🍷🎉\n\nUma garrafa de 750 ml rende cinco taças bem servidas. Para um jantar de 3 a 4 horas, a regra de bolso é meia garrafa por adulto que bebe, mais uma de reserva. Espumante só para o brinde? Uma garrafa serve umas sete pessoas.\n\nE no calor de dezembro, branco, rosé e espumante acabam primeiro: divida meio a meio com o tinto e deixe tudo gelando cedo. Se sobrar, tampe e guarde na geladeira, que no dia seguinte ainda tem jantar.\n\nNo carrossel, um atalho pra mesa grande: o Porta 6 Double Magnum, três litros de tinto de Lisboa, o mesmo que quatro garrafas.\n\n💾 Guarda esse post pra hora de montar a lista de compras\n📲 E manda pra quem ficou encarregado das bebidas da confraternização\n\nErrar na quantidade é fácil de consertar. Pra acertar na escolha, do mercado ao restaurante, o guia completo está no link da bio.\n\n#vinho #dicasdevinho #festadefimdeano #confraternizacao #vinhosemmedo #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "cover", "title": "Quantas garrafas comprar pra festa?", "sub": "A conta simples que evita faltar (ou sobrar) vinho."},
+  {"type": "item", "label": "01", "title": "1 garrafa = 5 taças", "body": "Uma garrafa tem 750 ml. Numa taça bem servida, de 150 ml, dá cinco. Toda conta começa por aqui."},
+  {"type": "item", "label": "02", "title": "Meia garrafa por convidado", "body": "Regra de bolso para um jantar de 3 a 4 horas: meia garrafa por adulto que bebe. Dez pessoas? Cinco garrafas, e mais uma de reserva."},
+  {"type": "item", "label": "03", "title": "Espumante: 7 brindes por garrafa", "body": "Taça de brinde leva uns 100 ml. Se o espumante é só para a meia-noite, uma garrafa serve umas sete pessoas."},
+  {"type": "wine", "id": "sp-3000250", "catalogo": "sp", "pagina": 9, "bbox": [385.6, 69.6, 468.9, 334.3], "label": "TINTO · LISBOA · PORTUGAL", "name": "Porta 6 Double Magnum", "title": "Uma garrafa, vinte taças.", "body": "Três litros: o mesmo que quatro garrafas comuns. Um atalho para a mesa grande, que ainda vira o assunto da festa.", "facts": "3 L · Aragonez, Castelão e Touriga Nacional · 13,5%"},
+  {"type": "item", "label": "04", "title": "No calor, mais branco e rosé", "body": "Em dezembro, branco, rosé e espumante acabam primeiro. Divida meio a meio com o tinto e deixe tudo gelando cedo."},
+  {"type": "cta", "title": "Agora acerte também na escolha", "body": "O guia Nunca Mais Escolha o Vinho Errado te leva do mercado ao restaurante sem medo.", "btn": "LINK NA BIO", "save": "Salva pra lista de compras"}
+ ]
+}
