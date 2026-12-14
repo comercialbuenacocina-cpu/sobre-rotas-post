@@ -1,0 +1,15 @@
+{
+ "theme": "oceano",
+ "publish_at": "2026-12-15-1700",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "caption": "\"Provar vinho é como ler o mar: primeiro se olha, depois se entra.\" 🌊🍷\n\nDiz o Afonso que ninguém precisa de pose pra provar vinho. Precisa de quatro gestos e um pouco de paciência: olhar a cor contra um guardanapo branco, girar a taça pra o vinho respirar, cheirar duas vezes (a segunda conta mais) e dar um gole pequeno, deixando passear pela boca.\n\nDeu água na boca? É a acidez. Secou a gengiva? É o tanino, não é defeito. Lembrou goiabada, morango, couro, pimenta? Vale tudo. A descrição certa é a que vem da sua memória, não a do rótulo.\n\nManda pra aquele amigo que trava quando o garçom serve a prova. 😉\n\nE se quiser ir além da taça, escolher a garrafa certa no mercado ou no restaurante, o guia completo está no link da bio.\n\n#vinho #degustacao #comoprovarvinho #dicasdevinho #vinhosemmedo #sommelier\n\nAfonso é um personagem criado com IA. Beba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "quote", "name": "Afonso", "title": "Provar vinho é como ler o mar: primeiro se olha, depois se entra.", "body": "Quatro gestos para provar sem pose e sem medo de errar →"},
+  {"type": "item", "label": "01", "title": "Olhe contra o branco", "body": "Incline a taça sobre um guardanapo branco. Tinto mais claro costuma ser mais leve; borda alaranjada indica um vinho com mais idade."},
+  {"type": "item", "label": "02", "title": "Gire sem medo", "body": "Segure pela haste e faça círculos com a taça apoiada na mesa. O vinho ganha ar e solta os aromas. Derramou um pouco? Faz parte, pá."},
+  {"type": "item", "label": "03", "title": "Cheire duas vezes", "body": "A primeira cheirada é tímida; a segunda, depois de girar, conta o resto. Fruta, flor, madeira? Diga o que lembrar, até goiabada."},
+  {"type": "item", "label": "04", "title": "Prove devagar", "body": "Um gole pequeno, que passeie pela boca. Deu água na boca? É acidez. Secou a gengiva? É tanino, não é defeito."},
+  {"type": "cta", "title": "Seu paladar não erra", "body": "Gostou? Então é bom para você. O resto se aprende, e o guia do link na bio ajuda a escolher a garrafa.", "btn": "LINK NA BIO", "save": "Salve pra próxima taça"}
+ ]
+}
