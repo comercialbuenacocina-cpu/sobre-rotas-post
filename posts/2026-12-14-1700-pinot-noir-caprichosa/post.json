@@ -1,0 +1,16 @@
+{
+  "theme": "vinho",
+  "publish_at": "2026-12-14-1700",
+  "is_ai_generated": false,
+  "kicker": "HISTÓRIA NA TAÇA",
+  "caption": "Tem uva que dá trabalho até pra quem planta. A Pinot Noir é a campeã. 🍷\n\nCasca fina, cacho apertado, medo de calor, de chuva e de fungo. Mesmo assim, ela virou uma das uvas mais desejadas do mundo. Nasceu famosa na Borgonha, onde monges da Idade Média estudaram vinhedo por vinhedo onde ela se dava melhor. E ainda tem vida dupla: é uma das uvas clássicas de Champagne e de muitos espumantes aqui da Serra Gaúcha.\n\nNa abertura, o El Rosal Reserva Pinot Noir, do Vale de Casablanca, no Chile, um vale fresco pertinho do Pacífico. Na taça, cor rubi translúcida, framboesa, chá preto e especiarias, taninos sedosos. Pede carne branca, peixe assado ou um queijo leve. Ou seja: é candidata forte pro peru e pro chester da ceia.\n\nDica de verão: uns 30 minutos de geladeira antes de abrir. Ela agradece.\n\n💬 Você já provou uma Pinot Noir? Conta aqui o que achou.\n📲 E manda pra quem jura que tinto bom tem que ser pesado.\n\nQuer saber escolher a uva certa pra cada ocasião, no mercado ou no restaurante? O guia completo está no link da bio.\n\n#pinotnoir #vinhochileno #historiadovinho #ceiadenatal #dicasdevinho #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "han-p10-18-299", "catalogo": "hannover", "pagina": 10, "bbox": [18.6, 299.2, 96.6, 538.5], "label": "CASABLANCA · CHILE", "name": "El Rosal Reserva Pinot Noir", "title": "Talvez a uva mais caprichosa do mundo.", "body": "Framboesa, chá preto e especiarias, com taninos sedosos. Nasceu num vale fresco, perto do Pacífico.", "facts": "100% Pinot Noir · 3 meses em carvalho · 14%"},
+    {"type": "item", "label": "01", "title": "Casca fina, gênio forte", "body": "Casca fina e cachos apertados: sofre com calor, chuva e fungos. Por isso dá vinhos mais claros, leves e delicados."},
+    {"type": "item", "label": "02", "title": "O nome vem da pinha", "body": "A explicação mais aceita: o cacho pequeno e compacto lembra uma pinha, \"pin\" em francês. Daí, Pinot."},
+    {"type": "item", "label": "03", "title": "A casa dela é a Borgonha", "body": "Na França, monges da Idade Média estudaram vinhedo por vinhedo onde ela dava melhor. A ideia de terroir deve muito a eles."},
+    {"type": "item", "label": "04", "title": "Ela também faz bolha", "body": "É uma das uvas clássicas de Champagne e de muitos espumantes da Serra Gaúcha, quase sempre ao lado da Chardonnay."},
+    {"type": "item", "label": "05", "title": "Na ceia e no verão", "body": "Vai bem com peru, chester e peixe assado. No calor, uns 30 minutos de geladeira antes de abrir deixam tudo no ponto."},
+    {"type": "cta", "title": "Já provou uma Pinot Noir?", "body": "Conta nos comentários. E pra escolher a uva certa em cada ocasião, o passo a passo está no meu ebook.", "btn": "LINK NA BIO", "save": "Manda pra quem só bebe tinto pesado"}
+  ]
+}

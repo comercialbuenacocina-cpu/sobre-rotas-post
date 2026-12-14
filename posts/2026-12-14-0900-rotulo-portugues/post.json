@@ -1,0 +1,16 @@
+{
+  "theme": "creme",
+  "publish_at": "2026-12-14-0900",
+  "is_ai_generated": false,
+  "kicker": "RÓTULO SEM MISTÉRIO",
+  "caption": "Rótulo português parece código secreto? Cinco palavras resolvem quase tudo. 🇵🇹🍷\n\nPortugal está em toda gôndola de supermercado, e o fim de ano pede bacalhau na mesa. Só que o rótulo vem cheio de termos que travam quem está começando: DOC, Regional, Colheita Selecionada, Reserva, Garrafeira, Verde.\n\nNa abertura, um exemplo real: o Cabriz Colheita Selecionada Rosé, do Dão, feito de Touriga Nacional e Alfrocheiro. Só de olhar a garrafa você já sabe a região, que ela segue regras de origem e que passou por uma menção de qualidade. Arrasta pro lado que eu explico cada palavra.\n\nE uma que confunde muita gente: Vinho Verde não é cor, é região. Tem verde branco, rosé e até tinto.\n\n💾 Guarda pra consultar na frente da prateleira\n\nLer o rótulo é o primeiro passo. O resto, do mercado ao restaurante, está no guia \"Nunca Mais Escolha o Vinho Errado\", no link da bio.\n\n#vinhoportugues #rotulodevinho #vinhodesupermercado #dicasdevinho #vinhosemmedo #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000439", "catalogo": "sp", "pagina": 43, "bbox": [152.4, 117.0, 219.8, 331.4], "label": "DÃO · PORTUGAL", "name": "Cabriz Colheita Selecionada", "title": "Este rótulo já te conta quase tudo.", "body": "Um rosé do Dão. DOC e Colheita Selecionada: nos próximos slides você aprende a ler essas palavras.", "facts": "Touriga Nacional · Alfrocheiro · 12,5%"},
+    {"type": "item", "label": "01", "title": "DOC: a região tem regras", "body": "Denominação de Origem Controlada. Uvas, cultivo e produção seguem as regras de uma região demarcada, como Dão, Douro ou Alentejo."},
+    {"type": "item", "label": "02", "title": "Regional: mais liberdade", "body": "\"Regional Lisboa\", \"Regional Alentejano\": regras mais flexíveis, inclusive na escolha das uvas. Não quer dizer vinho pior."},
+    {"type": "item", "label": "03", "title": "Colheita Selecionada", "body": "Menção de qualidade: o vinho precisa se destacar na prova. Um bom sinal quando você está em dúvida na gôndola."},
+    {"type": "item", "label": "04", "title": "Reserva e Garrafeira", "body": "Reserva também é menção de qualidade. Garrafeira vai além: o vinho envelhece mais tempo antes de sair, parte dele já na garrafa."},
+    {"type": "item", "label": "05", "title": "Verde não é cor", "body": "Vinho Verde é uma região no norte de Portugal. Tem branco, rosé e até tinto, quase sempre leves e frescos. Ótimos no verão."},
+    {"type": "cta", "title": "Rótulo lido, compra feita", "body": "Esse é só um capítulo. Do mercado ao restaurante, o guia completo pra nunca mais escolher o vinho errado.", "btn": "LINK NA BIO", "save": "Salve pra ler na gôndola"}
+  ]
+}
