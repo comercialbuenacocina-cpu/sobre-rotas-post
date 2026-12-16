@@ -1,0 +1,16 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-17-1200",
+ "is_ai_generated": false,
+ "kicker": "RÓTULO ESPANHOL",
+ "caption": "Crianza não tem nada a ver com criança. É a palavra que conta quanto tempo aquele tinto espanhol descansou antes de chegar até você. 🇪🇸🍷\n\nImagine quatro garrafas da mesma casa, na Rioja, todas de Tempranillo. O que muda é o relógio. O Joven sai cedo, cheio de fruta, pronto para a pizza no meio da semana. O Crianza já passou pelo menos um ano em barrica e aprendeu a falar baixinho de baunilha. O Reserva esperou no mínimo três anos. E o Gran Reserva só deixa a vinícola depois de cinco: é aquele que se abre sem pressa, com a mesa cheia.\n\nEsses prazos são os da Rioja para os tintos. Outras regiões da Espanha têm regras próprias, mas a ordem é a mesma.\n\nO melhor da história: mais tempo não é nota maior, é outro estilo. Se você gosta de fruta fresca, o Joven pode te fazer mais feliz que o Gran Reserva.\n\nGuarde este post para quando parar na prateleira da Espanha. E me conta: você é do time fruta ou do time madeira?\n\nPara ler qualquer rótulo com essa calma, no mercado ou no restaurante, o guia completo está no link da bio.\n\n#vinhoespanhol #rioja #tempranillo #rotulodevinho #dicasdevinho #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "sp-3000487", "catalogo": "sp", "pagina": 56, "bbox": [443, 76, 502, 313], "label": "RIOJA · ESPANHA", "name": "Crianza não é vinho de criança", "title": "É o tempo que ele descansou.", "body": "No tinto espanhol, uma palavra do rótulo conta a idade mínima. Este é o Marqués de Vitoria Crianza. Arraste →", "facts": "Tempranillo · 14,5%"},
+  {"type": "item", "label": "01", "title": "Joven: fruta na frente", "body": "Pouca ou nenhuma madeira. É o tinto para abrir logo, com pizza, petisco e conversa de dia de semana."},
+  {"type": "item", "label": "02", "title": "Crianza: 2 anos, 1 em barrica", "body": "É o mínimo na Rioja. A fruta continua lá, agora com um toque de baunilha. Vai bem com carne grelhada e porco."},
+  {"type": "item", "label": "03", "title": "Reserva: 3 anos de espera", "body": "Pelo menos 1 deles em barrica, o resto entre madeira e garrafa. Mais macio e complexo. Pense em cordeiro ou pernil."},
+  {"type": "wine", "id": "sp-3000485", "catalogo": "sp", "pagina": 56, "bbox": [577, 79, 636, 313], "label": "GRAN RESERVA · RIOJA", "name": "Gran Reserva: 5 anos", "title": "O tinto que esperou por você.", "body": "No mínimo 2 anos em barrica e 2 em garrafa. Para a noite especial, sem pressa. Este é o Marqués de Vitoria.", "facts": "Tempranillo · 14,5%"},
+  {"type": "item", "label": "04", "title": "Mais velho não é melhor", "body": "É estilo, não é nota. Quem ama fruta fresca pode preferir o Joven. Escolha pelo prato e pelo seu gosto, não pela idade."},
+  {"type": "cta", "title": "Agora você lê a Espanha", "body": "E os outros rótulos da prateleira? O guia Nunca Mais Escolha o Vinho Errado vai do mercado ao restaurante.", "btn": "LINK NA BIO", "save": "Guarde pra próxima compra"}
+ ]
+}

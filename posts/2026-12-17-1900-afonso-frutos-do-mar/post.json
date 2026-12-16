@@ -1,0 +1,15 @@
+{
+ "theme": "oceano",
+ "publish_at": "2026-12-17-1900",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "caption": "Mesa de praia, pé na areia, um prato de camarão chegando. E alguém pergunta: que vinho vai com isso? 🦐🌊\n\nDiz o Afonso que basta olhar como o prato foi feito. \"Cru, frito ou na brasa: cada um pede a sua onda.\"\n\nCom o ceviche, ele abre um Sauvignon Blanc do Maule, no Chile. Primeiro vem a flor, depois o damasco, e na boca um frescor de limão que conversa com o limão do prato. Para o camarão frito, um Vinho Verde leve, daqueles que lavam a boca e deixam o próximo camarão com gosto de primeiro. E quando o peixe sai da brasa com a pele tostada, entra um rosé do sul da França, de fruta vermelha e um final que lembra toranja.\n\nE a moqueca? Essa tem dendê e leite de coco, e pede um branco com mais corpo, um Chardonnay, por exemplo. O último slide de dica explica.\n\nVai descer para a praia nas férias? Manda para quem divide a mesa com você. E conta aqui: qual é o seu prato de verão?\n\nPara escolher sem medo também na carta do restaurante, o guia completo está no link da bio.\n\n#frutosdomar #vinhodeverao #vinhoverde #sauvignonblanc #harmonizacao #dicasdevinho\n\nAfonso é um personagem criado com IA. Beba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "quote", "name": "Afonso", "title": "Cru, frito ou na brasa: cada peixe pede a sua onda.", "body": "Três pratos de praia, três vinhos bem gelados e a resposta para a moqueca →"},
+  {"type": "wine", "id": "han-p8-sauvignon", "catalogo": "hannover", "pagina": 8, "bbox": [298, 550, 359, 778], "label": "COM CEVICHE · CHILE", "name": "Viejo Feo Sauvignon Blanc", "title": "Limão gosta de limão.", "body": "Flor e damasco no nariz, cítrico e fresco na boca. O vinho acompanha a acidez do prato em vez de sumir.", "facts": "Sauvignon Blanc · 13,5% · Maule"},
+  {"type": "wine", "id": "sp-3000341", "catalogo": "sp", "pagina": 29, "bbox": [97.9, 116.6, 157.1, 336.2], "label": "COM CAMARÃO FRITO · PORTUGAL", "name": "amo.te Vinho Verde", "title": "Fritura pede um mergulho.", "body": "Leve e de acidez viva, ele limpa a boca entre um camarão e outro. Leve também no álcool.", "facts": "Loureiro, Arinto e Trajadura · 9,5%"},
+  {"type": "wine", "id": "han-p14-287-49", "catalogo": "hannover", "pagina": 14, "bbox": [287, 50, 372, 300], "label": "COM PEIXE NA BRASA · FRANÇA", "name": "Les Jasses Rosé", "title": "A brasa quer um pouco mais de fruta.", "body": "Fruta vermelha, toque mineral e final de toranja. Tem presença para a pele tostada do peixe.", "facts": "Cinsault e Grenache · 13%"},
+  {"type": "item", "label": "E a moqueca?", "title": "Branco com mais corpo", "body": "Dendê e leite de coco enchem a boca. Um Chardonnay acompanha sem desaparecer. Sirva fresco, perto dos 10 graus, não trincando."},
+  {"type": "cta", "title": "O mar já escolheu. E você?", "body": "Na peixaria, no mercado ou na carta do quiosque, o guia do link na bio ajuda a acertar o vinho.", "btn": "LINK NA BIO", "save": "Mande pra turma da praia"}
+ ]
+}
