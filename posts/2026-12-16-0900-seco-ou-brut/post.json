@@ -1,0 +1,16 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-16-0900",
+ "is_ai_generated": false,
+ "kicker": "ESPUMANTE SEM PEGADINHA",
+ "caption": "Espumante \"Seco\" é mais doce que o Brut. Pois é, o rótulo prega essa peça em muita gente. 🥂\n\nO nome engana porque a escala é própria do espumante. Do menos para o mais doce: Nature, Extra Brut, Brut, Seco, Meio Seco (o famoso Demi-Sec) e Doce. Quem pega o \"Seco\" achando que é o mais seco da prateleira leva para casa um vinho com mais açúcar que o Brut.\n\nNa abertura, o Charlotte Brut Rosé, aqui da Serra Gaúcha: cheira a morango e cereja, mas na boca é seco e cremoso. Aroma de fruta não quer dizer açúcar, e essa é outra confusão clássica. Mais adiante, o Cabriz Meio Seco, do Dão, em Portugal, para a turma que torce o nariz para bolha muito seca.\n\nE não tem lado certo. Tem o seu gosto e o que está no prato: com a entrada e o peru, Brut. Com o panetone, um Moscatel.\n\nTira print do slide da escala ou salva o post: ele resolve a compra em dez segundos na frente da gôndola. 📌\n\nEscolher o vinho pelo rótulo, no mercado ou no restaurante, é o que eu ensino no guia do link da bio.\n\n#espumante #espumantebrasileiro #serragaucha #ceiadenatal #dicasdevinho #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "han-p4-22-307", "catalogo": "hannover", "pagina": 4, "bbox": [22.8, 307.5, 89.6, 525.1], "label": "BRUT ROSÉ · SERRA GAÚCHA", "name": "Espumante “Seco” é mais doce que Brut", "title": "Este é Brut: tem menos açúcar que o Seco.", "body": "Charlotte Brut Rosé, da Vinícola Pizzato: morango e cereja no nariz, seco e cremoso na boca.", "facts": "Pinot Noir, Chardonnay e Merlot · 12%"},
+  {"type": "item", "label": "01", "title": "A escala, do seco ao doce", "body": "Nature → Extra Brut → Brut → Seco → Meio Seco (Demi-Sec) → Doce. Quanto mais para a direita, mais açúcar. Salve esta ordem."},
+  {"type": "item", "label": "02", "title": "Brut é o coringa da mesa", "body": "Tem pouco açúcar e bastante frescor. Vai da entrada ao peru, passa pelos frutos do mar e ainda segura o brinde."},
+  {"type": "item", "label": "03", "title": "Cheiro de fruta não é açúcar", "body": "Um Brut Rosé pode lembrar morango e ser seco na boca. O aroma vem da uva e da fermentação. Quem conta o açúcar é o rótulo."},
+  {"type": "wine", "id": "sp-3000457", "catalogo": "sp", "pagina": 45, "bbox": [56.7, 116.6, 124.2, 335.5], "label": "MEIO SECO · DÃO, PORTUGAL", "name": "Cabriz Meio Seco", "title": "Para quem acha o Brut seco demais.", "body": "Doçura perceptível e só 9,5% de álcool. Boa ponte para quem está começando a gostar de bolha.", "facts": "Encruzado, Bical e Malvasia Fina · 9,5%"},
+  {"type": "item", "label": "04", "title": "Com panetone, vá de Moscatel", "body": "A sobremesa pede um vinho tão doce quanto ela. Com Brut, o doce do prato deixa a bebida dura e ácida. A Serra Gaúcha faz ótimos."},
+  {"type": "cta", "title": "Agora o rótulo não te engana", "body": "Espumante é só o começo. O guia Nunca Mais Escolha o Vinho Errado vai do mercado ao restaurante.", "btn": "LINK NA BIO", "save": "Salve a escala pra compra da ceia"}
+ ]
+}
