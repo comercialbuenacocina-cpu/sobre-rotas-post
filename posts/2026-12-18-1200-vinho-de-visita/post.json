@@ -1,0 +1,16 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-18-1200",
+ "caption": "Você foi convidado para a ceia, perguntou o que levar e ouviu: \"Ah, traz um vinho\". Pronto, começou o suor frio. 😅🍷\n\nRespira. Uma mensagem resolve metade do problema: \"O que vai ter de comer?\". Carne no forno chama um tinto, peixe e salada chamam um branco. E se a resposta for \"de tudo um pouco\", vá de espumante brut, que passeia bem da entrada ao prato principal.\n\nO resto é gentileza. Leve já gelado, porque geladeira de festa não tem espaço nem para o pudim. Entregue como presente e deixe o dono da casa decidir se abre hoje ou guarda. E, se a mesa for grande, duas garrafas simples fazem mais gente feliz do que uma cara.\n\nNo carrossel, dois exemplos: o Porta 6 Espumante Brut, português de Lisboa com o bondinho no rótulo, e o El Supremo Malbec, de Mendoza, com ameixa, cereja e um perfume de violeta.\n\nMarca aqui quem sempre chega de mãos vazias. 👀 E me conta: qual vinho você já levou e fez sucesso?\n\nPara escolher sem medo na frente da prateleira, o guia completo está no link da bio.\n\n#ceiadenatal #espumante #malbec #vinhodesupermercado #dicasdevinho #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "is_ai_generated": false,
+ "kicker": "VINHO DE VISITA",
+ "slides": [
+  {"type": "wine", "id": "sp-3000130-brut", "catalogo": "sp", "pagina": 9, "bbox": [198, 115, 260, 336], "label": "LISBOA · PORTUGAL", "name": "Foi convidado? Leve bolha", "title": "Quem chega com espumante já chega bem.", "body": "Quatro dicas para levar vinho à casa dos outros sem errar. Este é o Porta 6 Espumante Brut. Arraste →", "facts": "Arinto, Fernão Pires e Chardonnay · 12,5%"},
+  {"type": "item", "label": "01", "title": "Pergunte o que vai ter de comer", "body": "Uma mensagem resolve. Carne pede tinto; peixe e salada pedem branco. Vai ter de tudo um pouco? Espumante brut."},
+  {"type": "item", "label": "02", "title": "Chegue com ele gelado", "body": "Geladeira de festa vive lotada. Branco, rosé e espumante já saem frios da sua casa, numa bolsa térmica, prontos para abrir."},
+  {"type": "item", "label": "03", "title": "É presente, não é cobrança", "body": "O dono da casa pode abrir hoje ou guardar para depois. Quer beber na hora? Combine antes, com carinho."},
+  {"type": "wine", "id": "han-p5-malbec", "catalogo": "hannover", "pagina": 5, "bbox": [24, 303, 90, 528], "label": "MENDOZA · ARGENTINA", "name": "E se pedirem tinto?", "title": "Malbec faz amigos depressa.", "body": "Ameixa, cereja e um perfume de violeta. Vai com carne, molho de tomate e queijos. Este é o El Supremo.", "facts": "Malbec · 14,2%"},
+  {"type": "item", "label": "04", "title": "Duas simples ganham de uma cara", "body": "Uma garrafa rende cinco taças. Com a mesa cheia, leve duas do mesmo vinho e ninguém fica só no primeiro gole."},
+  {"type": "cta", "title": "Vai ser visita neste Natal?", "body": "O guia Nunca Mais Escolha o Vinho Errado te ajuda a acertar a garrafa, do mercado ao restaurante.", "btn": "LINK NA BIO", "save": "Mande pra quem vai com você"}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-18-1900",
+ "caption": "O vinho do Porto é doce porque alguém interrompeu a festa no meio. 🍇\n\nFunciona assim: a uva está fermentando, as leveduras vão transformando açúcar em álcool e, antes de acabarem o serviço, entra aguardente vínica no tanque. Elas param. O doce que você sente é o da própria uva, que não teve tempo de virar álcool.\n\nA história dele também tem decreto e mapa. Em 1756, o Marquês de Pombal mandou demarcar a região do Douro para proteger o nome do vinho. É uma das demarcações mais antigas do mundo.\n\nNa taça, pense em dois caminhos. O Ruby fica do lado da fruta, escuro e cheio de cereja. O Tawny descansa na madeira, vai clareando e começa a lembrar nozes e caramelo: é aquele gole que pede uma rabanada do lado. E ainda tem o branco, que os portugueses adoram com tônica, gelo e uma rodela de laranja no fim da tarde.\n\nServe pouco, fresquinho, em taça pequena. Ele tem perto de 20% de álcool e não combina com pressa.\n\nNa sua casa, quem é a pessoa da sobremesa? Manda este post para ela. 🎄\n\nE, para entender o que está dentro da garrafa antes de comprar, o guia completo está no link da bio.\n\n#vinhodoporto #portotawny #douro #historiadovinho #ceiadenatal #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "is_ai_generated": false,
+ "kicker": "HISTÓRIA NA TAÇA",
+ "slides": [
+  {"type": "wine", "id": "sp-3000351", "catalogo": "sp", "pagina": 31, "bbox": [294, 123, 361, 337], "label": "PORTO · PORTUGAL", "name": "Por que o Porto é doce?", "title": "Alguém parou a festa no meio.", "body": "O doce é da própria uva, e a história por trás dele é ótima. Este é o Martha's Tawny →", "facts": "Touriga Nacional e outras · 19%"},
+  {"type": "item", "label": "A pausa", "title": "A fermentação para antes do fim", "body": "Entra aguardente vínica e as leveduras param de trabalhar. O açúcar da uva fica no vinho, e o álcool sobe para perto de 20%."},
+  {"type": "item", "label": "1756", "title": "Um mapa para proteger o nome", "body": "O Marquês de Pombal mandou demarcar a região do Douro. É uma das demarcações de vinho mais antigas do mundo."},
+  {"type": "item", "label": "Dois estilos", "title": "Ruby é fruta. Tawny é madeira.", "body": "O Ruby é escuro e lembra cereja e ameixa. O Tawny descansa em madeira, clareia e puxa para nozes e caramelo."},
+  {"type": "wine", "id": "sp-3000352", "catalogo": "sp", "pagina": 31, "bbox": [47.7, 123.2, 114.5, 337], "label": "O PORTO DO VERÃO", "name": "Sim, existe Porto branco", "title": "Com tônica e gelo, vira fim de tarde.", "body": "Uma parte de Porto branco, duas de tônica, muito gelo e laranja. Aperitivo querido em Portugal. Este é o Martha's White.", "facts": "Malvasia Fina, Viosinho e outras · 19,5%"},
+  {"type": "item", "label": "Na ceia", "title": "Rabanada, nozes e chocolate", "body": "Tawny com rabanada, panetone e nozes. Ruby com chocolate e queijo azul. Sirva fresco, em taça pequena e sem pressa."},
+  {"type": "cta", "title": "Já provou um Porto?", "body": "Sobrou? Bem tampado na geladeira, ele aguenta semanas. Mais atalhos como este estão no guia do link da bio.", "btn": "LINK NA BIO", "save": "Guarde pra noite da ceia"}
+ ]
+}
