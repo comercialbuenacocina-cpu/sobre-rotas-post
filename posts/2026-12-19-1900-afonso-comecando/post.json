@@ -1,0 +1,46 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-19-1900",
+ "caption": "Ninguém nasce sabendo remar. Com vinho é igual. 🌊🍷\n\nDiz o Afonso que o começo é a melhor parte, e que a pressa é o único jeito de estragá-lo. Para quem está a dar os primeiros goles, ele deixa quatro conselhos.\n\nComece pelo que você gosta, mesmo que seja o suave. O paladar vai pedindo coisas novas com o tempo: um meio-seco, depois um seco leve, e quando você perceber já está curioso por um tinto de verdade.\n\nProve em dupla. Dois vinhos lado a lado, na mesma noite, mostram diferenças que uma garrafa sozinha esconde.\n\nLeve o vinho para a mesa. Um tinto que parece áspero sozinho se acalma com um pedaço de queijo ou um assado.\n\nE pergunte. \"Gosto de vinho mais leve e quero gastar tanto\" é uma frase que resolve qualquer prateleira ou carta de restaurante.\n\nQual foi o vinho que te fez gostar de vinho? Conta aqui. E manda este post para aquele amigo que jura que \"não entende nada\".\n\nPara acertar a garrafa desde já, o guia está no link da bio.\n\n#vinhoparainiciantes #dicasdevinho #primeirovinho #vinho #sommelier #harmonizacao\n\nAfonso é um personagem criado com IA.\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "slides": [
+  {
+   "type": "quote",
+   "name": "Afonso",
+   "title": "Ninguém nasce sabendo remar. Vinho também se aprende.",
+   "body": "Quatro conselhos para quem está a começar agora →"
+  },
+  {
+   "type": "item",
+   "label": "01",
+   "title": "Comece pelo que você gosta",
+   "body": "Gosta de suave? Ótimo ponto de partida. Depois prove um meio-seco, mais tarde um seco leve. O paladar muda sem pressa."
+  },
+  {
+   "type": "item",
+   "label": "02",
+   "title": "Prove dois de uma vez",
+   "body": "Abra dois vinhos lado a lado, com amigos: a mesma uva do Chile e da Argentina, por exemplo. A comparação ensina muito."
+  },
+  {
+   "type": "item",
+   "label": "03",
+   "title": "Vinho foi feito para a mesa",
+   "body": "Aquele tinto que parecia duro sozinho fica outro com um pedaço de queijo ou de carne. Prove com comida antes de julgar."
+  },
+  {
+   "type": "item",
+   "label": "04",
+   "title": "Pergunte sem vergonha",
+   "body": "Vendedor e sommelier estão ali para isso, pá. Diga o que gosta e quanto quer gastar. Quem pergunta acerta mais."
+  },
+  {
+   "type": "cta",
+   "title": "Qual foi o seu primeiro vinho?",
+   "body": "Conta nos comentários. E, para acertar a garrafa desde já, o guia está no link da bio.",
+   "btn": "LINK NA BIO",
+   "save": "Mande pra quem está começando"
+  }
+ ]
+}

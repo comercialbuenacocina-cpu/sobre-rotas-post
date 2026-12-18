@@ -1,0 +1,74 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-19-1200",
+ "caption": "DOC, DOCG, IGT... O rótulo italiano parece sopa de letrinhas, mas cada sigla é uma promessa. 🇮🇹🍷\n\nPense numa escada. No degrau de cima está a DOCG, a denominação controlada e garantida, com as regras mais rígidas e, muitas vezes, uma faixa de papel no gargalo. Logo abaixo vem a DOC: região demarcada, uvas definidas, jeito de fazer combinado. O Lugana, branco de Turbiana feito perto do Lago de Garda, é um DOC.\n\nA IGT tem mais liberdade. Aponta a região, mas deixa o produtor escolher uvas e estilo. Não confunda liberdade com vinho inferior: alguns dos tintos mais famosos da Toscana nasceram justamente aí.\n\nDuas palavras ainda aparecem muito. Classico é a zona histórica da denominação: os limites do Chianti foram desenhados num decreto de 1716, do grão-duque Cosimo III de Médici. Riserva indica um vinho que descansou mais tempo antes de chegar à loja.\n\nE se aparecer Appassimento, como no Neroperso, do Veneto, é sinal de uvas que secaram um pouco antes de virar vinho. Resultado: um tinto macio, encorpado, de fruta madura.\n\nSalva para consultar na frente da prateleira. E conta aqui: qual rótulo ainda te deixa travado?\n\nO guia completo para escolher sem medo, no supermercado e no restaurante, está no link da bio.\n\n#vinhoitaliano #rotulodevinho #chianti #dicasdevinho #vinhodesupermercado #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "is_ai_generated": false,
+ "kicker": "RÓTULO ITALIANO",
+ "slides": [
+  {
+   "type": "wine",
+   "id": "sp-3000414",
+   "catalogo": "sp",
+   "pagina": 62,
+   "bbox": [
+    234.8,
+    114.7,
+    309.8,
+    338.1
+   ],
+   "label": "LOMBARDIA · ITÁLIA",
+   "name": "Rótulo italiano sem susto",
+   "title": "Poucas letras contam muita coisa.",
+   "body": "DOC, DOCG, IGT, Classico, Riserva: o que cada palavra promete. Este é o Lugana, um branco DOC. Arraste →",
+   "facts": "Turbiana · 13,5%"
+  },
+  {
+   "type": "item",
+   "label": "DOCG",
+   "title": "O topo da escada",
+   "body": "Denominação de origem controlada e garantida. Regras mais rígidas e, muitas vezes, uma faixa de papel no gargalo, como um selo."
+  },
+  {
+   "type": "item",
+   "label": "DOC",
+   "title": "Região demarcada, regras claras",
+   "body": "Diz de onde vem a uva, quais variedades entram e como o vinho é feito. Lugana, Soave e Valpolicella são DOC."
+  },
+  {
+   "type": "item",
+   "label": "IGT",
+   "title": "Mais liberdade, não menos qualidade",
+   "body": "Aponta a região, com regras mais soltas: o produtor escolhe uvas e estilo. Alguns tintos famosos da Toscana nasceram aí."
+  },
+  {
+   "type": "wine",
+   "id": "sp-3000290",
+   "catalogo": "sp",
+   "pagina": 60,
+   "bbox": [
+    362,
+    112.9,
+    436,
+    335.6
+   ],
+   "label": "VENETO · ITÁLIA",
+   "name": "E o tal Appassimento?",
+   "title": "Uva que descansa antes de virar vinho.",
+   "body": "As uvas secam um pouco antes de fermentar e concentram açúcar e sabor. Sai um tinto macio e encorpado.",
+   "facts": "Uvas tintas do Veneto · 15%"
+  },
+  {
+   "type": "item",
+   "label": "Bônus",
+   "title": "Classico e Riserva",
+   "body": "Classico é o coração histórico da região: os limites do Chianti vêm de um decreto de 1716. Riserva descansou mais antes de sair."
+  },
+  {
+   "type": "cta",
+   "title": "Qual rótulo ainda te trava?",
+   "body": "Conta nos comentários. E o guia Nunca Mais Escolha o Vinho Errado te leva da gôndola à carta do restaurante.",
+   "btn": "LINK NA BIO",
+   "save": "Salve pra próxima prateleira"
+  }
+ ]
+}
