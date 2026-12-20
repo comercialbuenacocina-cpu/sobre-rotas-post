@@ -1,0 +1,15 @@
+{
+  "theme": "vinho",
+  "publish_at": "2026-12-20-1700",
+  "is_ai_generated": false,
+  "kicker": "UVA COM HISTÓRIA",
+  "caption": "Tem vinho que cheira doce e engana todo mundo na primeira taça. 🌼🍷\n\nO Torrontés é a uva branca que a Argentina chama de sua. Você aproxima o nariz e vem flor, pêssego, casca de laranja, um perfume que lembra moscatel. Aí o cérebro avisa: vai ser doce. O gole desmente. Na maioria das vezes, é um branco seco e fresco.\n\nO perfume tem explicação de família. Estudos de DNA mostraram que a Torrontés Riojano nasceu do cruzamento da Moscatel de Alexandria com a Criolla Chica, uva que chegou à América com os colonizadores espanhóis. A mãe deixou o aroma. Ela brilha em Salta, no norte, com vinhedos entre os mais altos do mundo, e também em Mendoza, de onde vem o Viñas del Tango Torrontés da abertura.\n\nBem gelado, vai com comida temperada, camarão, empanada e as entradas da ceia.\n\nJá provou um Torrontés? Conta aqui embaixo, e manda pra aquele amigo que jura que só gosta de vinho doce. 😉\n\nNo link da bio está o curso Nunca Mais Escolha o Vinho Errado, pra você acertar no mercado e no restaurante.\n\n#vinho #torrontes #vinhobranco #vinhoargentino #dicasdevinho #curiosidadesdovinho\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000404", "catalogo": "sp", "pagina": 68, "bbox": [209.4, 114.2, 267.1, 335.4], "label": "BRANCO · ARGENTINA", "name": "Cheira doce. É seco.", "title": "A uva que engana o nariz de quem começa.", "body": "Torrontés é a branca que a Argentina chama de sua. No nariz lembra moscatel; na boca, quase sempre, é seco e fresco.", "facts": "100% Torrontés · 13% · Viñas del Tango"},
+    {"type": "item", "label": "01", "title": "Filha de uma moscatel", "body": "Estudos de DNA mostram que a Torrontés Riojano nasceu da Moscatel de Alexandria com a Criolla Chica, uva que chegou à América com os espanhóis."},
+    {"type": "item", "label": "02", "title": "Por que o nariz engana", "body": "Da mãe vieram os aromas de flor, pêssego e cítricos. O cérebro liga perfume de flor a doce, mas a boca encontra um branco seco e vivo."},
+    {"type": "item", "label": "03", "title": "Uma uva das alturas", "body": "Ela brilha no norte, em Salta, com vinhedos entre os mais altos do mundo. Também é plantada em Mendoza, de onde vem o da abertura."},
+    {"type": "item", "label": "04", "title": "Com o que servir", "body": "Comida temperada é a parceira: camarão, empanada, cozinha tailandesa, as entradas da ceia. Sirva bem gelado, de 8 a 10 °C."},
+    {"type": "cta", "title": "Já provou um Torrontés?", "body": "Conta nos comentários. E pra ler qualquer rótulo sem medo, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.", "btn": "LINK NA BIO", "save": "Salva pra próxima ida ao mercado"}
+  ]
+}
