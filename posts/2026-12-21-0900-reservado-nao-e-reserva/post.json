@@ -1,0 +1,16 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-21-0900",
+ "is_ai_generated": false,
+ "kicker": "NA PRATELEIRA",
+ "caption": "Duas letrinhas a mais e o vinho é outro. Reservado não é Reserva. 🍷\n\nVocê está na frente da prateleira do Chile, com a lista da ceia na mão, e vê os dois lado a lado. Parecem parentes próximos. Não são: Reserva é uma menção prevista na regra chilena, com exigência própria. Reservado nem aparece nessa lista. É um nome que as vinícolas costumam dar à linha de entrada, aquele vinho jovem e simples do dia a dia.\n\nE tudo bem levar um Reservado! Ele cumpre o papel na pizza de quarta. Só não espere dele o que se espera de um Gran Reserva, que no Chile precisa passar por madeira.\n\nA abertura do carrossel é um Reserva de Pinot Noir, o Paso de los Andes. Mais adiante aparece o Viejo Feo Gran Reserva, um Cabernet do Maule que ficou 12 meses em carvalho: fruta bem madura, um tostado gostoso por trás e aquele tanino macio que pede cordeiro.\n\nNa Argentina a conversa muda de novo, e lá quem manda é o relógio. Está no slide 5.\n\nManda para quem vai fazer as compras da ceia com você. E me conta: já levou um achando que era o outro? 😅\n\nPara ler qualquer rótulo sem susto, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#vinhochileno #rotulodevinho #vinhodesupermercado #dicasdevinho #ceiadenatal #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "sp-378", "catalogo": "sp", "pagina": 72, "bbox": [288, 117, 354, 333], "label": "RESERVA · CHILE", "name": "Reservado não é Reserva", "title": "Duas letras a mais, outro vinho.", "body": "Os dois moram na mesma prateleira e confundem muita gente. Este é um Reserva: o Paso de los Andes. Arraste →", "facts": "100% Pinot Noir · 13,5%"},
+  {"type": "item", "label": "Reservado", "title": "É nome, não é categoria", "body": "A palavra não está na lista de menções da regra chilena. Costuma indicar a linha de entrada: vinho jovem e simples, para o dia a dia."},
+  {"type": "item", "label": "Reserva", "title": "Aqui já existe uma exigência", "body": "No Chile, pede pelo menos meio grau de álcool acima do mínimo legal e um perfil próprio. A madeira pode entrar, mas não é obrigatória."},
+  {"type": "wine", "id": "han-p9-21-547", "catalogo": "hannover", "pagina": 9, "bbox": [21.0, 547.5, 94.0, 776.0], "label": "GRAN RESERVA · MAULE", "name": "Gran Reserva: aí tem madeira", "title": "No Chile, ela é obrigatória.", "body": "O Viejo Feo passou 12 meses em carvalho. Tem fruta madura, tostado e tanino macio. Pede cordeiro.", "facts": "100% Cabernet Sauvignon · 15%"},
+  {"type": "item", "label": "E na Argentina?", "title": "Lá quem manda é o relógio", "body": "Tinto Reserva descansa no mínimo 12 meses. Gran Reserva, 18. A mesma palavra muda de sentido quando você troca de país."},
+  {"type": "item", "label": "Na compra", "title": "Qual levar para cada dia", "body": "Pizza de quarta: Reservado resolve. Jantar com amigos: Reserva. Assado da ceia: Gran Reserva, aberto uns 30 minutos antes."},
+  {"type": "cta", "title": "Já trocou um pelo outro?", "body": "Conta nos comentários. Para ler o resto da prateleira, o curso Nunca Mais Escolha o Vinho Errado está na bio.", "btn": "LINK NA BIO", "save": "Mande pra quem faz as compras"}
+ ]
+}
