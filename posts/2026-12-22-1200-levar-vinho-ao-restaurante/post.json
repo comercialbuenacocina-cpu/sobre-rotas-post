@@ -1,0 +1,16 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-22-1200",
+ "is_ai_generated": false,
+ "kicker": "VINHO NO RESTAURANTE",
+ "caption": "A garrafa está guardada há meses, esperando uma ocasião. O jantar de fim de ano finalmente saiu. E aí vem a dúvida: será que pega mal levar? 🍷\n\nNão pega. Muito restaurante aceita, só que cada casa tem a sua regra. O nome disso é taxa de rolha: um valor para abrir e servir o vinho que veio com você. Tem lugar que cobra por garrafa, tem lugar que não cobra e tem lugar que prefere não receber vinho de fora. Uma mensagem antes evita o susto na hora da conta.\n\nNo slide 3 deixei essa mensagem pronta. É copiar, trocar o horário e mandar.\n\nA garrafa da abertura é daquelas que pedem um jantar assim: o Serrera Gran Guarda, um Malbec de Mendoza que passou 12 meses em carvalho. Vem a fruta vermelha bem madura, depois uma pimentinha, e a boca fica redonda por um bom tempo. Com cordeiro ou uma carne bem temperada, vira o assunto da mesa.\n\nQual garrafa você está guardando, e para quem? Me conta aqui. E deixe o post salvo para o dia da reserva.\n\nSe a ideia for pedir da carta mesmo, o curso Nunca Mais Escolha o Vinho Errado, no link da bio, te ajuda a escolher sem suar frio.\n\n#taxaderolha #vinhonorestaurante #malbec #dicasdevinho #etiqueta #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "han-p6-15-546", "catalogo": "hannover", "pagina": 6, "bbox": [15, 547, 93, 779], "label": "MENDOZA · ARGENTINA", "name": "Posso levar meu vinho?", "title": "Pode, se a casa aceitar.", "body": "Aquela garrafa especial merece um bom jantar. Este é o Serrera Gran Guarda. Veja como levar a sua sem saia justa →", "facts": "100% Malbec · 12 meses em carvalho · 14,5%"},
+  {"type": "item", "label": "Rolha", "title": "Existe uma taxa para isso", "body": "É o valor para abrir e servir o vinho que você trouxe, com as taças e o serviço da casa. Cada restaurante decide se aceita e quanto cobra."},
+  {"type": "item", "label": "Copie", "title": "A mensagem já está pronta", "body": "“Oi! Tenho reserva às 20h. Vocês aceitam vinho de fora? Quanto é a taxa de rolha por garrafa? Tem limite de garrafas?”"},
+  {"type": "item", "label": "Qual levar", "title": "Nunca um que está na carta", "body": "Espie a carta antes, no site ou no Instagram da casa. Leve o que eles não têm: um presente, uma lembrança de viagem, a garrafa guardada."},
+  {"type": "item", "label": "Na chegada", "title": "Entregue para quem atende", "body": "Nada de garrafa escondida na sacola. Entregue logo na entrada, com branco e espumante já gelados, e deixe a equipe abrir e servir."},
+  {"type": "item", "label": "Gentileza", "title": "Peça algo da casa também", "body": "Um espumante para começar ou uma taça na sobremesa. E ofereça uma provinha a quem abriu a sua garrafa. Você será lembrado com carinho."},
+  {"type": "cta", "title": "E se for pedir da carta?", "body": "O curso Nunca Mais Escolha o Vinho Errado mostra como escolher no restaurante e no supermercado.", "btn": "LINK NA BIO", "save": "Salve para o próximo jantar"}
+ ]
+}
