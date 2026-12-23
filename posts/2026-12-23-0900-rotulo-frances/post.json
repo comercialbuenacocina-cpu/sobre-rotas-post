@@ -1,0 +1,16 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-23-0900",
+ "is_ai_generated": false,
+ "kicker": "RÓTULO FRANCÊS",
+ "caption": "Você vira a garrafa francesa procurando o nome da uva e não acha. Não é descuido: na França, quem assina o vinho é o lugar. 🇫🇷🍷\n\nO Les Jasses da abertura é um bom exemplo. No rótulo, o destaque vai para Faugères, uma denominação do Languedoc, no sul do país. As uvas, Syrah e Grenache, aparecem miudinhas. A ideia é que o nome da região já diga ao bebedor o que esperar.\n\nNo carrossel estão as palavras que mais travam quem está começando: AOP, IGP, Vin de France, Château, Domaine. E uma colinha de regiões famosas com as uvas que moram nelas. No último slide, o Côtes du Rhône Chatelain Valmont prova a regra: a região conta que ali tem Grenache, e o rótulo nem precisa gritar.\n\nGuarde este post para a próxima vez que parar na frente da prateleira francesa. E se tem alguém em casa que foge de rótulo em francês, manda pra essa pessoa.\n\nNo curso Nunca Mais Escolha o Vinho Errado tem o resto do mapa, do supermercado ao restaurante. Link na bio.\n\n#vinhofrances #rotulodevinho #dicasdevinho #vinhoparainiciantes #sommelier #grenache\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {"type": "wine", "id": "han-p14-12-50", "catalogo": "hannover", "pagina": 14, "bbox": [12.8, 50.5, 97.5, 299.6], "label": "AOP FAUGÈRES · FRANÇA", "name": "Cadê a uva no rótulo?", "title": "Na França, quem assina o vinho é o lugar.", "body": "No Les Jasses, Syrah e Grenache aparecem pequenas. O destaque é Faugères, a região no Languedoc. Arraste e entenda →", "facts": "50% Syrah · 50% Grenache · 13,5%"},
+  {"type": "item", "label": "01", "title": "AOP ou AOC", "body": "Denominação de origem protegida (ou controlada). O vinho segue as regras daquela região: uvas permitidas, rendimento, jeito de fazer. É o degrau mais alto."},
+  {"type": "item", "label": "02", "title": "IGP e Vin de France", "body": "IGP, o antigo Vin de Pays, cobre áreas maiores, como o Pays d'Oc, com regras mais soltas e muitas vezes a uva no rótulo. Vin de France é o mais livre de todos."},
+  {"type": "item", "label": "03", "title": "Château e Domaine", "body": "Os dois falam da propriedade que fez o vinho. Château não exige castelo nenhum. Domaine é o termo mais comum na Borgonha e no Rhône."},
+  {"type": "item", "label": "04", "title": "O lugar já diz a uva", "body": "Bordeaux tinto: Cabernet e Merlot. Borgonha: Pinot Noir e Chardonnay. Côtes du Rhône: Grenache e Syrah. Sancerre: Sauvignon Blanc."},
+  {"type": "wine", "id": "sp-3000225", "catalogo": "sp", "pagina": 53, "bbox": [508.7, 115.3, 575.4, 334.2], "label": "CÔTES DU RHÔNE · FRANÇA", "name": "A regra na prática", "title": "A região avisa: aqui tem Grenache.", "body": "O Chatelain Valmont traz Côtes du Rhône em letras grandes. As uvas? Exatamente as que a colinha anterior previu.", "facts": "80% Grenache · 20% Syrah · 14%"},
+  {"type": "cta", "title": "Agora o rótulo francês fala com você", "body": "Qual país ainda te trava na prateleira? O curso Nunca Mais Escolha o Vinho Errado está no link da bio.", "btn": "LINK NA BIO", "save": "Guarde para a próxima compra"}
+ ]
+}
