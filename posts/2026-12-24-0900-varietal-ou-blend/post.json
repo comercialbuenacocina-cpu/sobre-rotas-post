@@ -1,0 +1,74 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-24-0900",
+ "is_ai_generated": false,
+ "kicker": "PALAVRA DO RÓTULO",
+ "caption": "Última ida ao mercado antes da ceia? Olhe o rótulo: lá está escrito \"Varietal\" ou \"Blend\". E cada palavra conta uma história diferente. 🍷\n\nVarietal é o vinho em que uma uva ganha o papel principal e o nome dela vem em destaque. Blend, corte ou assemblage é a mesma ideia com três nomes: o enólogo junta uvas que se completam, uma traz cor, outra perfume, outra estrutura.\n\nO El Rosal Family Signature Blend, do Maipo, no Chile, abre o carrossel com quatro uvas: Malbec na frente, Cabernet Sauvignon, Petit Syrah e Syrah atrás. Passou 26 meses em carvalho e chega com fruta preta, especiaria, menta e baunilha. É vinho para cordeiro e queijo forte.\n\nDo outro lado, o Cabriz Touriga Nacional, do Dão. Em Portugal essa uva costuma entrar em corte. Aqui ela aparece sozinha, e é o jeito mais fácil de saber como ela é.\n\nMistura não é truque. Bordeaux, Rioja e o vinho do Porto vivem de cortes há séculos.\n\nGuarde este post para a próxima compra e conte aqui: hoje vai de varietal ou de blend?\n\nPara entender o resto do rótulo sem medo, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#vinhoparainiciantes #rotulodevinho #blend #vinhoportugues #ceiadenatal #dicasdevinho\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {
+   "type": "wine",
+   "id": "han-p11-18-295",
+   "catalogo": "hannover",
+   "pagina": 11,
+   "bbox": [
+    18.5,
+    295.9,
+    98.1,
+    539.8
+   ],
+   "label": "BLEND TINTO · MAIPO, CHILE",
+   "name": "Quatro uvas, um vinho",
+   "title": "No rótulo está escrito: Blend.",
+   "body": "52% Malbec, 26% Cabernet Sauvignon, 13% Petit Syrah e 9% Syrah. Uma mistura pensada, não um improviso.",
+   "facts": "26 meses em carvalho · 14,5%"
+  },
+  {
+   "type": "item",
+   "label": "01",
+   "title": "Varietal: uma uva no papel principal",
+   "body": "O rótulo destaca o nome da uva: Malbec, Merlot, Touriga Nacional. Cada país define o mínimo dela na garrafa."
+  },
+  {
+   "type": "item",
+   "label": "02",
+   "title": "Corte, assemblage, blend",
+   "body": "Três nomes para a mesma ideia: juntar uvas que se completam. Uma traz cor, outra perfume, outra estrutura."
+  },
+  {
+   "type": "item",
+   "label": "03",
+   "title": "Mistura não é vinho inferior",
+   "body": "Bordeaux, Rioja e o vinho do Porto vivem de cortes há séculos. Blend é escolha de estilo, não truque."
+  },
+  {
+   "type": "wine",
+   "id": "sp-3000448",
+   "catalogo": "sp",
+   "pagina": 42,
+   "bbox": [
+    531.4,
+    118.1,
+    595.2,
+    332.5
+   ],
+   "label": "TOURIGA NACIONAL · DÃO",
+   "name": "Uma uva só, assinada",
+   "title": "100% Touriga Nacional, e diz isso.",
+   "body": "Em Portugal, a Touriga costuma entrar em corte. Aqui ela vem sozinha: é o jeito de conhecer a uva sem disfarce.",
+   "facts": "100% Touriga Nacional · DOC Dão · 13,5%"
+  },
+  {
+   "type": "item",
+   "label": "04",
+   "title": "Qual levar para a ceia?",
+   "body": "Quer conhecer uma uva? Varietal. Quer camadas para o assado? Um blend. No verso, o rótulo conta as uvas."
+  },
+  {
+   "type": "cta",
+   "title": "Varietal ou blend?",
+   "body": "Conta qual vai hoje. O curso Nunca Mais Escolha o Vinho Errado explica o resto do rótulo.",
+   "btn": "LINK NA BIO",
+   "save": "Salve para a próxima compra"
+  }
+ ]
+}

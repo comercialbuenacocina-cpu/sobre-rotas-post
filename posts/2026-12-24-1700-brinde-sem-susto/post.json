@@ -1,0 +1,57 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-24-1700",
+ "is_ai_generated": false,
+ "kicker": "BRINDE SEM SUSTO",
+ "caption": "Meia-noite, todo mundo de taça na mão, e a rolha voa direto no lustre. Dá para evitar esse susto. 🥂\n\nO segredo está em girar a garrafa, não a rolha. Tire o arame com o polegar firme por cima, incline a garrafa para longe dos rostos e gire a base devagar. O som certo é um suspiro, não um tiro.\n\nAntes disso, o balde: gelo com água gela mais rápido que gelo sozinho. E na hora de servir, vá em duas vezes, esperando a espuma baixar.\n\nNo carrossel, o espumante da nossa ceia: Da Pipa Blanc de Blancs, da Bairrada, em Portugal. Blanc de Blancs quer dizer que só entram uvas brancas, aqui Bical e Arinto. Método Tradicional quer dizer que a bolha nasceu dentro da própria garrafa. A Bairrada tem tradição antiga de espumante, e ele vai bem do brinde ao bacalhau.\n\nManda para quem vai abrir a garrafa hoje. E que a sua noite seja leve. Feliz Natal!\n\nPara acertar no vinho o ano inteiro, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#espumante #brindedenatal #ceiadenatal #vinhoportugues #dicasdevinho #vinhoparainiciantes\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {
+   "type": "wine",
+   "id": "sp-3000356",
+   "catalogo": "sp",
+   "pagina": 25,
+   "bbox": [
+    352,
+    103,
+    412,
+    335
+   ],
+   "label": "ESPUMANTE · BAIRRADA",
+   "name": "O brinde da meia-noite",
+   "title": "Só uvas brancas, bolha feita na garrafa.",
+   "body": "Blanc de Blancs: só uvas brancas, aqui Bical e Arinto. Método Tradicional: a bolha nasce na própria garrafa.",
+   "facts": "Bical e Arinto · Método Tradicional · 12,5%"
+  },
+  {
+   "type": "item",
+   "label": "01",
+   "title": "Gelo e água no balde",
+   "body": "Água com gelo gela mais rápido que só gelo. Uns 20 a 30 minutos bastam. Freezer, só se você lembrar de tirar."
+  },
+  {
+   "type": "item",
+   "label": "02",
+   "title": "Gire a garrafa, não a rolha",
+   "body": "Polegar firme sobre a rolha, garrafa inclinada e longe dos rostos. Gire a base devagar. O som certo é um suspiro."
+  },
+  {
+   "type": "item",
+   "label": "03",
+   "title": "Sirva em duas vezes",
+   "body": "Um pouco na taça inclinada, espere a espuma baixar e complete até dois terços. Nada derrama na toalha."
+  },
+  {
+   "type": "item",
+   "label": "04",
+   "title": "Não é só para o brinde",
+   "body": "Espumante seco vai bem com salgadinhos, bacalhau e frutos do mar. Sobrou? Tampe e leve à geladeira."
+  },
+  {
+   "type": "cta",
+   "title": "Quem abre a garrafa hoje?",
+   "body": "Marque essa pessoa aqui. O curso Nunca Mais Escolha o Vinho Errado está no link da bio.",
+   "btn": "LINK NA BIO",
+   "save": "Feliz Natal"
+  }
+ ]
+}
