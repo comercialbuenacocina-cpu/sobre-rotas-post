@@ -1,0 +1,15 @@
+{
+  "theme": "creme",
+  "publish_at": "2026-12-25-1700",
+  "is_ai_generated": true,
+  "kicker": "DIZ O AFONSO",
+  "caption": "\"Depois da grande onda, o mar fica bom para boiar.\" 🌊🍷\n\nO dia 25 é isso: a ceia passou, a geladeira está cheia de sobras e ninguém quer complicar. Diz o Afonso que o almoço de Natal pede pouco esforço e algumas escolhas certas.\n\nO peru, o chester e o salpicão que voltam frios para a mesa gostam de um branco leve ou de um rosé bem gelado. Comida fria, taça fria.\n\nO espumante que sobrou de ontem merece um teste antes de ir para a taça. Se a bolha foi embora, ele ainda serve na panela, num risoto.\n\nNa hora do panetone ou da rabanada, o tinto seco fica amargo. Um espumante meio seco ou um moscatel acompanha o açúcar em vez de brigar com ele.\n\nE, com esse calor, uma garrafa boa para a mesa toda já basta, com um copo de água ao lado de cada taça.\n\nManda para quem ficou com as sobras da ceia em casa. 🎄\n\nPara escolher vinho sem medo, no mercado e no restaurante, o curso \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#vinho #natal #sobrasdenatal #espumante #dicasdevinho #sobrerotasevinhos\n\nAfonso é um personagem criado com IA.\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "quote", "name": "Afonso", "title": "Depois da grande onda, o mar fica bom para boiar.", "body": "O almoço do dia 25 não pede esforço. Pede sobra boa, vinho fresco e conversa sem relógio.", "photo": "persona.jpg"},
+    {"type": "item", "label": "01", "title": "Sobra fria, taça fria", "body": "Peru, chester e salpicão no dia seguinte gostam de um branco leve ou de um rosé bem gelado."},
+    {"type": "item", "label": "02", "title": "Espumante de ontem? Prove", "body": "Bem tampado na geladeira, pode guardar alguma bolha. Se ela foi embora, não insista na taça: vai para a panela, num risoto."},
+    {"type": "item", "label": "03", "title": "Panetone pede um doce", "body": "Com sobremesa, o vinho seco fica amargo. Um espumante meio seco ou um moscatel acompanha o açúcar em vez de brigar com ele."},
+    {"type": "item", "label": "04", "title": "Hoje, menos e melhor", "body": "Ontem foi festa. Hoje, uma garrafa boa para a mesa toda chega, e um copo de água ao lado de cada taça, pá."},
+    {"type": "cta", "title": "Escolher sem medo se aprende", "body": "No curso do link na bio, o Matheus ensina a escolher no mercado e no restaurante, sem decorar nada.", "btn": "LINK NA BIO", "save": "Manda pra quem ficou com as sobras"}
+  ]
+}

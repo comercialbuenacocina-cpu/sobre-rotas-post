@@ -1,0 +1,16 @@
+{
+  "theme": "vinho",
+  "publish_at": "2026-12-25-0900",
+  "is_ai_generated": false,
+  "kicker": "SAFRA SEM MISTÉRIO",
+  "caption": "Duas garrafas, dois relógios diferentes. Uma quer ser aberta logo; a outra sabe esperar. 🍷\n\nO ano que aparece no rótulo é a safra: o ano em que as uvas foram colhidas. E aqui mora o erro mais comum de quem está começando: achar que quanto mais velho, melhor.\n\nA maior parte dos vinhos da gôndola nasce para ser bebida jovem. O Gigantones, um Vinho Verde de Ponte da Barca, é o exemplo perfeito: Loureiro na maior parte, 9,5% de álcool, leve e fresco. Nele, a safra mais recente é a que você quer levar.\n\nJá o Viejo Feo Saga, um Gran Reserva do Maule, no Chile, passou 24 meses em carvalho. Cabernet Sauvignon, Carménère e Merlot, com chocolate, caramelo e frutos pretos no nariz, corpo e taninos elegantes. Tinto assim tem estrutura para atravessar alguns anos.\n\nE o espumante sem ano no rótulo? Muitas vezes é proposital: a casa mistura vinhos de safras diferentes para manter o mesmo estilo.\n\nAqui na Serra Gaúcha, a próxima safra já está quase no pé: a vindima vai de janeiro a março. 🍇\n\nSalva para a próxima ida ao mercado e conta aqui: você já comprou vinho velho achando que era melhor?\n\nQuer ler o rótulo inteiro sem medo? O curso \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#vinho #safra #vinhoverde #vinhochileno #serragaucha #dicasdevinho\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000386", "catalogo": "sp", "pagina": 40, "bbox": [67.3, 116.0, 126.5, 335.7], "label": "VINHO VERDE · PORTUGAL", "name": "Gigantones Verde", "title": "Este quer ser aberto logo.", "body": "Vinho Verde nasce para ser bebido jovem: leve, fresco, 9,5% de álcool. Aqui, a safra mais recente é a melhor escolha.", "facts": "Loureiro, Alvarinho, Trajadura e Arinto · 9,5%"},
+    {"type": "wine", "id": "han-p9-saga", "catalogo": "hannover", "pagina": 9, "bbox": [299, 543, 366, 782], "label": "MAULE · CHILE", "name": "Viejo Feo Saga Gran Reserva", "title": "Este aqui sabe esperar.", "body": "24 meses em carvalho, chocolate e frutos pretos, corpo e taninos elegantes. Tem estrutura para atravessar alguns anos.", "facts": "Cabernet Sauvignon, Carménère e Merlot · 14,8%"},
+    {"type": "item", "label": "01", "title": "Safra é o ano da colheita", "body": "O número no rótulo é o ano em que as uvas foram colhidas. Não é o ano em que o vinho chegou à loja."},
+    {"type": "item", "label": "02", "title": "Mais velho não é melhor", "body": "A maioria dos vinhos do mercado é feita para beber jovem. Branco, rosé e espumante leve: procure a safra mais recente."},
+    {"type": "item", "label": "03", "title": "Quem tem fôlego para guardar", "body": "Tintos encorpados, com tanino e madeira, costumam evoluir. Mesmo assim: garrafa deitada, no escuro e longe do calor."},
+    {"type": "item", "label": "04", "title": "E o espumante sem ano?", "body": "Muitos misturam vinhos de safras diferentes para manter o mesmo estilo. Sem ano no rótulo não é defeito: é escolha."},
+    {"type": "cta", "title": "A safra 2027 vem aí", "body": "Na Serra Gaúcha, a vindima vai de janeiro a março. No curso, você aprende a ler o rótulo inteiro sem medo.", "btn": "LINK NA BIO", "save": "Salva pra próxima compra"}
+  ]
+}
