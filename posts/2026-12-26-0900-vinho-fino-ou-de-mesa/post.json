@@ -1,0 +1,16 @@
+{
+  "theme": "creme",
+  "publish_at": "2026-12-26-0900",
+  "is_ai_generated": false,
+  "kicker": "RÓTULO BRASILEIRO",
+  "caption": "Na gôndola aqui do Sul, duas garrafas lado a lado podem vir de famílias de uva completamente diferentes. A pista está numa palavrinha do rótulo. 🍇\n\nVinho fino é feito com uvas europeias, as Vitis vinifera: Cabernet Sauvignon, Merlot, Chardonnay, Moscato. Vinho de mesa, em geral, vem de uvas americanas ou híbridas, como Isabel e Bordô, as mesmas que viram suco de uva na colônia.\n\nO nariz confirma: a uva americana lembra a própria fruta e o suco de uva; o vinho fino costuma ir para fruta madura, flor e, às vezes, madeira.\n\nE não, um não é pior que o outro. O vinho de mesa é cultivado há gerações pelas famílias da Serra Gaúcha. São estilos diferentes para momentos diferentes. E seco ou suave é outra conversa: isso fala de açúcar, não de uva.\n\nBônus de quem mora perto: o Vale dos Vinhedos, entre Bento Gonçalves, Garibaldi e Monte Belo do Sul, foi a primeira indicação geográfica de vinho do Brasil. Selo de origem no rótulo é mais uma pista.\n\nGuarda este post para a próxima ida ao mercado. E conta aqui: na mesa da sua família era fino ou de mesa?\n\nO curso \"Nunca Mais Escolha o Vinho Errado\", no link da bio, ensina a ler o rótulo inteiro, do mercado ao restaurante.\n\n#vinho #vinhobrasileiro #serragaucha #valedosvinhedos #rotulodevinho #dicasdevinho\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "cover", "title": "Vinho fino ou vinho de mesa?", "sub": "Duas palavras do rótulo brasileiro que mudam tudo na taça."},
+    {"type": "item", "label": "01", "title": "Fino: uva europeia", "body": "Vinho fino é feito com uvas Vitis vinifera, as europeias: Cabernet, Merlot, Chardonnay, Moscato. É o que a Serra planta para vinhos e espumantes."},
+    {"type": "item", "label": "02", "title": "De mesa: uva americana", "body": "Quando o rótulo diz vinho de mesa, a base costuma ser uva americana ou híbrida, como Isabel e Bordô. As mesmas do suco de uva da colônia."},
+    {"type": "item", "label": "03", "title": "O nariz entrega", "body": "Uva americana tem aroma próprio, que lembra a fruta e o suco de uva. O vinho fino costuma ir para fruta madura, flor e, às vezes, madeira."},
+    {"type": "item", "label": "04", "title": "Um não é pior que o outro", "body": "São famílias de uva diferentes. O vinho de mesa é tradição de gerações na Serra Gaúcha. Escolha pelo que você quer beber hoje."},
+    {"type": "item", "label": "05", "title": "Doçura é outra conversa", "body": "Seco, demi-sec e suave falam de açúcar, não de uva. Existe vinho fino suave e vinho de mesa seco. Leia as duas palavras juntas."},
+    {"type": "cta", "title": "Leia o rótulo sem medo", "body": "Fino ou de mesa, seco ou suave: no curso Nunca Mais Escolha o Vinho Errado você aprende a escolher no mercado e no restaurante.", "btn": "LINK NA BIO", "save": "Salva pra próxima gôndola"}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "theme": "oceano",
+  "publish_at": "2026-12-26-1700",
+  "is_ai_generated": false,
+  "kicker": "MITO OU VERDADE",
+  "caption": "Tem gente que jura que rosé é branco misturado com tinto. Na maior parte das vezes, não é. 🌸🍷\n\nO rosé nasce de uva tinta. O suco de quase toda uva tinta é claro; quem dá a cor é a casca. Poucas horas de contato e o vinho fica rosado. Dias de contato e ele vira tinto.\n\nO C. de Cabriz Rosé, da abertura, mostra bem isso: duas tintas portuguesas, Touriga Nacional e Touriga Franca, com 12% de álcool, num rosa claro de fim de tarde.\n\nOutro mito que não sobrevive à primeira taça: rosé é sempre doce. Tem seco, meio seco e suave, e quem avisa é o rótulo, não a cor.\n\nNo verão gaúcho, entre a praia e as festas de fim de ano, rosé bem fresco (8 a 10 °C) e de safra recente faz bonito com salada, camarão e até pizza.\n\nManda para aquele amigo que torce o nariz para rosé. E comenta: qual mito sobre vinho você já ouviu por aí?\n\nQuer escolher sem medo de errar? O curso \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#vinhorose #rose #mitoouverdade #vinhoportugues #dicasdevinho #vinho\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000434", "catalogo": "sp", "pagina": 42, "bbox": [242, 115, 303, 335], "label": "ROSÉ · PORTUGAL", "name": "C. de Cabriz Rosé", "title": "Rosado de nascença, não de mistura.", "body": "Duas uvas tintas portuguesas viram este rosé. A cor vem da casca da própria uva, não de um copo de tinto no branco.", "facts": "Touriga Nacional 60% · Touriga Franca 40% · 12%"},
+    {"type": "item", "label": "Mito", "title": "Rosé é branco com tinto", "body": "Na maioria dos rosés, não há mistura. Ele nasce de uva tinta, com a casca em contato com o suco por pouco tempo."},
+    {"type": "item", "label": "Verdade", "title": "A cor vem da casca", "body": "O suco de quase toda uva tinta é claro. Quem pinta é a casca: poucas horas dão o rosa, dias de contato dão o tinto."},
+    {"type": "item", "label": "Mito", "title": "Rosé é sempre doce", "body": "Tem rosé seco, meio seco e suave. Quem conta o açúcar é o rótulo, não a cor. Os rosés da Provence, na França, são famosos por serem secos."},
+    {"type": "item", "label": "Verdade", "title": "Rosé pede frio e pouca idade", "body": "Sirva bem fresco, perto de 8 a 10 °C, e prefira a safra mais recente. Praia, salada, camarão, pizza de domingo."},
+    {"type": "cta", "title": "Rosa na taça, sem medo", "body": "No curso Nunca Mais Escolha o Vinho Errado você aprende a ler rótulo, cor e estilo antes de pagar.", "btn": "LINK NA BIO", "save": "Manda pro amigo do rosé"}
+  ]
+}
