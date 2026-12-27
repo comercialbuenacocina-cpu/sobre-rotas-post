@@ -1,0 +1,30 @@
+{
+  "theme": "vinho",
+  "publish_at": "2026-12-27-0900",
+  "is_ai_generated": false,
+  "kicker": "MADEIRA NO VINHO",
+  "caption": "Café e caramelo num vinho branco. E nenhum grão de café dentro da garrafa. 🍷\n\nO nome disso é madeira. Muitos vinhos passam meses descansando em barricas de carvalho, e elas deixam marca: baunilha, tostado, coco, café e uma textura mais redonda na boca.\n\nO Teresa & Alberto, da abertura, ficou 3 meses em carvalho. Chega dourado na taça, com nariz tostado e boca sedosa. Já o Serrera Clásico Chardonnay não viu madeira nenhuma: é cítrico, lembra pera, pêssego e flores brancas.\n\nNenhum dos dois é melhor. São dois caminhos. No rótulo, a pista aparece como Oak, Roble, Barrica ou \"meses em carvalho\" no contrarrótulo. Num domingo de calor, muita gente vai de fruta; num jantar com massa e queijo, a madeira pode brilhar.\n\nGuarda este post para a próxima ida ao mercado. E conta aqui: você é time madeira ou time fruta? 👇\n\nQuer parar de escolher vinho no chute, no mercado e no restaurante? O guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#vinhobranco #chardonnay #vinhochileno #dicasdevinho #vinhoparainiciantes #sommelier\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "han-p9-teresa-alberto", "catalogo": "hannover", "pagina": 9, "bbox": [292, 300, 368, 532],
+     "label": "GRAN RESERVA · MAULE, CHILE", "name": "Este branco viu madeira",
+     "title": "Café e caramelo num vinho branco?",
+     "body": "O Teresa & Alberto passou 3 meses em carvalho. Cor de ouro e nariz tostado. Arraste e entenda →",
+     "facts": "70% Chardonnay · 30% Sauvignon Blanc · 13,5%"},
+    {"type": "item", "label": "01", "title": "O que a barrica faz",
+     "body": "O carvalho deixa aromas de baunilha, tostado, coco e café, e arredonda o vinho na boca. Quanto mais tempo na barrica, mais você sente."},
+    {"type": "item", "label": "02", "title": "Onde ela aparece no rótulo",
+     "body": "Oak, Roble, Barrica, Fût de chêne: tudo quer dizer carvalho. No contrarrótulo, procure \"meses em carvalho\" ou notas de baunilha."},
+    {"type": "wine", "id": "han-p6-19-293", "catalogo": "hannover", "pagina": 6, "bbox": [19.6, 293.4, 93.8, 536.5],
+     "label": "SEM MADEIRA · MENDOZA", "name": "Este não viu madeira",
+     "title": "Aqui, a fruta fala sozinha.",
+     "body": "Chardonnay sem carvalho: cítrico no nariz, pera, pêssego e flores brancas. Vai com mariscos e salmão.",
+     "facts": "Serrera Clásico · 100% Chardonnay · 13,5%"},
+    {"type": "item", "label": "03", "title": "Com madeira não é melhor",
+     "body": "É outro estilo. Sem madeira, o vinho fica mais fresco e frutado. Com madeira, mais redondo e tostado. No calor, muita gente prefere o primeiro."},
+    {"type": "item", "label": "04", "title": "Faça o teste em casa",
+     "body": "Abra os dois estilos lado a lado, com a mesma comida. Em poucos goles você descobre do que gosta. Anote, para levar a resposta ao mercado."},
+    {"type": "cta", "title": "Time madeira ou time fruta?",
+     "body": "Conta nos comentários. E para escolher vinho sem medo, no mercado e no restaurante, o guia está no link da bio.",
+     "btn": "LINK NA BIO", "save": "Salve para o mercado"}
+  ]
+}
