@@ -1,0 +1,16 @@
+{
+  "theme": "oceano",
+  "publish_at": "2026-12-28-1700",
+  "is_ai_generated": true,
+  "kicker": "VINHO VERDE NÃO É VERDE",
+  "caption": "A garrafa diz \"Vinho Verde\" e o vinho é amarelo clarinho. Ninguém errou na cor. 🌊🍷\n\nVerde, aqui, é o nome do lugar: a região dos Vinhos Verdes, no Minho, noroeste de Portugal, terra chuvosa e verde de verdade. Há quem diga que o nome vem da paisagem, há quem diga que vem de ser um vinho para beber jovem. As duas leituras ajudam a entender o que está na taça.\n\nDiz o Afonso: \"Vinho Verde é como manhã de mar: bebe-se cedo e fresco.\" O C. de Cabriz Verde, da abertura, mostra bem o estilo. Loureiro, Arinto, Trajadura e Azal, só 9,5% de álcool. É daqueles brancos que pedem praia, camarão na chapa, salada de fim de tarde e uma conversa que não tem hora para acabar.\n\nE tem mais: existe Vinho Verde branco, rosé e até tinto. Alguns trazem uma agulhinha, uma bolha leve que pinica a língua.\n\nSe você vai pro litoral nesta semana, guarda esta dica. Conta aqui: já tinha caído nessa do nome? 👇\n\nQuer escolher vinho no mercado sem medo de errar? O curso está no link da bio.\n\n#vinhoverde #vinhodeverao #vinhobranco #portugal #dicadevinho #vinhosemmisterio\n\nAfonso é um personagem criado com IA.\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000435", "catalogo": "sp", "pagina": 42, "bbox": [156.8, 113.3, 213.7, 336.7], "label": "VINHO VERDE · PORTUGAL", "name": "C. de Cabriz Verde", "title": "Verde no nome, clarinho na taça.", "body": "Verde é a região, no noroeste de Portugal. Não é a cor do vinho. Este é branco, leve e muito fresco.", "facts": "Loureiro · Arinto · Trajadura · Azal · 9,5%"},
+    {"type": "quote", "name": "Afonso", "title": "Vinho Verde é como manhã de mar: bebe-se cedo e fresco.", "body": "Não se guarda para um dia especial. O dia especial é hoje, com o vinho gelado e a safra mais nova da prateleira."},
+    {"type": "item", "label": "01", "title": "Verde é lugar, não cor", "body": "A região dos Vinhos Verdes fica no Minho, terra chuvosa e verde. O nome também lembra que é vinho para beber jovem."},
+    {"type": "item", "label": "02", "title": "Branco, rosé e até tinto", "body": "O mais comum na gôndola é o branco. Mas existe Vinho Verde rosé e tinto. Procure a cor no rótulo antes de levar."},
+    {"type": "item", "label": "03", "title": "Leve de verdade", "body": "Muitos ficam por volta de 9,5% a 11% de álcool, com acidez alta. Alguns trazem uma agulhinha, uma bolha leve que pinica a língua."},
+    {"type": "item", "label": "04", "title": "Como abrir no verão", "body": "Bem gelado, de 6 a 8 °C, com camarão, peixe, salada e petisco de praia. Prefira a safra mais recente: ele gosta de ser bebido novo."},
+    {"type": "cta", "title": "Nome que engana não engana mais", "body": "No curso do link da bio você aprende a ler o rótulo e escolher no mercado sem medo de errar.", "btn": "LINK NA BIO", "save": "Guarda para a praia"}
+  ]
+}

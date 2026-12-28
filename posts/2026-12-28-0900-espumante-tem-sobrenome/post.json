@@ -1,0 +1,16 @@
+{
+  "theme": "creme",
+  "publish_at": "2026-12-28-0900",
+  "is_ai_generated": false,
+  "kicker": "ESPUMANTE TEM SOBRENOME",
+  "caption": "Champagne, Cava, Prosecco. Na gôndola da virada parece tudo a mesma coisa. Não é: cada nome conta de onde a bolha veio e como ela nasceu. 🥂\n\nChampagne é endereço: uma região da França, e só o espumante feito lá, dentro das regras de lá, leva esse nome. Cava é espanhol e faz a segunda fermentação dentro da própria garrafa, o mesmo método do Champagne. O Cava Bonaval da abertura é assim: Macabeo, a uva branca mais típica do Cava, com 11,5% de álcool.\n\nO Prosecco é o que mais confunde. Na Itália, é o nome de uma região, e a uva lá se chama Glera. Aqui na Serra Gaúcha, Prosecco é o nome da uva. O Charlotte Prosecco, da Aurora, é 100% dessa uva, feito pelo método Charmat, em tanque: leve, fresco, de acidez equilibrada, ótimo com peixe, salada e frutos do mar.\n\nResumo para o dia 31: quer bolha fina e mais complexa, procure \"método tradicional\". Quer leveza e fruta, Charmat. E se a mesa gosta de doce, o moscatel é o espumante certo, sem vergonha nenhuma.\n\nGuarda este carrossel para a compra da virada e manda para quem vai levar o espumante. 🍾\n\nNo curso do link da bio eu ensino a ler o rótulo de qualquer vinho no mercado, sem decorar nada.\n\n#espumante #reveillon #prosecco #cava #serragaucha #vinhosemmisterio\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000192", "catalogo": "sp", "pagina": 55, "bbox": [464.0, 116.3, 536.0, 338.2], "label": "CAVA · ESPANHA", "name": "Cava Bonaval Brut", "title": "O sobrenome dele é Cava. E isso diz muito.", "body": "Cava é espumante espanhol feito pelo método tradicional: a segunda fermentação acontece dentro da própria garrafa.", "facts": "Macabeo 100% · 11,5% · Brut"},
+    {"type": "wine", "id": "han-p4-22-54", "catalogo": "hannover", "pagina": 4, "bbox": [22, 54, 92, 280], "label": "PROSECCO · SERRA GAÚCHA", "name": "Charlotte Prosecco", "title": "Aqui na Serra, Prosecco é nome de uva.", "body": "Da Vinícola Aurora, feito pelo método Charmat. Leve, fresco, de acidez equilibrada. Vai com peixe, salada e frutos do mar.", "facts": "100% Prosecco · 11,7% · Brut"},
+    {"type": "item", "label": "01", "title": "Champagne é endereço", "body": "É uma região da França. Só o espumante feito lá, dentro das regras de lá, leva esse nome. O resto é espumante, e pode ser ótimo."},
+    {"type": "item", "label": "02", "title": "Cava: a bolha nasce na garrafa", "body": "O Cava usa o mesmo método do Champagne, o tradicional. A bolha costuma ser fina e o vinho ganha notas de pão e de massa fresca."},
+    {"type": "item", "label": "03", "title": "Prosecco: lugar lá, uva aqui", "body": "Na Itália, Prosecco é região e a uva se chama Glera. No Brasil, Prosecco é a uva. Em geral sai pelo Charmat, em tanque: mais fruta, mais leveza."},
+    {"type": "item", "label": "04", "title": "E na hora da virada?", "body": "Bolha fina e mais complexa: procure \"método tradicional\". Leveza e fruta: Charmat. Mesa que gosta de doce: moscatel, sem culpa."},
+    {"type": "cta", "title": "Rótulo lido, brinde garantido", "body": "No curso do link da bio você aprende a ler qualquer rótulo no mercado, sem decorar nada.", "btn": "LINK NA BIO", "save": "Salva para o dia 31"}
+  ]
+}
