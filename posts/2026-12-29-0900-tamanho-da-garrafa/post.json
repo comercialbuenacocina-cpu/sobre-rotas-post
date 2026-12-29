@@ -1,0 +1,74 @@
+{
+ "theme": "vinho",
+ "publish_at": "2026-12-29-0900",
+ "is_ai_generated": false,
+ "kicker": "TAMANHO DA GARRAFA",
+ "caption": "Nem todo vinho precisa vir em garrafa de 750 ml. Às vezes o tamanho certo é o que evita o desperdício. 🍷\n\nTem dia que você quer só uma taça. Tem dia que é jantar a dois. E tem festa com a família inteira. Para cada um existe um tamanho, e quase ninguém repara nisso na gôndola.\n\nA lata de 250 ml é um terço de garrafa. O Gigantones Branco, um Vinho Verde de Loureiro, Arinto e Trajadura, vem assim: gela rápido, vai na bolsa térmica e não pede saca-rolha. Por dentro, a lata tem um revestimento, então o vinho não fica em contato com o metal.\n\nA de 187 ml é um quarto de garrafa, pouco mais de uma taça. O Relatos de Valpa Chardonnay, do Chile, existe nesse tamanho, em meia garrafa de 375 ml e na de 750. Mesmo vinho, três medidas.\n\nNa outra ponta está a magnum, de 1,5 litro: duas garrafas em uma, para mesa cheia.\n\nUma regra que vale guardar: lata, 187 e meia garrafa são para vinho jovem, de beber logo. Não são para esquecer na adega.\n\nSalve para lembrar na próxima ida ao mercado. E conta aqui: você já tomou vinho em lata?\n\nPara escolher bem em qualquer prateleira, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#vinho #vinhoemlata #dicasdevinho #vinhoverde #chardonnay #vinhoparainiciantes\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {
+   "type": "wine",
+   "id": "sp-424-lata",
+   "catalogo": "sp",
+   "pagina": 40,
+   "bbox": [
+    180,
+    205,
+    240,
+    336
+   ],
+   "label": "VINHO VERDE · LATA 250 ML",
+   "name": "Gigantones Branco",
+   "title": "Vinho em lata é vinho de verdade.",
+   "body": "Um terço de garrafa. Gela rápido, vai na bolsa térmica e não pede saca-rolha.",
+   "facts": "Loureiro · Arinto · Trajadura · 9,5%"
+  },
+  {
+   "type": "wine",
+   "id": "sp-3000506-187",
+   "catalogo": "sp",
+   "pagina": 75,
+   "bbox": [
+    9,
+    165,
+    61,
+    312
+   ],
+   "label": "CHILE · GARRAFA 187 ML",
+   "name": "Relatos de Valpa",
+   "title": "Uma taça e pouco, sem desperdício.",
+   "body": "Um quarto de garrafa. Para provar uva nova sem abrir uma inteira, ou para o jantar sozinho.",
+   "facts": "100% Chardonnay · 12%"
+  },
+  {
+   "type": "item",
+   "label": "375 ml",
+   "title": "Meia garrafa: o vinho a dois",
+   "body": "Duas taças para cada um. Se o restaurante tem meia garrafa na carta, dá para pedir um branco na entrada e um tinto no prato."
+  },
+  {
+   "type": "item",
+   "label": "750 ml",
+   "title": "A garrafa de sempre",
+   "body": "O padrão da gôndola: umas cinco ou seis taças. É a medida para calcular o jantar e a festa."
+  },
+  {
+   "type": "item",
+   "label": "1,5 L",
+   "title": "Magnum: a garrafa da festa",
+   "body": "Duas garrafas em uma. Faz bonito na mesa da virada e serve a família sem abrir garrafa toda hora."
+  },
+  {
+   "type": "item",
+   "label": "Regra",
+   "title": "Pequena é para beber logo",
+   "body": "Lata, 187 e meia garrafa são feitas para vinho jovem. Comprou? Abra nos próximos meses, não guarde por anos."
+  },
+  {
+   "type": "cta",
+   "title": "Qual tamanho é o seu?",
+   "body": "Conta nos comentários. Para escolher bem em qualquer prateleira, o curso está no link da bio.",
+   "btn": "LINK NA BIO",
+   "save": "Salve para a próxima compra"
+  }
+ ]
+}

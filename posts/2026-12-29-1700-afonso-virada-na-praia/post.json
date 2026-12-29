@@ -1,0 +1,79 @@
+{
+ "theme": "creme",
+ "publish_at": "2026-12-29-1700",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "caption": "\"Na virada, o vinho tem de aguentar o calor e a conversa.\" 🌊🥂\n\nNoite de 31, mesa posta perto do mar ou na varanda, e ninguém quer passar a noite a pensar em garrafa. Diz o Afonso que três escolhas bastam, uma para cada hora da noite.\n\nPara o peixe e os petiscos, ele vai a Rioja. O Ijalba Viura é um branco sem madeira: no nariz chega maçã verde, depois limão e uma flor branca. Na boca é fresco e termina macio. Com peixe e carpaccio, conversa sozinho.\n\nQuando o sol baixa, entra o rosé. O Vidigal Chapéu de Praia, de Portugal, é feito de Aragonez e Castelão e tem 11,5% de álcool: leve o bastante para uma noite longa, bem gelado na taça. O nome já diz onde ele quer estar.\n\nE para a lentilha e o tender, um tinto jovem que não pesa. O Ijalba Tempranillo, também da Rioja, é fruta vermelha e frescor, sem madeira. Aceita uns minutos no balde de gelo sem reclamar.\n\nO espumante? Fica guardado para a meia-noite. O mar recebe as sete ondas; a taça, um gole de cada vez.\n\nE você, vira o ano onde: praia, Serra ou sofá? Conta aqui e manda para quem ficou com a missão do vinho.\n\nPara acertar a garrafa em qualquer mesa, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#reveillon #anonovo #vinhorose #rioja #tempranillo #dicasdevinho\n\nAfonso é um personagem criado com IA. Beba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {
+   "type": "quote",
+   "name": "Afonso",
+   "title": "Na virada, o vinho tem de aguentar o calor e a conversa.",
+   "body": "Três garrafas para a noite de 31, do jantar à meia-noite →"
+  },
+  {
+   "type": "wine",
+   "id": "han-p13-292-51",
+   "catalogo": "hannover",
+   "pagina": 13,
+   "bbox": [
+    292.1,
+    51.9,
+    365.6,
+    283.0
+   ],
+   "label": "BRANCO · RIOJA · ESPANHA",
+   "name": "Ijalba Viura",
+   "title": "Para o peixe e os petiscos.",
+   "body": "Maçã verde, cítricos e flor branca. Acidez fresca, final macio e nada de madeira.",
+   "facts": "90% Viura · 13%"
+  },
+  {
+   "type": "wine",
+   "id": "sp-159-chapeu",
+   "catalogo": "sp",
+   "pagina": 16,
+   "bbox": [
+    218,
+    115,
+    278,
+    335
+   ],
+   "label": "ROSÉ · PORTUGAL",
+   "name": "Vidigal Chapéu de Praia",
+   "title": "Para quando o sol baixa.",
+   "body": "11,5% de álcool: leve para uma noite longa. Bem gelado, com salada e camarão.",
+   "facts": "60% Aragonez · 40% Castelão · 11,5%"
+  },
+  {
+   "type": "wine",
+   "id": "han-p13-18-51",
+   "catalogo": "hannover",
+   "pagina": 13,
+   "bbox": [
+    18.3,
+    51.9,
+    91.8,
+    283.0
+   ],
+   "label": "TINTO · RIOJA · ESPANHA",
+   "name": "Ijalba Tempranillo",
+   "title": "Para a lentilha e o tender.",
+   "body": "Fruta vermelha e frescor, sem madeira. Aceita uns minutos no balde de gelo.",
+   "facts": "100% Tempranillo · 13%"
+  },
+  {
+   "type": "item",
+   "label": "23h59",
+   "title": "O espumante fica pro brinde",
+   "body": "Bem gelado e aberto com um suspiro, não com estouro. O mar recebe as sete ondas; a taça, um gole de cada vez."
+  },
+  {
+   "type": "cta",
+   "title": "Onde você vira o ano?",
+   "body": "Praia, Serra ou sofá: conta aqui. Para acertar a garrafa em qualquer mesa, o curso está no link da bio.",
+   "btn": "LINK NA BIO",
+   "save": "Salve para o dia 31"
+  }
+ ]
+}
