@@ -1,0 +1,15 @@
+{
+  "theme": "oceano",
+  "publish_at": "2026-12-30-1700",
+  "is_ai_generated": false,
+  "kicker": "VINHO DE VULCÃO",
+  "caption": "Imagina plantar uva em cima de lava, no meio do Atlântico, com o vento trazendo sal do mar. Foi o que fizeram na ilha do Pico. 🌋🌊\n\nO Pico é uma das ilhas dos Açores, arquipélago português a mais de mil quilômetros de Lisboa. Ali não tem terra fofa: a videira cresce entre pedras negras de basalto. Para ela sobreviver, gerações de agricultores ergueram muros baixos de pedra solta, os currais, que protegem cada pé do vento e da maresia. Visto de cima, parece um labirinto.\n\nO trabalho foi tão grande que a paisagem da cultura da vinha da ilha do Pico virou Patrimônio Mundial da UNESCO, em 2004.\n\nO Eruptio da abertura vem dessa ilha e é feito com Terrantez do Pico, uva rara e típica de lá. Branco de 12,5%, para servir bem gelado. Na virada, faz muito sentido ao lado de peixe, bacalhau e frutos do mar.\n\nVocê já tinha ouvido falar de vinho de vulcão? Conta aqui. E manda este post para quem vai cuidar do vinho no dia 31. 👇\n\nQuer escolher vinho com segurança, até os diferentes? O guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#acores #ilhadopico #vinhoportugues #vinhobranco #curiosidadesdovinho #vinhoparainiciantes\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000302", "catalogo": "sp", "pagina": 37, "bbox": [487.8, 115.8, 553.0, 336.2], "label": "ILHA DO PICO · AÇORES", "name": "Eruptio Terrantez do Pico", "title": "Um branco que nasce na lava.", "body": "Feito com Terrantez do Pico, uva rara e típica da ilha. Arraste e conheça esse lugar →", "facts": "Terrantez · 12,5%"},
+    {"type": "item", "label": "01", "title": "Vinha no meio do mar", "body": "O Pico é uma ilha vulcânica dos Açores, a mais de mil quilômetros de Lisboa. A videira cresce entre pedras negras de basalto."},
+    {"type": "item", "label": "02", "title": "Currais de pedra", "body": "Muros baixos de pedra solta protegem cada pé de videira do vento e da maresia. Visto de cima, o vinhedo parece um labirinto."},
+    {"type": "item", "label": "03", "title": "Patrimônio da UNESCO", "body": "Em 2004, a paisagem da vinha da ilha do Pico virou Patrimônio Mundial. Uma paisagem feita à mão, pedra por pedra."},
+    {"type": "item", "label": "04", "title": "E na mesa da virada?", "body": "Sirva bem gelado. Branco de ilha atlântica pede peixe, bacalhau e frutos do mar. Combina com quem quer levar algo diferente no dia 31."},
+    {"type": "cta", "title": "Já bebeu vinho de vulcão?", "body": "Conta nos comentários. E para escolher vinho sem medo, até os diferentes, o guia está no link da bio.", "btn": "LINK NA BIO", "save": "Mande para quem leva o vinho"}
+  ]
+}

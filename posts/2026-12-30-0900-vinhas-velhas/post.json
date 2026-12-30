@@ -1,0 +1,16 @@
+{
+  "theme": "creme",
+  "publish_at": "2026-12-30-0900",
+  "is_ai_generated": false,
+  "kicker": "PALAVRA DO RÓTULO",
+  "caption": "\"Vinhas velhas\" no rótulo não quer dizer vinho velho. Quer dizer planta velha. E isso muda o que vai para a taça. 🍇\n\nCom os anos, a videira produz menos cachos. A energia que antes se espalhava por muita uva fica concentrada em pouca, e o vinho tende a ganhar mais profundidade. No Douro, essas vinhas antigas costumam ter várias castas plantadas lado a lado, misturadas no mesmo vinhedo. Por isso a ficha do Quinta de S. José Reserva, da abertura, traz Touriga Nacional, Touriga Franca e 30% de \"vinhas velhas\", sem nome de uva.\n\nAgora o contrário: o Viejo Feo Chardonnay tem \"velho\" no nome e é um branco fresco, sem madeira, com abacaxi, cítricos e banana no nariz. Ali, a palavra é marca. Não fala da idade de nada.\n\nResumo para a gôndola: \"vinhas velhas\", \"old vines\" e \"viñas viejas\" dão uma pista sobre o vinhedo. Nome de marca não dá pista nenhuma.\n\nDeixa este post salvo para a próxima ida ao mercado. E manda para aquele amigo que acha que tudo que é velho é melhor. 😉\n\nQuer ler qualquer rótulo sem decorar nada? O guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#vinhasvelhas #vinhoportugues #douro #rotulodevinho #vinhoparainiciantes #dicasdevinho\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {"type": "wine", "id": "sp-3000477", "catalogo": "sp", "pagina": 47, "bbox": [505.7, 83.3, 578.5, 345.0], "label": "RESERVA · DOC DOURO", "name": "Quinta de S. José Reserva", "title": "Na ficha: 30% de vinhas velhas.", "body": "Não é a idade do vinho. É a idade da planta. Arraste e entenda o que essa palavra conta →", "facts": "Touriga Nacional · Touriga Franca · 14,5%"},
+    {"type": "item", "label": "01", "title": "Videira velha dá menos uva", "body": "Com os anos, a planta produz menos cachos. A energia se concentra em pouca uva, e o vinho tende a ganhar mais profundidade."},
+    {"type": "item", "label": "02", "title": "No Douro, é uma mistura", "body": "As vinhas antigas do Douro costumam ter várias castas plantadas lado a lado. Por isso a ficha fala em \"vinhas velhas\", sem nome de uva."},
+    {"type": "item", "label": "03", "title": "Velha tem quantos anos?", "body": "Não existe uma idade única no mundo. Alguns lugares criaram regra própria; em muitos outros, quem decide é o produtor. É pista, não garantia."},
+    {"type": "wine", "id": "han-p8-17-542", "catalogo": "hannover", "pagina": 8, "bbox": [17.1, 542.0, 92.9, 780.6], "label": "PEGADINHA · MAULE, CHILE", "name": "Viejo Feo Chardonnay", "title": "O nome diz velho. O vinho é fresco.", "body": "Branco sem madeira, abacaxi, cítricos e banana no nariz, fresco na boca. Aqui \"viejo\" é marca.", "facts": "100% Chardonnay · 14%"},
+    {"type": "item", "label": "04", "title": "Três línguas, um recado", "body": "Vinhas velhas, old vines, viñas viejas: é a mesma pista. Nome de marca não conta. Compare com outro vinho da mesma uva e sinta."},
+    {"type": "cta", "title": "Velha é a planta, não o vinho", "body": "Salve para ler o rótulo com calma no mercado. O guia para escolher sem medo está no link da bio.", "btn": "LINK NA BIO", "save": "Salve para o mercado"}
+  ]
+}
