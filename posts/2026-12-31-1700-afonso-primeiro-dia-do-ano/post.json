@@ -1,0 +1,74 @@
+{
+  "theme": "creme",
+  "publish_at": "2026-12-31-1700",
+  "is_ai_generated": true,
+  "kicker": "DIZ O AFONSO",
+  "caption": "O primeiro gole do ano não precisa ser famoso. Precisa ser fresco. 🌊🍷\n\nDiz o Afonso que o dia 1º tem outro ritmo: a casa acorda devagar, a geladeira está cheia de sobras e ninguém quer pensar muito. Ele deixou três garrafas separadas para o almoço.\n\nPrimeiro, o El Rosal Sauvignon Blanc, do vale de Casablanca, no Chile. Abre com limão no nariz e, na boca, vem um pêssego com um toque salino que chama peixe, salada e frutos do mar. Leve, de acidez viva, do tipo que acorda o paladar.\n\nDepois, o Vidigal Chapéu de Praia, um rosé português de Aragonez e Castelão, com 11,5% de álcool. Tem guarda-sol no rótulo e cara de varanda. Bem gelado, de preferência.\n\nE para a carne que sobrou da virada, o Ijalba Tempranillo, da Rioja. Sem madeira, deixa a fruta vermelha fresca falar. Vai bem com carnes leves, petiscos e queijos leves.\n\nQual desses abre primeiro aí em casa? Conta nos comentários e guarda o post para amanhã. 👇\n\nPara escolher vinho sem medo em 2027, no mercado ou no restaurante, o guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#anonovo #vinhoparainiciantes #vinhorose #sauvignonblanc #rioja #sobrerotasevinhos\n\nAfonso é um personagem criado com IA.\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {
+      "type": "quote",
+      "name": "Afonso",
+      "title": "O primeiro gole do ano não precisa ser famoso. Precisa ser fresco.",
+      "body": "Três garrafas para o almoço de amanhã, quando a casa acorda devagar →",
+      "photo": "persona.jpg"
+    },
+    {
+      "type": "wine",
+      "id": "han-p10-23-49",
+      "catalogo": "hannover",
+      "pagina": 10,
+      "bbox": [
+        23.1,
+        49.9,
+        92.1,
+        283.2
+      ],
+      "label": "CASABLANCA · CHILE",
+      "name": "El Rosal Sauvignon Blanc",
+      "title": "Para a salada e o peixe do meio-dia.",
+      "body": "Limão no nariz, pêssego e um toque salino na boca. Corpo leve e acidez fresca: acorda o paladar sem pesar.",
+      "facts": "100% Sauvignon Blanc · 13%"
+    },
+    {
+      "type": "wine",
+      "id": "sp-159-chapeu",
+      "catalogo": "sp",
+      "pagina": 16,
+      "bbox": [
+        216,
+        115,
+        280,
+        336
+      ],
+      "label": "LISBOA · PORTUGAL",
+      "name": "Vidigal Chapéu de Praia",
+      "title": "Rosé com guarda-sol no rótulo, pá.",
+      "body": "Aragonez e Castelão, duas uvas tintas portuguesas, num rosé leve. Bem gelado, é a cara do dia 1º na varanda.",
+      "facts": "Aragonez 60% · Castelão 40% · 11,5%"
+    },
+    {
+      "type": "wine",
+      "id": "han-p13-18-51",
+      "catalogo": "hannover",
+      "pagina": 13,
+      "bbox": [
+        18.3,
+        51.9,
+        91.8,
+        283.0
+      ],
+      "label": "RIOJA · ESPANHA",
+      "name": "Ijalba Tempranillo",
+      "title": "Sobrou carne da virada? Ele resolve.",
+      "body": "Sem madeira, com fruta vermelha fresca e boca saborosa. Vai com carnes leves, petiscos e queijos leves.",
+      "facts": "100% Tempranillo · 13% · sem carvalho"
+    },
+    {
+      "type": "cta",
+      "title": "Qual abre primeiro em 2027?",
+      "body": "Conta nos comentários. Para escolher vinho sem medo o ano inteiro, o curso está no link da bio.",
+      "btn": "LINK NA BIO",
+      "save": "Guarde para amanhã"
+    }
+  ]
+}

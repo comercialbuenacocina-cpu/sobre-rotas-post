@@ -1,0 +1,63 @@
+{
+  "theme": "vinho",
+  "publish_at": "2026-12-31-0900",
+  "is_ai_generated": false,
+  "kicker": "PALAVRA QUE CONFUNDE",
+  "caption": "Na gôndola da virada, duas garrafas parecidas, bolhas diferentes. Uma é espumante. A outra, frisante. 🥂\n\nNão é só detalhe. Pela lei brasileira, o espumante tem pelo menos 4 atmosferas de pressão dentro da garrafa. É essa força que segura a espuma na taça e faz a rolha precisar de gaiola de arame. O frisante tem bem menos, no máximo 2 atmosferas: a bolha é miudinha e vai embora mais cedo.\n\nOs dois são bons, só servem a momentos diferentes. O frisante é leve e simpático à mesa. Para a meia-noite, com a taça erguida e a espuma subindo, quem faz a festa é o espumante, como o Porta 6 Brut da abertura, de Lisboa.\n\nO jeito de não errar é ler a palavra no rótulo, e não confiar no formato da garrafa.\n\nSalva para a última passada no mercado hoje e manda para quem ficou de comprar a bolha. 🛒\n\nQuer escolher qualquer vinho sem medo, no mercado ou no restaurante? O guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#espumante #reveillon #anonovo #vinhoparainiciantes #dicasdevinho #sobrerotasevinhos\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {
+      "type": "wine",
+      "id": "sp-3000130-brut",
+      "catalogo": "sp",
+      "pagina": 9,
+      "bbox": [
+        198,
+        115,
+        260,
+        336
+      ],
+      "label": "LISBOA · PORTUGAL",
+      "name": "Porta 6 Espumante Brut",
+      "title": "Na gôndola, ele tem um vizinho.",
+      "body": "Ao lado do espumante quase sempre mora o frisante. Parecem irmãos, mas a bolha conta outra história. Arraste →",
+      "facts": "Arinto · Fernão Pires · Chardonnay · 12,5%"
+    },
+    {
+      "type": "item",
+      "label": "01",
+      "title": "Espumante: bolha com força",
+      "body": "Pela lei brasileira, espumante tem no mínimo 4 atmosferas de pressão. Por isso a rolha leva gaiola de arame e a espuma demora a sumir."
+    },
+    {
+      "type": "item",
+      "label": "02",
+      "title": "Frisante: bolha miudinha",
+      "body": "O frisante tem bem menos pressão, no máximo 2 atmosferas. A bolha é delicada e some mais rápido da taça."
+    },
+    {
+      "type": "item",
+      "label": "03",
+      "title": "A resposta está no rótulo",
+      "body": "Não julgue pela garrafa nem pela cor da cápsula. Procure escrito \"espumante\" ou \"frisante\": é essa palavra que diz o que você leva."
+    },
+    {
+      "type": "item",
+      "label": "04",
+      "title": "E o tal \"champanhe\"?",
+      "body": "Só o espumante da região de Champagne, na França, leva esse nome. Os outros são espumantes, com o sobrenome de onde nasceram."
+    },
+    {
+      "type": "item",
+      "label": "05",
+      "title": "Para a meia-noite, qual?",
+      "body": "Quer espuma e bolha até o último gole? Espumante. O frisante é ótimo à mesa, leve e fresco, mas faz menos festa na taça."
+    },
+    {
+      "type": "cta",
+      "title": "Bolha certa, brinde certo",
+      "body": "Salve para a passada no mercado. Para escolher qualquer vinho sem medo, o curso está no link da bio.",
+      "btn": "LINK NA BIO",
+      "save": "Salve para o mercado"
+    }
+  ]
+}
