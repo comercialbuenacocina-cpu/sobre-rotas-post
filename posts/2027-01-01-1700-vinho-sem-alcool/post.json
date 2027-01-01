@@ -1,0 +1,57 @@
+{
+  "theme": "vinho",
+  "publish_at": "2027-01-01-1700",
+  "is_ai_generated": false,
+  "kicker": "VINHO SEM ÁLCOOL",
+  "caption": "Primeiro de janeiro, muita gente querendo pegar leve, e a pergunta aparece: existe vinho sem álcool? Existe. E não é suco de uva. 🍷\n\nO Stormhoek Pure da abertura vem do Cabo Ocidental, na África do Sul. É um tinto de Syrah (no rótulo ela aparece como Shiraz, o nome que os sul-africanos costumam usar) com 0,5% de álcool.\n\nA diferença está na ordem das coisas. Ele é fermentado como qualquer vinho, e só depois o álcool é retirado, em geral com vácuo, que evapora o álcool em temperatura baixa, ou com filtros muito finos. Suco de uva nunca fermentou; por isso o sabor é outro.\n\nNa taça, sem o álcool, o vinho fica mais leve, e a fruta e a acidez aparecem mais. Servido um pouco mais fresco, agrada mais.\n\nSó um cuidado: 0,5% é pouco, mas não é zero. Vale ler o rótulo.\n\nVocê provaria? Conta aqui nos comentários. E se alguém da sua turma está começando o ano de leve, manda este post pra essa pessoa. 👇\n\nPara escolher qualquer vinho com segurança, com ou sem álcool, o guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#vinhosemalcool #vinhodesalcoolizado #africadosul #syrah #curiosidadesdovinho #vinhoparainiciantes\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {
+      "type": "wine",
+      "id": "sp-3000476-pure",
+      "catalogo": "sp",
+      "pagina": 80,
+      "bbox": [
+        17.05,
+        108.3,
+        88.27,
+        334.71
+      ],
+      "label": "ÁFRICA DO SUL",
+      "name": "Stormhoek Pure Syrah",
+      "title": "Vinho de verdade, com 0,5% de álcool.",
+      "body": "Tinto de Syrah desalcoolizado. No rótulo, a uva aparece como Shiraz. Arraste e entenda como funciona →",
+      "facts": "Syrah · 0,5% de álcool"
+    },
+    {
+      "type": "item",
+      "label": "01",
+      "title": "Primeiro, ele nasce vinho",
+      "body": "O desalcoolizado é fermentado como qualquer outro vinho. Só depois o álcool é retirado. Por isso ele não é suco de uva."
+    },
+    {
+      "type": "item",
+      "label": "02",
+      "title": "Como se tira o álcool?",
+      "body": "Os métodos mais comuns usam vácuo, que evapora o álcool em temperatura baixa, ou filtros muito finos que separam o álcool do resto."
+    },
+    {
+      "type": "item",
+      "label": "03",
+      "title": "O que muda na taça",
+      "body": "O álcool dá corpo e calor. Sem ele, o vinho fica mais leve, e a fruta e a acidez aparecem mais. Sirva um pouco mais fresco."
+    },
+    {
+      "type": "item",
+      "label": "04",
+      "title": "Para quem faz sentido",
+      "body": "Para quem quer pegar leve em janeiro, acompanhar o brinde sem exagero ou provar algo novo. Atenção: 0,5% é pouco, mas não é zero."
+    },
+    {
+      "type": "cta",
+      "title": "Você provaria um vinho sem álcool?",
+      "body": "Conta nos comentários. E para escolher qualquer garrafa sem medo de errar, o guia está no link da bio.",
+      "btn": "LINK NA BIO",
+      "save": "Mande para quem está de janeiro leve"
+    }
+  ]
+}

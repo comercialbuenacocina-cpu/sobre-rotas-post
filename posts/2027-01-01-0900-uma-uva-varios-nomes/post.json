@@ -1,0 +1,74 @@
+{
+  "theme": "creme",
+  "publish_at": "2027-01-01-0900",
+  "is_ai_generated": false,
+  "kicker": "UMA UVA, VÁRIOS NOMES",
+  "caption": "Tempranillo, Aragonez, Tinta Roriz. Parecem três uvas. É uma só. 🍇\n\nNo Ijalba da abertura, lá da Rioja, ela aparece como Tempranillo: fruta vermelha fresca, boca saborosa, pede petisco, carne leve e queijo. Atravesse a fronteira e a mesma videira troca de nome. No sul de Portugal ela é Aragonez, como no Flor de Lisboa Rosé. No Douro e no Dão, vira Tinta Roriz.\n\nE ela não é a única com vários passaportes. Syrah e Shiraz são a mesma uva. A Pinot Noir, na Itália, é Pinot Nero; a Pinot Grigio italiana é a Pinot Gris francesa. Grenache na França, Garnacha na Espanha. E a Primitivo do sul da Itália tem o mesmo DNA da Zinfandel da Califórnia.\n\nPor que isso importa? Porque muita gente deixa de provar um vinho achando que a uva é desconhecida, quando é justamente a que já gosta.\n\nGuarde este post: o último slide é uma cola para usar na frente da gôndola. 📌\n\nQuer escolher vinho sem medo, no mercado e no restaurante? O guia \"Nunca Mais Escolha o Vinho Errado\" está no link da bio.\n\n#uvasdevinho #tempranillo #vinhoparainiciantes #dicasdevinho #rotulodevinho #vinhoportugues\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+  "slides": [
+    {
+      "type": "wine",
+      "id": "han-p13-18-51",
+      "catalogo": "hannover",
+      "pagina": 13,
+      "bbox": [
+        18.3,
+        51.9,
+        91.8,
+        283.0
+      ],
+      "label": "RIOJA · ESPANHA",
+      "name": "Ijalba Tempranillo",
+      "title": "Na Espanha, ela se chama Tempranillo.",
+      "body": "Fruta vermelha fresca e vibrante, boca saborosa. Agora veja a garrafa do próximo slide →",
+      "facts": "100% Tempranillo · 13%"
+    },
+    {
+      "type": "wine",
+      "id": "sp-3000349",
+      "catalogo": "sp",
+      "pagina": 26,
+      "bbox": [
+        288.6,
+        115.3,
+        348.6,
+        334.9
+      ],
+      "label": "LISBOA · PORTUGAL",
+      "name": "Flor de Lisboa Rosé",
+      "title": "Em Portugal, a mesma uva é Aragonez.",
+      "body": "No sul de Portugal, Aragonez. No Douro e no Dão, Tinta Roriz. Mesma planta, outro sotaque.",
+      "facts": "Aragonez · 13%"
+    },
+    {
+      "type": "item",
+      "label": "01",
+      "title": "Uma uva, vários passaportes",
+      "body": "A videira viaja e ganha nome local. Quem não sabe disso acha que são uvas diferentes e deixa de provar justamente o que já gosta."
+    },
+    {
+      "type": "item",
+      "label": "02",
+      "title": "Syrah ou Shiraz?",
+      "body": "É a mesma uva. Na França e no Chile, Syrah. Na Austrália e na África do Sul, Shiraz. Gostou de uma, já conhece a outra."
+    },
+    {
+      "type": "item",
+      "label": "03",
+      "title": "Pinot em três línguas",
+      "body": "Pinot Noir na França, Pinot Nero na Itália, Spätburgunder na Alemanha. E a Pinot Grigio italiana é a Pinot Gris francesa."
+    },
+    {
+      "type": "item",
+      "label": "04",
+      "title": "Grenache e Garnacha",
+      "body": "Na França, Grenache; na Espanha, Garnacha. E a Primitivo do sul da Itália tem o mesmo DNA da Zinfandel da Califórnia."
+    },
+    {
+      "type": "cta",
+      "title": "Salve esta cola para a gôndola",
+      "body": "Tempranillo = Aragonez = Tinta Roriz. Syrah = Shiraz. Pinot Noir = Pinot Nero. Pinot Grigio = Pinot Gris. Grenache = Garnacha.",
+      "btn": "LINK NA BIO",
+      "save": "Guia completo no link da bio"
+    }
+  ]
+}
