@@ -1,0 +1,64 @@
+{
+ "theme": "vinho",
+ "publish_at": "2027-01-02-0900",
+ "is_ai_generated": false,
+ "kicker": "BRANCO DE UVA TINTA",
+ "caption": "Vinho branco feito de uva tinta. Parece pegadinha, mas existe, e talvez já tenha passado pela sua taça. 🍇\n\nRepara nas duas garrafas da abertura. Mesmo produtor, a Cá Montebello, no Oltrepò Pavese, na Lombardia. Mesma uva: Pinot Nero, o nome que os italianos dão à Pinot Noir. Uma saiu tinta, com 13,5% de álcool. A outra saiu branca, com 12%, e traz no rótulo o aviso \"vinificato in bianco\": vinificado em branco.\n\nO truque está na casca. O suco de quase toda uva tinta é claro. Quem pinta o vinho é a casca, durante o tempo em que fica de molho no mosto. Se a uva vai direto para a prensa e o suco é separado logo, o vinho nasce branco. Algumas horas de contato dão um rosé. Dias, um tinto.\n\nNo rótulo, a pista costuma vir em francês: Blanc de Noirs, \"branco de uvas tintas\". É muito comum em espumante. Em Champagne, a Pinot Noir e a Pinot Meunier entram em muitos cortes, e aqui na Serra Gaúcha a Pinot Noir também aparece bastante nos espumantes brancos.\n\nE tem exceção: as uvas tintureiras, como a Alicante Bouschet, que têm a polpa vermelha. Dessas, branco não sai.\n\nGuarde para a próxima ida ao mercado e mande para aquele amigo que jura que branco só vem de uva branca.\n\nPara ler o rótulo sem medo, no mercado e no restaurante, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#vinho #pinotnoir #vinhobranco #blancdenoirs #dicasdevinho #vinhoparainiciantes\n\nBeba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {
+   "type": "wine",
+   "id": "sp-3000284",
+   "catalogo": "sp",
+   "pagina": 59,
+   "bbox": [74.9, 114.5, 131.1, 336.4],
+   "label": "ITÁLIA · LOMBARDIA",
+   "name": "Pinot Nero Bianco",
+   "title": "Uva tinta, vinho branco.",
+   "body": "Da Cá Montebello, no Oltrepò Pavese. No rótulo: vinificato in bianco, vinificado em branco.",
+   "facts": "100% Pinot Nero · 12%"
+  },
+  {
+   "type": "wine",
+   "id": "sp-3000208",
+   "catalogo": "sp",
+   "pagina": 59,
+   "bbox": [356.7, 115.1, 419.6, 334.0],
+   "label": "MESMA UVA · MESMA CASA",
+   "name": "Pinot Nero",
+   "title": "A mesma uva, agora de tinto.",
+   "body": "Mesmo produtor, mesma Pinot Nero, a Pinot Noir dos italianos. O que mudou foi o tempo com a casca.",
+   "facts": "100% Pinot Nero · 13,5%"
+  },
+  {
+   "type": "item",
+   "label": "01",
+   "title": "A cor mora na casca",
+   "body": "O suco de quase toda uva tinta é claro. Quem pinta o vinho é a casca, enquanto fica de molho no mosto."
+  },
+  {
+   "type": "item",
+   "label": "02",
+   "title": "Horas, dias ou nada",
+   "body": "Prensou e separou logo: branco. Algumas horas com a casca: rosé. Dias de contato: tinto. A uva pode ser a mesma."
+  },
+  {
+   "type": "item",
+   "label": "03",
+   "title": "No rótulo: Blanc de Noirs",
+   "body": "Quer dizer branco de uvas tintas. Aparece muito em espumante, inclusive nos da Serra Gaúcha com Pinot Noir."
+  },
+  {
+   "type": "item",
+   "label": "Exceção",
+   "title": "Uva de polpa vermelha",
+   "body": "As tintureiras, como a Alicante Bouschet, têm o suco tinto. Dessas, vinho branco não sai."
+  },
+  {
+   "type": "cta",
+   "title": "Você sabia disso?",
+   "body": "Manda para quem jura que branco só vem de uva branca. Para ler qualquer rótulo sem medo, o curso está no link da bio.",
+   "btn": "LINK NA BIO",
+   "save": "Guarde para a próxima compra"
+  }
+ ]
+}

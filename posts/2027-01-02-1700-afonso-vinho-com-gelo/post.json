@@ -1,0 +1,46 @@
+{
+ "theme": "oceano",
+ "publish_at": "2027-01-02-1700",
+ "is_ai_generated": true,
+ "kicker": "DIZ O AFONSO",
+ "caption": "Sábado de calor, a garrafa morna e a pergunta que ninguém tem coragem de fazer em voz alta: posso pôr gelo no vinho? 🧊🍷\n\n\"Pode, pá. Vinho é para ser bebido, não para ser obedecido.\" É o que diz o Afonso, com um aviso: o gelo derrete e leva junto um pouco da fruta e do sabor. Por isso ele separa os vinhos em dois grupos.\n\nOs que aguentam: rosé jovem, espumante do dia a dia, branco leve, aquele vinho suave da tarde na praia. Um ou dois cubos grandes, taça bem cheia de frio, e a vida segue.\n\nOs que não merecem: a garrafa guardada para uma ocasião, o tinto encorpado, o branco que passou por madeira. Nesses, o gelo apaga justamente o que você pagou para sentir.\n\nQuando dá tempo, ele prefere gelar antes. Balde com gelo, água e um punhado de sal esfria a garrafa bem mais rápido do que só gelo. E uvas congeladas na taça fazem o papel do cubo sem aguar nada.\n\nSalve para o próximo fim de semana de sol e conta aqui: você é do time do gelo ou do balde?\n\nPara escolher o vinho certo para cada momento, no mercado e no restaurante, o curso Nunca Mais Escolha o Vinho Errado está no link da bio.\n\n#vinho #vinhonoverao #rose #espumante #dicasdevinho #vinhoparainiciantes\n\nAfonso é um personagem criado com IA. Beba com moderação. Venda proibida para menores de 18 anos.",
+ "slides": [
+  {
+   "type": "quote",
+   "name": "Afonso",
+   "title": "Gelo no vinho? Pode. Vinho é para ser bebido, não obedecido.",
+   "body": "Mas o gelo cobra a conta. Quatro coisas para saber antes de pôr o cubo na taça →"
+  },
+  {
+   "type": "item",
+   "label": "01",
+   "title": "Aguentam o gelo",
+   "body": "Rosé jovem, espumante do dia a dia, branco leve e o vinho suave da praia. Um ou dois cubos grandes bastam."
+  },
+  {
+   "type": "item",
+   "label": "02",
+   "title": "Não merecem o gelo",
+   "body": "A garrafa especial, o tinto encorpado, o branco com madeira. O gelo derrete e apaga o que você pagou para sentir."
+  },
+  {
+   "type": "item",
+   "label": "03",
+   "title": "Gelo, água e sal",
+   "body": "Melhor que gelo na taça é a garrafa gelada. Balde com gelo, água e um punhado de sal esfria bem mais rápido."
+  },
+  {
+   "type": "item",
+   "label": "04",
+   "title": "Uva congelada na taça",
+   "body": "Faz o papel do cubo e não agua o vinho. Congele um cacho de manhã e deixe pronto para a tarde."
+  },
+  {
+   "type": "cta",
+   "title": "Time do gelo ou do balde?",
+   "body": "Conta nos comentários. Para escolher o vinho certo para cada momento, o curso está no link da bio.",
+   "btn": "LINK NA BIO",
+   "save": "Salve para o próximo sábado de sol"
+  }
+ ]
+}
